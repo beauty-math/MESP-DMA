@@ -2,8 +2,6 @@
 
 **Multi-Encoder Semantic Representations with Self-Paced Unlabeled-Pair Sampling for Drug–Microbe Association Prediction**
 
-Yumeng Zhang, Pengfei Gao, Xianfang Tang and Yuhua Yao
-
 MESP-DMA learns associations from drug and microbe names. Four frozen language models supply the semantic features. The predictor uses its current scores to update the set of unlabeled training pairs after each eligible epoch.
 
 ## Algorithm
