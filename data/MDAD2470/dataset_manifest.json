@@ -1,0 +1,8 @@
+{
+  "dataset": "MDAD-2470",
+  "n_drugs": 1373,
+  "n_microbes": 173,
+  "n_positive_associations": 2470,
+  "density": 0.010398730260305057,
+  "id_convention": "zero-based indices in canonical CSV; one-based IDs retained for traceability"
+}

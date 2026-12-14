@@ -1,0 +1,172 @@
+Achromobacter xylosoxidans
+Acinetobacter baumannii
+Acinetobacter guillouiae
+Acinetobacter nosocomialis
+Actinobacillus actinomycetemcomitans
+Actinomyces oris
+Aeromonas hydrophila
+Aggregatibacter actinomycetemcomitans
+Agrobacterium tumefaciens
+Alcaligenes faecalis
+Alphapapillomavirus 10
+Alphapapillomavirus 11
+Amycolatopsis orientalis
+Bacillus amyloliquefaciens
+Bacillus anthracis
+Bacillus cereus
+Bacillus licheniformis
+Bacillus pumilus
+Bacillus safensis
+Bacillus subtilis
+Bacteroides eggerthii
+Bacteroides fragilis
+Bacteroides uniformis
+Baker's yeast
+Brevundimonas vesicularis
+Burkholderia ambifaria
+Burkholderia anthina
+Burkholderia cenocepacia
+Burkholderia cepacia
+Burkholderia dolosa
+Burkholderia multivorans
+Burkholderia pseudomallei
+Burkholderia stabilis
+Burkholderia thailandensis
+Burkholderia vietnamiensis
+Campylobacter jejuni
+Candida glabrata
+Candida tropicalis
+Chikungunya virus
+Chromobacterium violaceum
+Citrobacter freundii
+Clostridium pasteurianum
+Clostridium perfringens
+Corynebacterium ammoniagenes
+Cronobacter sakazakii
+Cryptococcus neoformans
+Dabie bandavirus
+Dengue virus
+Edwardsiella tarda
+Eggerthella lenta
+Eikenella corrodens
+Enterobacter aerogenes
+Enterobacter agglomerans
+Enterobacter cancerogenus
+Enterobacter cloacae
+Enterobacteria phage t4
+Enterococcus faecalis
+Enterococcus faecium
+Enterococcus gallinarum
+Enterovirus c
+Enterovirus d
+Erwinia carotovora
+Escherichia coli
+Fusobacterium nucleatum
+Gardnerella vaginalis
+Geobacillus kaustophilus
+Haemophilus influenzae
+Hafnia alvei
+Hafnia paralvei
+Hantaan orthohantavirus
+Helicobacter pylori
+Hepatitis b virus
+Hepatitis b virus d
+Hepatitis b virus f
+Hepatitis delta virus
+Hepatovirus a
+Human alphaherpesvirus 1
+Human alphaherpesvirus 2
+Human alphaherpesvirus 3
+Human betaherpesvirus 5
+Human gammaherpesvirus 4
+Human herpesvirus 1
+Human herpesvirus 3
+Human herpesvirus 5
+Human immunodeficiency virus
+Human immunodeficiency virus 1
+Human immunodeficiency virus 2
+Human metapneumovirus
+Human orthopneumovirus
+Human respiratory syncytial virus b
+Influenza a virus
+Influenza b virus
+Klebsiella oxytoca
+Klebsiella planticola
+Klebsiella pneumoniae
+Klebsiella variicola
+Kocuria rhizophila
+Lassa mammarenavirus
+Listeria monocytogenes
+Lysinibacillus sphaericus
+Marburg marburgvirus
+Measles morbillivirus
+Microbacterium oxydans
+Micrococcus luteus
+Middle east respiratory syndrome-related coronavirus
+Molluscum contagiosum virus
+Morganella morganii
+Mycobacterium avium
+Mycobacterium leprae
+Mycobacterium smegmatis
+Mycobacterium tuberculosis
+Neisseria gonorrhoeae
+Norwalk virus
+Obesumbacterium proteus
+Pantoea agglomerans
+Porphyromonas gingivalis
+Prevotella melaninogenica
+Primate erythroparvovirus 1
+Proteus mirabilis
+Proteus vulgaris
+Providencia stuartii
+Pseudomonas aeruginosa
+Pseudomonas chlororaphis
+Pseudomonas fluorescens
+Pseudomonas putida
+Rabies lyssavirus
+Raoultella ornithinolytica
+Ross river virus
+Rotavirus a
+Rubivirus rubellae
+Salmonella enterica
+Serratia liquefaciens
+Serratia marcescens
+Serratia plymuthica
+Severe acute respiratory syndrome-related coronavirus
+Severe acute respiratory syndrome-related coronavirus-2
+Shewanella baltica
+Shigella flexneri
+Shigella sonneii
+Staphylococcus aureus
+Staphylococcus capitis
+Staphylococcus caprae
+Staphylococcus chromogenes
+Staphylococcus cohnii
+Staphylococcus epidermidis
+Staphylococcus equorum
+Staphylococcus haemolyticus
+Staphylococcus saprophyticus
+Stenotrophomonas maltophilia
+Streptococcus gordonii
+Streptococcus mutans
+Streptococcus oralis
+Streptococcus parasanguinis
+Streptococcus pneumoniae
+Streptococcus pyogenes
+Streptococcus salivarius
+Streptococcus sanguinis
+Streptococcus sobrinus
+Streptococcus suis
+Thermus thermophilus
+Trueperella pyogenes
+Vibrio anguillarum
+Vibrio campbellii
+Vibrio cholerae
+Vibrio harveyi
+Vibrio parahaemolyticus
+Vibrio vulnificus
+West nile virus
+Yellow fever virus
+Yersinia enterocolitica
+Zaire ebolavirus
+Zika virus

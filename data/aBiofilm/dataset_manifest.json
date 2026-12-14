@@ -1,0 +1,8 @@
+{
+  "dataset": "aBiofilm",
+  "n_drugs": 1720,
+  "n_microbes": 140,
+  "n_positive_associations": 2884,
+  "density": 0.01197674418604651,
+  "id_convention": "zero-based indices in canonical CSV; one-based IDs retained for traceability"
+}

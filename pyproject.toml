@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mesp-dma"
+version = "1.0.0"
+description = "Multi-encoder semantic representations with self-paced unlabeled-pair sampling for drug–microbe association prediction"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "MESP-DMA authors"}]
+dependencies = ["numpy>=1.26,<2", "pandas>=2.2,<3", "scikit-learn==1.7.2", "scipy>=1.13", "torch>=2.3"]
+
+[project.optional-dependencies]
+encoders = ["transformers==4.43.3"]
+test = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["mesp_dma"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

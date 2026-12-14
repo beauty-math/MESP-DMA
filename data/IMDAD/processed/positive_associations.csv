@@ -1,0 +1,2269 @@
+drug_idx0,microbe_idx0,drug_id1,microbe_id1,drug_name,microbe_name,label
+0,164,1,165,"(1-(4-chlorophenoxy)-3-[(4, 6-dimethyl-2-pyrimidinyl) thio]-2- propanol)",Vibrio harveyi,1
+1,139,2,140,"(10r,11r)-hydnocarpin",Staphylococcus aureus,1
+2,139,3,140,"(10r,11r)-hydnocarpin d",Staphylococcus aureus,1
+3,139,4,140,"(10s,11s)-hydnocarpin d",Staphylococcus aureus,1
+4,150,5,151,(1e)-1-{[(1e)-prop-1-ene-1-sulfinyl]sulfanyl}prop-1-ene,Streptococcus mutans,1
+5,121,6,122,"(1r,2s,7r,3e,8e,11e)-2,18-diacetoxycembra-3,8,11,15(17)-tetraen-7-ol",Pseudomonas aeruginosa,1
+5,139,6,140,"(1r,2s,7r,3e,8e,11e)-2,18-diacetoxycembra-3,8,11,15(17)-tetraen-7-ol",Staphylococcus aureus,1
+5,164,6,165,"(1r,2s,7r,3e,8e,11e)-2,18-diacetoxycembra-3,8,11,15(17)-tetraen-7-ol",Vibrio harveyi,1
+6,121,7,122,"(1r,2s,7r,8r)-2,18-diacetoxyasperdiol",Pseudomonas aeruginosa,1
+6,139,7,140,"(1r,2s,7r,8r)-2,18-diacetoxyasperdiol",Staphylococcus aureus,1
+6,164,7,165,"(1r,2s,7r,8r)-2,18-diacetoxyasperdiol",Vibrio harveyi,1
+7,121,8,122,"(1r,3s,7r,8s,11s,12r)-3-hydroxy-1,4,8-trimethyl-12-(propan-2-yl)tricyclo[9.3.0.0]tetradec-4-en-6-one",Pseudomonas aeruginosa,1
+8,121,9,122,"(1r,4r,8s,11s,12r)-4-hydroxy-1,4,8-trimethyl-12-(propan-2-yl)tricyclo[9.3.0.0]tetradec-3(7)-en-6-one",Pseudomonas aeruginosa,1
+9,5,10,6,(1z)-(2-phenylethylidene)-lambda4-sulfanyliumolate,Actinomyces oris,1
+9,156,10,157,(1z)-(2-phenylethylidene)-lambda4-sulfanyliumolate,Streptococcus sanguinis,1
+10,5,11,6,(1z)-(prop-2-en-1-ylidene)-lambda4-sulfanyliumolate,Actinomyces oris,1
+10,150,11,151,(1z)-(prop-2-en-1-ylidene)-lambda4-sulfanyliumolate,Streptococcus mutans,1
+10,156,11,157,(1z)-(prop-2-en-1-ylidene)-lambda4-sulfanyliumolate,Streptococcus sanguinis,1
+11,150,12,151,(1z)-ethylidene-lambda4-sulfanyliumolate,Streptococcus mutans,1
+12,150,13,151,"(2-(4-chlorophenyl)- 4-{[(6-methyl-2-pyridinyl)amino]methylene}-1,3-oxazol- 5(4h)-one)",Streptococcus mutans,1
+14,5,15,6,(2-{[(2-phenylethyl)sulfanyl]sulfinyl}ethyl)benzene,Actinomyces oris,1
+14,150,15,151,(2-{[(2-phenylethyl)sulfanyl]sulfinyl}ethyl)benzene,Streptococcus mutans,1
+15,56,16,57,"(2e)-1-(1 ,3 -benzodioxol-5-yl)-3-(2-naphthyl)-2-propen-1-one",Enterococcus faecalis,1
+15,121,16,122,"(2e)-1-(1 ,3 -benzodioxol-5-yl)-3-(2-naphthyl)-2-propen-1-one",Pseudomonas aeruginosa,1
+15,139,16,140,"(2e)-1-(1 ,3 -benzodioxol-5-yl)-3-(2-naphthyl)-2-propen-1-one",Staphylococcus aureus,1
+15,144,16,145,"(2e)-1-(1 ,3 -benzodioxol-5-yl)-3-(2-naphthyl)-2-propen-1-one",Staphylococcus epidermidis,1
+15,150,16,151,"(2e)-1-(1 ,3 -benzodioxol-5-yl)-3-(2-naphthyl)-2-propen-1-one",Streptococcus mutans,1
+16,56,17,57,"(2e)-1-(1,3-benzodioxol-5-yl)-3-(2-chloro-quinolin-3-yl)-2-propen-1-one",Enterococcus faecalis,1
+16,121,17,122,"(2e)-1-(1,3-benzodioxol-5-yl)-3-(2-chloro-quinolin-3-yl)-2-propen-1-one",Pseudomonas aeruginosa,1
+16,139,17,140,"(2e)-1-(1,3-benzodioxol-5-yl)-3-(2-chloro-quinolin-3-yl)-2-propen-1-one",Staphylococcus aureus,1
+16,144,17,145,"(2e)-1-(1,3-benzodioxol-5-yl)-3-(2-chloro-quinolin-3-yl)-2-propen-1-one",Staphylococcus epidermidis,1
+16,150,17,151,"(2e)-1-(1,3-benzodioxol-5-yl)-3-(2-chloro-quinolin-3-yl)-2-propen-1-one",Streptococcus mutans,1
+17,56,18,57,"(2e)-1-(1,3-benzodioxol-5-yl)-3-[5-(2-nitro-phenyl)-furan-2-yl]-2-propen-1-one",Enterococcus faecalis,1
+17,121,18,122,"(2e)-1-(1,3-benzodioxol-5-yl)-3-[5-(2-nitro-phenyl)-furan-2-yl]-2-propen-1-one",Pseudomonas aeruginosa,1
+17,139,18,140,"(2e)-1-(1,3-benzodioxol-5-yl)-3-[5-(2-nitro-phenyl)-furan-2-yl]-2-propen-1-one",Staphylococcus aureus,1
+17,144,18,145,"(2e)-1-(1,3-benzodioxol-5-yl)-3-[5-(2-nitro-phenyl)-furan-2-yl]-2-propen-1-one",Staphylococcus epidermidis,1
+17,150,18,151,"(2e)-1-(1,3-benzodioxol-5-yl)-3-[5-(2-nitro-phenyl)-furan-2-yl]-2-propen-1-one",Streptococcus mutans,1
+18,56,19,57,"(2e)-1-(2 ,4 ,5 -trimethoxyphenyl)-3-(2-chloro-6-methoxy-quinolin-3-yl)-2-propen-1-one",Enterococcus faecalis,1
+18,121,19,122,"(2e)-1-(2 ,4 ,5 -trimethoxyphenyl)-3-(2-chloro-6-methoxy-quinolin-3-yl)-2-propen-1-one",Pseudomonas aeruginosa,1
+18,139,19,140,"(2e)-1-(2 ,4 ,5 -trimethoxyphenyl)-3-(2-chloro-6-methoxy-quinolin-3-yl)-2-propen-1-one",Staphylococcus aureus,1
+18,144,19,145,"(2e)-1-(2 ,4 ,5 -trimethoxyphenyl)-3-(2-chloro-6-methoxy-quinolin-3-yl)-2-propen-1-one",Staphylococcus epidermidis,1
+18,150,19,151,"(2e)-1-(2 ,4 ,5 -trimethoxyphenyl)-3-(2-chloro-6-methoxy-quinolin-3-yl)-2-propen-1-one",Streptococcus mutans,1
+19,56,20,57,"(2e)-1-(2 ,4 ,5 -trimethoxyphenyl)-3-(2-chloro-quinolin-3-yl)-2-propen-1-one",Enterococcus faecalis,1
+19,121,20,122,"(2e)-1-(2 ,4 ,5 -trimethoxyphenyl)-3-(2-chloro-quinolin-3-yl)-2-propen-1-one",Pseudomonas aeruginosa,1
+19,139,20,140,"(2e)-1-(2 ,4 ,5 -trimethoxyphenyl)-3-(2-chloro-quinolin-3-yl)-2-propen-1-one",Staphylococcus aureus,1
+19,144,20,145,"(2e)-1-(2 ,4 ,5 -trimethoxyphenyl)-3-(2-chloro-quinolin-3-yl)-2-propen-1-one",Staphylococcus epidermidis,1
+19,150,20,151,"(2e)-1-(2 ,4 ,5 -trimethoxyphenyl)-3-(2-chloro-quinolin-3-yl)-2-propen-1-one",Streptococcus mutans,1
+20,56,21,57,"(2e)-1-(2 ,4 ,5 -trimethoxyphenyl)-3-(2-naphthyl)-2-propen-1-one",Enterococcus faecalis,1
+20,121,21,122,"(2e)-1-(2 ,4 ,5 -trimethoxyphenyl)-3-(2-naphthyl)-2-propen-1-one",Pseudomonas aeruginosa,1
+20,139,21,140,"(2e)-1-(2 ,4 ,5 -trimethoxyphenyl)-3-(2-naphthyl)-2-propen-1-one",Staphylococcus aureus,1
+20,144,21,145,"(2e)-1-(2 ,4 ,5 -trimethoxyphenyl)-3-(2-naphthyl)-2-propen-1-one",Staphylococcus epidermidis,1
+20,150,21,151,"(2e)-1-(2 ,4 ,5 -trimethoxyphenyl)-3-(2-naphthyl)-2-propen-1-one",Streptococcus mutans,1
+21,56,22,57,"(2e)-1-(2 ,5 -dimethoxyphenyl)-3-(2-naphthyl)-2-propen-1-one",Enterococcus faecalis,1
+21,121,22,122,"(2e)-1-(2 ,5 -dimethoxyphenyl)-3-(2-naphthyl)-2-propen-1-one",Pseudomonas aeruginosa,1
+21,139,22,140,"(2e)-1-(2 ,5 -dimethoxyphenyl)-3-(2-naphthyl)-2-propen-1-one",Staphylococcus aureus,1
+21,144,22,145,"(2e)-1-(2 ,5 -dimethoxyphenyl)-3-(2-naphthyl)-2-propen-1-one",Staphylococcus epidermidis,1
+21,150,22,151,"(2e)-1-(2 ,5 -dimethoxyphenyl)-3-(2-naphthyl)-2-propen-1-one",Streptococcus mutans,1
+22,56,23,57,"(2e)-1-(2 ,5 -dimethoxyphenyl)-3-[2,5-dimethyl-1-(3-trifluoromethyl-phenyl)-1h-pirrol-3-yl]-2-propen-1-one",Enterococcus faecalis,1
+22,121,23,122,"(2e)-1-(2 ,5 -dimethoxyphenyl)-3-[2,5-dimethyl-1-(3-trifluoromethyl-phenyl)-1h-pirrol-3-yl]-2-propen-1-one",Pseudomonas aeruginosa,1
+22,139,23,140,"(2e)-1-(2 ,5 -dimethoxyphenyl)-3-[2,5-dimethyl-1-(3-trifluoromethyl-phenyl)-1h-pirrol-3-yl]-2-propen-1-one",Staphylococcus aureus,1
+22,144,23,145,"(2e)-1-(2 ,5 -dimethoxyphenyl)-3-[2,5-dimethyl-1-(3-trifluoromethyl-phenyl)-1h-pirrol-3-yl]-2-propen-1-one",Staphylococcus epidermidis,1
+22,150,23,151,"(2e)-1-(2 ,5 -dimethoxyphenyl)-3-[2,5-dimethyl-1-(3-trifluoromethyl-phenyl)-1h-pirrol-3-yl]-2-propen-1-one",Streptococcus mutans,1
+23,56,24,57,"(2e)-1-(3 ,4 ,5 -trimethoxyphenyl)-3-(2-naphthyl)-2-propen-1-one",Enterococcus faecalis,1
+23,121,24,122,"(2e)-1-(3 ,4 ,5 -trimethoxyphenyl)-3-(2-naphthyl)-2-propen-1-one",Pseudomonas aeruginosa,1
+23,139,24,140,"(2e)-1-(3 ,4 ,5 -trimethoxyphenyl)-3-(2-naphthyl)-2-propen-1-one",Staphylococcus aureus,1
+23,144,24,145,"(2e)-1-(3 ,4 ,5 -trimethoxyphenyl)-3-(2-naphthyl)-2-propen-1-one",Staphylococcus epidermidis,1
+23,150,24,151,"(2e)-1-(3 ,4 ,5 -trimethoxyphenyl)-3-(2-naphthyl)-2-propen-1-one",Streptococcus mutans,1
+24,56,25,57,"(2e)-1-(3 ,4 -dimethoxyphenyl)-3-(2-naphthyl)-2-propen-1-one",Enterococcus faecalis,1
+24,121,25,122,"(2e)-1-(3 ,4 -dimethoxyphenyl)-3-(2-naphthyl)-2-propen-1-one",Pseudomonas aeruginosa,1
+24,139,25,140,"(2e)-1-(3 ,4 -dimethoxyphenyl)-3-(2-naphthyl)-2-propen-1-one",Staphylococcus aureus,1
+24,144,25,145,"(2e)-1-(3 ,4 -dimethoxyphenyl)-3-(2-naphthyl)-2-propen-1-one",Staphylococcus epidermidis,1
+24,150,25,151,"(2e)-1-(3 ,4 -dimethoxyphenyl)-3-(2-naphthyl)-2-propen-1-one",Streptococcus mutans,1
+25,56,26,57,"(2e)-1-(3 ,5 -dimethoxyphenyl)-3-(2-naphthyl)-2-propen-1-one",Enterococcus faecalis,1
+25,121,26,122,"(2e)-1-(3 ,5 -dimethoxyphenyl)-3-(2-naphthyl)-2-propen-1-one",Pseudomonas aeruginosa,1
+25,139,26,140,"(2e)-1-(3 ,5 -dimethoxyphenyl)-3-(2-naphthyl)-2-propen-1-one",Staphylococcus aureus,1
+25,144,26,145,"(2e)-1-(3 ,5 -dimethoxyphenyl)-3-(2-naphthyl)-2-propen-1-one",Staphylococcus epidermidis,1
+25,150,26,151,"(2e)-1-(3 ,5 -dimethoxyphenyl)-3-(2-naphthyl)-2-propen-1-one",Streptococcus mutans,1
+26,56,27,57,(2e)-1-(3 -methoxyphenyl)-3-(2-naphthyl)-2-propen-1-one,Enterococcus faecalis,1
+26,121,27,122,(2e)-1-(3 -methoxyphenyl)-3-(2-naphthyl)-2-propen-1-one,Pseudomonas aeruginosa,1
+26,139,27,140,(2e)-1-(3 -methoxyphenyl)-3-(2-naphthyl)-2-propen-1-one,Staphylococcus aureus,1
+26,144,27,145,(2e)-1-(3 -methoxyphenyl)-3-(2-naphthyl)-2-propen-1-one,Staphylococcus epidermidis,1
+26,150,27,151,(2e)-1-(3 -methoxyphenyl)-3-(2-naphthyl)-2-propen-1-one,Streptococcus mutans,1
+27,56,28,57,(2e)-1-(4 -methoxyphenyl)-3-(2-naphthyl)-2-propen-1-one,Enterococcus faecalis,1
+27,121,28,122,(2e)-1-(4 -methoxyphenyl)-3-(2-naphthyl)-2-propen-1-one,Pseudomonas aeruginosa,1
+27,139,28,140,(2e)-1-(4 -methoxyphenyl)-3-(2-naphthyl)-2-propen-1-one,Staphylococcus aureus,1
+27,144,28,145,(2e)-1-(4 -methoxyphenyl)-3-(2-naphthyl)-2-propen-1-one,Staphylococcus epidermidis,1
+27,150,28,151,(2e)-1-(4 -methoxyphenyl)-3-(2-naphthyl)-2-propen-1-one,Streptococcus mutans,1
+28,56,29,57,(2e)-1-(5-clorotiophen-2-yl)-3-(3-methoxy-4-benzyloxi-phenyl)-2-propen-1-one,Enterococcus faecalis,1
+28,121,29,122,(2e)-1-(5-clorotiophen-2-yl)-3-(3-methoxy-4-benzyloxi-phenyl)-2-propen-1-one,Pseudomonas aeruginosa,1
+28,139,29,140,(2e)-1-(5-clorotiophen-2-yl)-3-(3-methoxy-4-benzyloxi-phenyl)-2-propen-1-one,Staphylococcus aureus,1
+28,144,29,145,(2e)-1-(5-clorotiophen-2-yl)-3-(3-methoxy-4-benzyloxi-phenyl)-2-propen-1-one,Staphylococcus epidermidis,1
+28,150,29,151,(2e)-1-(5-clorotiophen-2-yl)-3-(3-methoxy-4-benzyloxi-phenyl)-2-propen-1-one,Streptococcus mutans,1
+29,56,30,57,(2e)-1-[4 -(1h-imidazol-1-yl)phenyl]-3-(2-naphthyl)-2-propen-1-one,Enterococcus faecalis,1
+29,121,30,122,(2e)-1-[4 -(1h-imidazol-1-yl)phenyl]-3-(2-naphthyl)-2-propen-1-one,Pseudomonas aeruginosa,1
+29,139,30,140,(2e)-1-[4 -(1h-imidazol-1-yl)phenyl]-3-(2-naphthyl)-2-propen-1-one,Staphylococcus aureus,1
+29,144,30,145,(2e)-1-[4 -(1h-imidazol-1-yl)phenyl]-3-(2-naphthyl)-2-propen-1-one,Staphylococcus epidermidis,1
+29,150,30,151,(2e)-1-[4 -(1h-imidazol-1-yl)phenyl]-3-(2-naphthyl)-2-propen-1-one,Streptococcus mutans,1
+30,56,31,57,(2e)-1-[4 -(1h-imidazol-1-yl)phenyl]-3-(3-methoxy-4-benzyloxi-phenyl)-2-propen-1-one,Enterococcus faecalis,1
+30,121,31,122,(2e)-1-[4 -(1h-imidazol-1-yl)phenyl]-3-(3-methoxy-4-benzyloxi-phenyl)-2-propen-1-one,Pseudomonas aeruginosa,1
+30,139,31,140,(2e)-1-[4 -(1h-imidazol-1-yl)phenyl]-3-(3-methoxy-4-benzyloxi-phenyl)-2-propen-1-one,Staphylococcus aureus,1
+30,144,31,145,(2e)-1-[4 -(1h-imidazol-1-yl)phenyl]-3-(3-methoxy-4-benzyloxi-phenyl)-2-propen-1-one,Staphylococcus epidermidis,1
+30,150,31,151,(2e)-1-[4 -(1h-imidazol-1-yl)phenyl]-3-(3-methoxy-4-benzyloxi-phenyl)-2-propen-1-one,Streptococcus mutans,1
+33,66,34,67,(2e)-3-(3-hydroxy-4-methoxyphenyl)-1-phenylprop-2-en-1-one,Haemophilus influenzae,1
+34,66,35,67,(2e)-3-(4-hydroxy-3-methoxyphenyl)-1-phenyl-2-propen-1-one,Haemophilus influenzae,1
+35,139,36,140,"(2e)-5-[(1s,2r,4ar,8ar)-1,2,4a,5-tetramethyl-1,2,3,4,4a,7,8,8a-octahydronaphthalen-1-yl]-3-formylpent-2-enoic acid",Staphylococcus aureus,1
+35,150,36,151,"(2e)-5-[(1s,2r,4ar,8ar)-1,2,4a,5-tetramethyl-1,2,3,4,4a,7,8,8a-octahydronaphthalen-1-yl]-3-formylpent-2-enoic acid",Streptococcus mutans,1
+36,56,37,57,"(2e)-n -(2 -hydroxy-5 -bromo-benzilidene)-3,4,5-trimethoxybenzohydrazide",Enterococcus faecalis,1
+36,121,37,122,"(2e)-n -(2 -hydroxy-5 -bromo-benzilidene)-3,4,5-trimethoxybenzohydrazide",Pseudomonas aeruginosa,1
+36,139,37,140,"(2e)-n -(2 -hydroxy-5 -bromo-benzilidene)-3,4,5-trimethoxybenzohydrazide",Staphylococcus aureus,1
+36,144,37,145,"(2e)-n -(2 -hydroxy-5 -bromo-benzilidene)-3,4,5-trimethoxybenzohydrazide",Staphylococcus epidermidis,1
+36,150,37,151,"(2e)-n -(2 -hydroxy-5 -bromo-benzilidene)-3,4,5-trimethoxybenzohydrazide",Streptococcus mutans,1
+40,139,41,140,"(2r)-2-amino-3-(2,3-dihydro-1h-inden-2-yl)propanoic acid",Staphylococcus aureus,1
+41,5,42,6,(2r)-2-amino-3-(2-phenylethanesulfinyl)propanoic acid,Actinomyces oris,1
+41,150,42,151,(2r)-2-amino-3-(2-phenylethanesulfinyl)propanoic acid,Streptococcus mutans,1
+42,5,43,6,(2r)-2-amino-3-(benzenesulfinyl)propanoic acid,Actinomyces oris,1
+42,150,43,151,(2r)-2-amino-3-(benzenesulfinyl)propanoic acid,Streptococcus mutans,1
+43,5,44,6,(2r)-2-amino-3-(thiophene-2-sulfinyl)propanoic acid,Actinomyces oris,1
+43,150,44,151,(2r)-2-amino-3-(thiophene-2-sulfinyl)propanoic acid,Streptococcus mutans,1
+44,5,45,6,(2r)-2-amino-3-[(4-chlorophenyl)methanesulfinyl]propanoic acid,Actinomyces oris,1
+44,150,45,151,(2r)-2-amino-3-[(4-chlorophenyl)methanesulfinyl]propanoic acid,Streptococcus mutans,1
+45,5,46,6,(2r)-2-amino-3-[(4-methylphenyl)methanesulfinyl]propanoic acid,Actinomyces oris,1
+45,150,46,151,(2r)-2-amino-3-[(4-methylphenyl)methanesulfinyl]propanoic acid,Streptococcus mutans,1
+46,5,47,6,(2r)-2-amino-3-phenylmethanesulfinylpropanoic acid,Actinomyces oris,1
+48,139,49,140,(2r)-2-amino-5-(1-nitrocarbamimidamido)pentanoic acid,Staphylococcus aureus,1
+49,139,50,140,(2r)-2-amino-6-acetamidohexanoic acid,Staphylococcus aureus,1
+50,139,51,140,"(2r,3e)-2-amino-4-phenyl-3-butenoic acid",Staphylococcus aureus,1
+51,139,52,140,"(2s)-2-amino-3-(1,3-thiazol-4-yl)propanoic acid",Staphylococcus aureus,1
+53,139,54,140,(2s)-2-amino-3-(tert-butylsulfanyl)propanoic acid,Staphylococcus aureus,1
+54,139,55,140,(2s)-2-amino-4-bromopent-4-enoic acid,Staphylococcus aureus,1
+55,121,56,122,"(2s,3r,4s,5s,6r)-3-(2-(1h-indol-3-yl)acetamido)-6-(acetoxymethyl)tetrahydro-2h-pyran-2,4,5-triyl triacetate",Pseudomonas aeruginosa,1
+56,121,57,122,"(2s,3r,4s,5s,6r)-6-(acetoxymethyl)-3-(2-(4-(trifluoromethyl)phenyl)acetamido)tetrahydro-2h-pyran-2,4,5-triyltriacetate",Pseudomonas aeruginosa,1
+57,121,58,122,"(2s,3r,4s,5s,6r)-6-(acetoxymethyl)-3-(2-(4-bromophenyl)acetamido)tetrahydro-2h-pyran-2,4,5-triyl triacetate",Pseudomonas aeruginosa,1
+58,121,59,122,"(2s,3r,4s,5s,6r)-6-(acetoxymethyl)-3-(2-(4-chlorophenyl)acetamido)tetrahydro-2h-pyran-2,4,5-triyl triacetate",Pseudomonas aeruginosa,1
+59,121,60,122,"(2s,3r,4s,5s,6r)-6-(acetoxymethyl)-3-(2-(4-fluorophenyl)acetamido)tetrahydro-2h-pyran-2,4,5-triyl triacetate",Pseudomonas aeruginosa,1
+60,121,61,122,"(2s,3r,4s,5s,6r)-6-(acetoxymethyl)-3-(2-(4-methoxyphenyl)acetamido)tetrahydro-2h-pyran-2,4,5-triyl triacetate",Pseudomonas aeruginosa,1
+61,121,62,122,"(2s,3r,4s,5s,6r)-6-(acetoxymethyl)-3-(3-oxohexanamido)tetrahydro-2h-pyran-2,4,5-triyl triacetate",Pseudomonas aeruginosa,1
+62,121,63,122,"(2s,3r,4s,5s,6r)-6-(acetoxymethyl)-3-(3-oxooctanamido)tetrahydro-2h-pyran-2,4,5-triyl triacetate",Pseudomonas aeruginosa,1
+63,121,64,122,"(2s,3r,4s,5s,6r)-6-(acetoxymethyl)-3-butyramidotetrahydro-2h-pyran-2,4,5-triyl triacetate",Pseudomonas aeruginosa,1
+64,121,65,122,"(2s,3r,4s,5s,6r)-6-(acetoxymethyl)-3-dodecanamidotetrahydro-2h-pyran-2,4,5-triyl triacetate",Pseudomonas aeruginosa,1
+65,121,66,122,"(2s,3r,4s,5s,6r)-6-(acetoxymethyl)-3-octanamidotetrahydro-2h-pyran-2,4,5-triyl triacetate",Pseudomonas aeruginosa,1
+66,139,67,140,(2z)-n-hexyl-2-hydroxy-3-[4-(trifluoromethyl)phenyl]prop-2-enamide,Staphylococcus aureus,1
+67,139,68,140,(3r)-4-(4-acetylphenyl)-3-aminobutan-2-one,Staphylococcus aureus,1
+75,121,76,122,"(5s)-1,7-bis(4-hydroxyphenyl)-5-o-_-d- apiofuranosyl(1 _ 6)-_-d-glucopyranosyloxyheptan-3-one",Pseudomonas aeruginosa,1
+76,139,77,140,"(5z)-2-(1,1-dichloro-2-phenylethyl)-5-{[4-(trifluoromethyl)phenyl]methylidene}-1,3-oxazolidin-4-one",Staphylococcus aureus,1
+77,139,78,140,"(5z)-2-(1,1-dichloro-3,3-dimethylbutyl)-5-(phenylmethylidene)-1,3-oxazolidin-4-one",Staphylococcus aureus,1
+78,139,79,140,"(5z)-2-(1,1-dichloro-3,3-dimethylbutyl)-5-[(3-methoxyphenyl)methylidene]-1,3-oxazolidin-4-one",Staphylococcus aureus,1
+79,139,80,140,"(5z)-2-(1,1-dichloro-3,3-dimethylbutyl)-5-{[4-(trifluoromethyl)phenyl]methylidene}-1,3-oxazolidin-4-one",Staphylococcus aureus,1
+80,139,81,140,"(5z)-2-(1,1-dichloro-7-methyloctyl)-5-{[4-(trifluoromethyl)phenyl]methylidene}-1,3-oxazolidin-4-one",Staphylococcus aureus,1
+81,139,82,140,"(5z)-2-(1,1-dichlorobut-3-yn-1-yl)-5-{[4-(trifluoromethyl)phenyl]methylidene}-1,3-oxazolidin-4-one",Staphylococcus aureus,1
+82,139,83,140,"(5z)-2-(1,1-dichloropropyl)-5-{[4-(trifluoromethyl)phenyl]methylidene}-1,3-oxazolidin-4-one",Staphylococcus aureus,1
+83,139,84,140,"(5z)-2-(2,2-dimethylpropyl)-5-{[3-(trifluoromethyl)phenyl]methylidene}-1,3-oxazolidin-4-one",Staphylococcus aureus,1
+84,139,85,140,"(5z)-2-tert-butyl-5-{[3-(trifluoromethyl)phenyl]methylidene}-1,3-oxazolidin-4-one",Staphylococcus aureus,1
+85,62,86,63,(5z)-4-bromo-5-(bromomethylene)-3-butyl-2(5h)-furanone,Escherichia coli,1
+85,121,86,122,(5z)-4-bromo-5-(bromomethylene)-3-butyl-2(5h)-furanone,Pseudomonas aeruginosa,1
+85,124,86,125,(5z)-4-bromo-5-(bromomethylene)-3-butyl-2(5h)-furanone,Pseudomonas putida,1
+86,1,87,2,"(e)-1-[6-[(3-acetyl-2,4,6-trihydroxy-5-methylphenyl)methyl]-5,7-dihydroxy-2,2-dimethyl-2h-1-benzopyran-8-yl]-3-phenyl-2-propen-1-one",Acinetobacter baumannii,1
+86,121,87,122,"(e)-1-[6-[(3-acetyl-2,4,6-trihydroxy-5-methylphenyl)methyl]-5,7-dihydroxy-2,2-dimethyl-2h-1-benzopyran-8-yl]-3-phenyl-2-propen-1-one",Pseudomonas aeruginosa,1
+87,163,88,164,(e)-3-decen-2-one,Vibrio cholerae,1
+87,164,88,165,(e)-3-decen-2-one,Vibrio harveyi,1
+88,66,89,67,(e)-chalcone,Haemophilus influenzae,1
+90,139,91,140,"(r)-2,3-diaminopropanoic acid",Staphylococcus aureus,1
+92,139,93,140,(r)-2-amino-3-cyclopentylpropanoic acid,Staphylococcus aureus,1
+93,62,94,63,(rw)4d,Escherichia coli,1
+94,144,95,145,(z)-3-(bromomethylene) isobenzofuran-1(3h)-one,Staphylococcus epidermidis,1
+95,144,96,145,(z)-3-bromo-5-(bromomethylene) furan-2(5h)-one,Staphylococcus epidermidis,1
+96,130,97,131,(z)-4-bromo-5-(bromomethylene)-3-(1-bromobutyl)-2(5h)-furanone,Salmonella enterica,1
+97,130,98,131,(z)-4-bromo-5-(bromomethylene)-3-(1-bromoethyl)-2(5h)-furanone,Salmonella enterica,1
+98,130,99,131,(z)-4-bromo-5-(bromomethylene)-3-(1-bromohexyl)-2(5h)-furanone,Salmonella enterica,1
+99,130,100,131,(z)-4-bromo-5-(bromomethylene)-3-ethyl-2(5h)-furanone,Salmonella enterica,1
+100,62,101,63,(z)-4-bromo-5-(bromomethylene)-3-methylfuran-2(5h)-one,Escherichia coli,1
+100,121,101,122,(z)-4-bromo-5-(bromomethylene)-3-methylfuran-2(5h)-one,Pseudomonas aeruginosa,1
+101,144,102,145,(z)-5-(bromomethylene)-3-(hydroxymethyl]thiophen-2(5h)- one,Staphylococcus epidermidis,1
+102,144,103,145,(z)-5-(chloromethylene) furan-2(5h)-one,Staphylococcus epidermidis,1
+105,1,106,2,"1,1,6,6,7,7-hexahydroxy-5,5-diisopropyl-3,3-dimethyl-2,2-binaphthalene-8,8-dicarbaldehyde",Acinetobacter baumannii,1
+105,121,106,122,"1,1,6,6,7,7-hexahydroxy-5,5-diisopropyl-3,3-dimethyl-2,2-binaphthalene-8,8-dicarbaldehyde",Pseudomonas aeruginosa,1
+107,19,108,20,"1,3-bis[3-chloro-5-(1,3-dichloropropane-2-yloxy)-2(5h)-furanone-4-ylsulfonyl]propane",Bacillus subtilis,1
+108,150,109,151,"1,3-dim-tolyurea",Streptococcus mutans,1
+109,19,110,20,"1,3-dimethyl-6-(4-methylphenyl)-5-[3-(4-methylphenyl)-1-phenyl-1h-pyrazol-4-yl]-1h,2h,3h,4h,5h,6h-pyrimido[4,5-d][1,3]diazine-2,4-dione",Bacillus subtilis,1
+109,103,110,104,"1,3-dimethyl-6-(4-methylphenyl)-5-[3-(4-methylphenyl)-1-phenyl-1h-pyrazol-4-yl]-1h,2h,3h,4h,5h,6h-pyrimido[4,5-d][1,3]diazine-2,4-dione",Micrococcus luteus,1
+109,139,110,140,"1,3-dimethyl-6-(4-methylphenyl)-5-[3-(4-methylphenyl)-1-phenyl-1h-pyrazol-4-yl]-1h,2h,3h,4h,5h,6h-pyrimido[4,5-d][1,3]diazine-2,4-dione",Staphylococcus aureus,1
+110,19,111,20,"1,3-dimethyl-6-(4-methylphenyl)-5-[3-(4-nitrophenyl)-1-phenyl-1h-pyrazol-4-yl]-1h,2h,3h,4h,5h,6h-pyrimido[4,5-d][1,3]diazine-2,4-dione",Bacillus subtilis,1
+110,103,111,104,"1,3-dimethyl-6-(4-methylphenyl)-5-[3-(4-nitrophenyl)-1-phenyl-1h-pyrazol-4-yl]-1h,2h,3h,4h,5h,6h-pyrimido[4,5-d][1,3]diazine-2,4-dione",Micrococcus luteus,1
+110,139,111,140,"1,3-dimethyl-6-(4-methylphenyl)-5-[3-(4-nitrophenyl)-1-phenyl-1h-pyrazol-4-yl]-1h,2h,3h,4h,5h,6h-pyrimido[4,5-d][1,3]diazine-2,4-dione",Staphylococcus aureus,1
+112,62,113,63,"1-(2-chloroacetyl)-5-methylindoline-2,3-dione",Escherichia coli,1
+112,121,113,122,"1-(2-chloroacetyl)-5-methylindoline-2,3-dione",Pseudomonas aeruginosa,1
+113,62,114,63,"1-(2-chloroacetyl)indoline-2,3-dione",Escherichia coli,1
+113,121,114,122,"1-(2-chloroacetyl)indoline-2,3-dione",Pseudomonas aeruginosa,1
+114,121,115,122,"1-(3,5-dinitrophenyl)ethan-1-one",Pseudomonas aeruginosa,1
+115,121,116,122,1-(4-amino-2-hydroxyphenyl)ethan-1-one,Pseudomonas aeruginosa,1
+116,150,117,151,1-(4-chlorophenyl)-3-m-tolyurea,Streptococcus mutans,1
+117,150,118,151,1-(4-methoxyphenyl)-3-m-tolyurea,Streptococcus mutans,1
+118,150,119,151,1-(4-methoxyphenyl)-3-p-tolyurea,Streptococcus mutans,1
+119,121,120,122,1-(6-aminopyridin-3-yl)ethan-1-one,Pseudomonas aeruginosa,1
+120,121,121,122,1-(pyrazin-2-yl)ethan-1-one,Pseudomonas aeruginosa,1
+121,121,122,122,1-(pyridin-4-yl)ethan-1-one,Pseudomonas aeruginosa,1
+122,56,123,57,"1-[2-(2,4-dichlorophenyl)-5-(3,4,5-trimethoxyphenyl)-1,3,4-oxadiazol-3(2h)-yl]ethanone",Enterococcus faecalis,1
+122,121,123,122,"1-[2-(2,4-dichlorophenyl)-5-(3,4,5-trimethoxyphenyl)-1,3,4-oxadiazol-3(2h)-yl]ethanone",Pseudomonas aeruginosa,1
+122,139,123,140,"1-[2-(2,4-dichlorophenyl)-5-(3,4,5-trimethoxyphenyl)-1,3,4-oxadiazol-3(2h)-yl]ethanone",Staphylococcus aureus,1
+122,144,123,145,"1-[2-(2,4-dichlorophenyl)-5-(3,4,5-trimethoxyphenyl)-1,3,4-oxadiazol-3(2h)-yl]ethanone",Staphylococcus epidermidis,1
+122,150,123,151,"1-[2-(2,4-dichlorophenyl)-5-(3,4,5-trimethoxyphenyl)-1,3,4-oxadiazol-3(2h)-yl]ethanone",Streptococcus mutans,1
+123,56,124,57,"1-[2-(2-nitrophenyl)-5-phenyl-1,3,4-oxadiazol-3(2h)-yl]ethanone",Enterococcus faecalis,1
+123,121,124,122,"1-[2-(2-nitrophenyl)-5-phenyl-1,3,4-oxadiazol-3(2h)-yl]ethanone",Pseudomonas aeruginosa,1
+123,139,124,140,"1-[2-(2-nitrophenyl)-5-phenyl-1,3,4-oxadiazol-3(2h)-yl]ethanone",Staphylococcus aureus,1
+123,144,124,145,"1-[2-(2-nitrophenyl)-5-phenyl-1,3,4-oxadiazol-3(2h)-yl]ethanone",Staphylococcus epidermidis,1
+123,150,124,151,"1-[2-(2-nitrophenyl)-5-phenyl-1,3,4-oxadiazol-3(2h)-yl]ethanone",Streptococcus mutans,1
+124,56,125,57,"1-[2-(3,5-dichlorophenyl)-5-(3,4,5-trimethoxyphenyl)-1,3,4-oxadiazol-3(2h)-yl]ethanone",Enterococcus faecalis,1
+124,121,125,122,"1-[2-(3,5-dichlorophenyl)-5-(3,4,5-trimethoxyphenyl)-1,3,4-oxadiazol-3(2h)-yl]ethanone",Pseudomonas aeruginosa,1
+124,139,125,140,"1-[2-(3,5-dichlorophenyl)-5-(3,4,5-trimethoxyphenyl)-1,3,4-oxadiazol-3(2h)-yl]ethanone",Staphylococcus aureus,1
+124,144,125,145,"1-[2-(3,5-dichlorophenyl)-5-(3,4,5-trimethoxyphenyl)-1,3,4-oxadiazol-3(2h)-yl]ethanone",Staphylococcus epidermidis,1
+124,150,125,151,"1-[2-(3,5-dichlorophenyl)-5-(3,4,5-trimethoxyphenyl)-1,3,4-oxadiazol-3(2h)-yl]ethanone",Streptococcus mutans,1
+125,56,126,57,"1-[2-(3-bromo-4-hydroxy-5-methoxyphenyl)-5-(3,4,5-trimethoxyphenyl)-1,3,4-oxadiazol-3(2h)-yl]ethanone",Enterococcus faecalis,1
+125,121,126,122,"1-[2-(3-bromo-4-hydroxy-5-methoxyphenyl)-5-(3,4,5-trimethoxyphenyl)-1,3,4-oxadiazol-3(2h)-yl]ethanone",Pseudomonas aeruginosa,1
+125,139,126,140,"1-[2-(3-bromo-4-hydroxy-5-methoxyphenyl)-5-(3,4,5-trimethoxyphenyl)-1,3,4-oxadiazol-3(2h)-yl]ethanone",Staphylococcus aureus,1
+125,144,126,145,"1-[2-(3-bromo-4-hydroxy-5-methoxyphenyl)-5-(3,4,5-trimethoxyphenyl)-1,3,4-oxadiazol-3(2h)-yl]ethanone",Staphylococcus epidermidis,1
+125,150,126,151,"1-[2-(3-bromo-4-hydroxy-5-methoxyphenyl)-5-(3,4,5-trimethoxyphenyl)-1,3,4-oxadiazol-3(2h)-yl]ethanone",Streptococcus mutans,1
+126,56,127,57,"1-[2-(naphthalen-1-yl)-5-(3,4,5-trimethoxyphenyl)-1,3,4-oxadiazol-3(2h)-yl]ethanone",Enterococcus faecalis,1
+126,121,127,122,"1-[2-(naphthalen-1-yl)-5-(3,4,5-trimethoxyphenyl)-1,3,4-oxadiazol-3(2h)-yl]ethanone",Pseudomonas aeruginosa,1
+126,139,127,140,"1-[2-(naphthalen-1-yl)-5-(3,4,5-trimethoxyphenyl)-1,3,4-oxadiazol-3(2h)-yl]ethanone",Staphylococcus aureus,1
+126,144,127,145,"1-[2-(naphthalen-1-yl)-5-(3,4,5-trimethoxyphenyl)-1,3,4-oxadiazol-3(2h)-yl]ethanone",Staphylococcus epidermidis,1
+126,150,127,151,"1-[2-(naphthalen-1-yl)-5-(3,4,5-trimethoxyphenyl)-1,3,4-oxadiazol-3(2h)-yl]ethanone",Streptococcus mutans,1
+127,150,128,151,1-mesityl-3(4-nitrophenyl)urea,Streptococcus mutans,1
+128,121,129,122,1-methanesulfonyl-4-methylbenzene,Pseudomonas aeruginosa,1
+129,5,130,6,1-methyl-4-({[(4-methylphenyl)methyl]disulfanyl}methyl)benzene,Actinomyces oris,1
+129,150,130,151,1-methyl-4-({[(4-methylphenyl)methyl]disulfanyl}methyl)benzene,Streptococcus mutans,1
+130,19,131,20,1-{2-[(e)-2-(4-chlorophenyl)ethenyl]-4-phenylquinolin-3-yl}ethan-1-one,Bacillus subtilis,1
+130,62,131,63,1-{2-[(e)-2-(4-chlorophenyl)ethenyl]-4-phenylquinolin-3-yl}ethan-1-one,Escherichia coli,1
+130,93,131,94,1-{2-[(e)-2-(4-chlorophenyl)ethenyl]-4-phenylquinolin-3-yl}ethan-1-one,Klebsiella planticola,1
+130,103,131,104,1-{2-[(e)-2-(4-chlorophenyl)ethenyl]-4-phenylquinolin-3-yl}ethan-1-one,Micrococcus luteus,1
+130,121,131,122,1-{2-[(e)-2-(4-chlorophenyl)ethenyl]-4-phenylquinolin-3-yl}ethan-1-one,Pseudomonas aeruginosa,1
+130,139,131,140,1-{2-[(e)-2-(4-chlorophenyl)ethenyl]-4-phenylquinolin-3-yl}ethan-1-one,Staphylococcus aureus,1
+131,19,132,20,1-{2-[(e)-2-(4-hydroxy-3-methoxyphenyl)ethenyl]-4-phenylquinolin-3-yl}ethan-1-one,Bacillus subtilis,1
+131,62,132,63,1-{2-[(e)-2-(4-hydroxy-3-methoxyphenyl)ethenyl]-4-phenylquinolin-3-yl}ethan-1-one,Escherichia coli,1
+131,93,132,94,1-{2-[(e)-2-(4-hydroxy-3-methoxyphenyl)ethenyl]-4-phenylquinolin-3-yl}ethan-1-one,Klebsiella planticola,1
+131,103,132,104,1-{2-[(e)-2-(4-hydroxy-3-methoxyphenyl)ethenyl]-4-phenylquinolin-3-yl}ethan-1-one,Micrococcus luteus,1
+131,121,132,122,1-{2-[(e)-2-(4-hydroxy-3-methoxyphenyl)ethenyl]-4-phenylquinolin-3-yl}ethan-1-one,Pseudomonas aeruginosa,1
+131,139,132,140,1-{2-[(e)-2-(4-hydroxy-3-methoxyphenyl)ethenyl]-4-phenylquinolin-3-yl}ethan-1-one,Staphylococcus aureus,1
+132,19,133,20,1-{2-[(e)-2-(4-methoxyphenyl)ethenyl]-4-phenylquinolin-3-yl}ethan-1-one,Bacillus subtilis,1
+132,62,133,63,1-{2-[(e)-2-(4-methoxyphenyl)ethenyl]-4-phenylquinolin-3-yl}ethan-1-one,Escherichia coli,1
+132,93,133,94,1-{2-[(e)-2-(4-methoxyphenyl)ethenyl]-4-phenylquinolin-3-yl}ethan-1-one,Klebsiella planticola,1
+132,103,133,104,1-{2-[(e)-2-(4-methoxyphenyl)ethenyl]-4-phenylquinolin-3-yl}ethan-1-one,Micrococcus luteus,1
+132,121,133,122,1-{2-[(e)-2-(4-methoxyphenyl)ethenyl]-4-phenylquinolin-3-yl}ethan-1-one,Pseudomonas aeruginosa,1
+132,139,133,140,1-{2-[(e)-2-(4-methoxyphenyl)ethenyl]-4-phenylquinolin-3-yl}ethan-1-one,Staphylococcus aureus,1
+133,19,134,20,"1-{2-[(e)-2-[3,5-bis(trifluoromethyl)phenyl]ethenyl]-4-phenylquinolin-3-yl}ethan-1-one",Bacillus subtilis,1
+133,62,134,63,"1-{2-[(e)-2-[3,5-bis(trifluoromethyl)phenyl]ethenyl]-4-phenylquinolin-3-yl}ethan-1-one",Escherichia coli,1
+133,93,134,94,"1-{2-[(e)-2-[3,5-bis(trifluoromethyl)phenyl]ethenyl]-4-phenylquinolin-3-yl}ethan-1-one",Klebsiella planticola,1
+133,103,134,104,"1-{2-[(e)-2-[3,5-bis(trifluoromethyl)phenyl]ethenyl]-4-phenylquinolin-3-yl}ethan-1-one",Micrococcus luteus,1
+133,121,134,122,"1-{2-[(e)-2-[3,5-bis(trifluoromethyl)phenyl]ethenyl]-4-phenylquinolin-3-yl}ethan-1-one",Pseudomonas aeruginosa,1
+133,139,134,140,"1-{2-[(e)-2-[3,5-bis(trifluoromethyl)phenyl]ethenyl]-4-phenylquinolin-3-yl}ethan-1-one",Staphylococcus aureus,1
+134,19,135,20,1-{4-phenyl-2-[(e)-2-[4-(trifluoromethoxy)phenyl]ethenyl]quinolin-3-yl}ethan-1-one,Bacillus subtilis,1
+134,62,135,63,1-{4-phenyl-2-[(e)-2-[4-(trifluoromethoxy)phenyl]ethenyl]quinolin-3-yl}ethan-1-one,Escherichia coli,1
+134,93,135,94,1-{4-phenyl-2-[(e)-2-[4-(trifluoromethoxy)phenyl]ethenyl]quinolin-3-yl}ethan-1-one,Klebsiella planticola,1
+134,103,135,104,1-{4-phenyl-2-[(e)-2-[4-(trifluoromethoxy)phenyl]ethenyl]quinolin-3-yl}ethan-1-one,Micrococcus luteus,1
+134,121,135,122,1-{4-phenyl-2-[(e)-2-[4-(trifluoromethoxy)phenyl]ethenyl]quinolin-3-yl}ethan-1-one,Pseudomonas aeruginosa,1
+134,139,135,140,1-{4-phenyl-2-[(e)-2-[4-(trifluoromethoxy)phenyl]ethenyl]quinolin-3-yl}ethan-1-one,Staphylococcus aureus,1
+135,19,136,20,"1-{6-nitro-4-phenyl-2-[(e)-2-(3,4,5-trimethoxyphenyl)ethenyl]quinolin-3-yl}ethan-1-one",Bacillus subtilis,1
+135,62,136,63,"1-{6-nitro-4-phenyl-2-[(e)-2-(3,4,5-trimethoxyphenyl)ethenyl]quinolin-3-yl}ethan-1-one",Escherichia coli,1
+135,93,136,94,"1-{6-nitro-4-phenyl-2-[(e)-2-(3,4,5-trimethoxyphenyl)ethenyl]quinolin-3-yl}ethan-1-one",Klebsiella planticola,1
+135,103,136,104,"1-{6-nitro-4-phenyl-2-[(e)-2-(3,4,5-trimethoxyphenyl)ethenyl]quinolin-3-yl}ethan-1-one",Micrococcus luteus,1
+135,121,136,122,"1-{6-nitro-4-phenyl-2-[(e)-2-(3,4,5-trimethoxyphenyl)ethenyl]quinolin-3-yl}ethan-1-one",Pseudomonas aeruginosa,1
+135,139,136,140,"1-{6-nitro-4-phenyl-2-[(e)-2-(3,4,5-trimethoxyphenyl)ethenyl]quinolin-3-yl}ethan-1-one",Staphylococcus aureus,1
+136,19,137,20,1-{6-nitro-4-phenyl-2-[(e)-2-[4-(trifluoromethoxy)phenyl]ethenyl]quinolin-3-yl}ethan-1-one,Bacillus subtilis,1
+136,62,137,63,1-{6-nitro-4-phenyl-2-[(e)-2-[4-(trifluoromethoxy)phenyl]ethenyl]quinolin-3-yl}ethan-1-one,Escherichia coli,1
+136,93,137,94,1-{6-nitro-4-phenyl-2-[(e)-2-[4-(trifluoromethoxy)phenyl]ethenyl]quinolin-3-yl}ethan-1-one,Klebsiella planticola,1
+136,103,137,104,1-{6-nitro-4-phenyl-2-[(e)-2-[4-(trifluoromethoxy)phenyl]ethenyl]quinolin-3-yl}ethan-1-one,Micrococcus luteus,1
+136,121,137,122,1-{6-nitro-4-phenyl-2-[(e)-2-[4-(trifluoromethoxy)phenyl]ethenyl]quinolin-3-yl}ethan-1-one,Pseudomonas aeruginosa,1
+136,139,137,140,1-{6-nitro-4-phenyl-2-[(e)-2-[4-(trifluoromethoxy)phenyl]ethenyl]quinolin-3-yl}ethan-1-one,Staphylococcus aureus,1
+137,121,138,122,1010cys,Pseudomonas aeruginosa,1
+138,121,139,122,11(r)-hydroxy-12(20)-en-knightal,Pseudomonas aeruginosa,1
+138,139,139,140,11(r)-hydroxy-12(20)-en-knightal,Staphylococcus aureus,1
+138,164,139,165,11(r)-hydroxy-12(20)-en-knightal,Vibrio harveyi,1
+139,121,140,122,11(r)-hydroxy-12(20)-en-knightol acetate,Pseudomonas aeruginosa,1
+139,139,140,140,11(r)-hydroxy-12(20)-en-knightol acetate,Staphylococcus aureus,1
+139,164,140,165,11(r)-hydroxy-12(20)-en-knightol acetate,Vibrio harveyi,1
+140,121,141,122,12-hydroxy decyl beta-maltose,Pseudomonas aeruginosa,1
+141,121,142,122,12-methyltetradecanoic acid,Pseudomonas aeruginosa,1
+142,121,143,122,"13-(2-chloro-6-methoxyquinolin-3-yl)-3,3-dimethyl-1h,2h,3h,4h,4ah,6h,11h,13h,13ah-indazolo[1,2-b]phthalazine-1,6,11-trione",Pseudomonas aeruginosa,1
+143,121,144,122,"13-(2-chloro-6-methylquinolin-3-yl)-3,3-dimethyl-1h,2h,3h,4h,6h,11h,13h-indazolo[1,2-b]phthalazine-1,6,11-trione",Pseudomonas aeruginosa,1
+144,121,145,122,"13-(2-chloro-7-methoxyquinolin-3-yl)-3,3-dimethyl-1h,2h,3h,4h,6h,11h,13h-indazolo[1,2-b]phthalazine-1,6,11-trione",Pseudomonas aeruginosa,1
+145,121,146,122,"13-(2-chloro-7-methylquinolin-3-yl)-3,3-dimethyl-1h,2h,3h,4h,6h,11h,13h-indazolo[1,2-b]phthalazine-1,6,11-trione",Pseudomonas aeruginosa,1
+146,121,147,122,"13-(2-chloro-8a-methyl-4a,8a-dihydroquinolin-3-yl)-3,3-dimethyl-1h,2h,3h,4h,6h,11h,13h-indazolo[1,2-b]phthalazine-1,6,11-trione",Pseudomonas aeruginosa,1
+147,121,148,122,"13-(2-chloroquinolin-3-yl)-3,3-dimethyl-1h,2h,3h,4h,6h,11h,13h-indazolo[1,2-b]phthalazine-1,6,11-trione",Pseudomonas aeruginosa,1
+148,121,149,122,13-methyltetradecanoic acid,Pseudomonas aeruginosa,1
+149,121,150,122,"13-{7-methoxy-[1,2,3,4]tetrazolo[1,5-a]quinolin-4-yl}-3,3-dimethyl-1h,2h,3h,4h,6h,11h,13h-indazolo[1,2-b]phthalazine-1,6,11-trione",Pseudomonas aeruginosa,1
+150,121,151,122,"13-{8-methoxy-[1,2,3,4]tetrazolo[1,5-a]quinolin-4-yl}-3,3-dimethyl-1h,2h,3h,4h,6h,11h,13h-indazolo[1,2-b]phthalazine-1,6,11-trione",Pseudomonas aeruginosa,1
+151,121,152,122,"14,15,29,30-tetrahydro-5h,20h-dibenzo[h,s]bis([1,2,3]triazolo)[5,1-c:5_,1_-n][1,4,7,12,15,18]hexaazacyclodocosine-6,12,13,21,27,28(7h,22h)-hexaone",Pseudomonas aeruginosa,1
+152,121,153,122,14-alpha-lipoyl andrographolide,Pseudomonas aeruginosa,1
+153,121,154,122,"14-dehydroxy-11,12-didehydroandrographolide- 3,19-bis(succinic acid) potasium sodium salt",Pseudomonas aeruginosa,1
+154,121,155,122,14-glycinyl andrographolide hydrochloride,Pseudomonas aeruginosa,1
+155,139,156,140,16p,Staphylococcus aureus,1
+155,144,156,145,16p,Staphylococcus epidermidis,1
+156,139,157,140,16p-ac,Staphylococcus aureus,1
+156,144,157,145,16p-ac,Staphylococcus epidermidis,1
+157,139,158,140,17-deacetyl norgestimate,Staphylococcus aureus,1
+157,144,158,145,17-deacetyl norgestimate,Staphylococcus epidermidis,1
+158,6,159,7,2(5h)-furanone,Aeromonas hydrophila,1
+158,67,159,68,2(5h)-furanone,Hafnia alvei,1
+159,121,160,122,"2,2 -dipyridyl",Pseudomonas aeruginosa,1
+159,139,160,140,"2,2 -dipyridyl",Staphylococcus aureus,1
+160,139,161,140,"2,3,4,5,6-pentafluoro-l-phenylalanine",Staphylococcus aureus,1
+161,121,162,122,"2,3-dihydroxybenzoic acid",Pseudomonas aeruginosa,1
+161,139,162,140,"2,3-dihydroxybenzoic acid",Staphylococcus aureus,1
+162,139,163,140,"2,4,5-trifluorophenylalanine",Staphylococcus aureus,1
+164,139,165,140,"2,4-difluorophenylalanine",Staphylococcus aureus,1
+165,139,166,140,"2,4-dimethylphenylalanine",Staphylococcus aureus,1
+167,121,168,122,"2,5-bis(4,5-dibromo-1-methyl-1h-pyrrol-2-yl)-1,3,4-oxadiazole",Pseudomonas aeruginosa,1
+167,139,168,140,"2,5-bis(4,5-dibromo-1-methyl-1h-pyrrol-2-yl)-1,3,4-oxadiazole",Staphylococcus aureus,1
+168,139,169,140,2- geranyloxy-1-(2-methylbutanoyl)phloroglucinol,Staphylococcus aureus,1
+168,144,169,145,2- geranyloxy-1-(2-methylbutanoyl)phloroglucinol,Staphylococcus epidermidis,1
+169,121,170,122,"2-((3,4-dichlorophenyl)sulfonyl)-4-(1h-tetrazol-1-yl)pyrimidine",Pseudomonas aeruginosa,1
+171,121,172,122,2-(2-(2-azidoacetamido)-5-bromophenyl)-2-oxo-n-(prop-2-yn-1-yl)acetamide,Pseudomonas aeruginosa,1
+172,121,173,122,2-(2-(2-azidoacetamido)-5-fluorophenyl)-2-oxo-n-( prop-2-yn-1-yl)acetamide,Pseudomonas aeruginosa,1
+173,121,174,122,2-(2-(2-azidoacetamido)-5-methylphenyl)-2-oxo-n-(prop-2-yn-1-yl)acetamide,Pseudomonas aeruginosa,1
+174,62,175,63,2-(2-(2-azidoacetamido)-5-nitrophenyl)-2-oxo-n-(prop-2-yn-1-yl)acetamide,Escherichia coli,1
+174,121,175,122,2-(2-(2-azidoacetamido)-5-nitrophenyl)-2-oxo-n-(prop-2-yn-1-yl)acetamide,Pseudomonas aeruginosa,1
+175,121,176,122,2-(2-(2-azidoacetamido)phenyl)-2-oxo-n-(prop-2-yn-1-yl)acetamide,Pseudomonas aeruginosa,1
+176,62,177,63,2-(2-(2-chloroacetamido)-5-fluorophenyl)-2-oxo-n-( prop-2-yn-1-yl)acetamide,Escherichia coli,1
+176,121,177,122,2-(2-(2-chloroacetamido)-5-fluorophenyl)-2-oxo-n-( prop-2-yn-1-yl)acetamide,Pseudomonas aeruginosa,1
+177,62,178,63,2-(2-(2-chloroacetamido)-5-methylphenyl)-2-oxo-n-( prop-2-yn- 1-yl)acetamide,Escherichia coli,1
+177,121,178,122,2-(2-(2-chloroacetamido)-5-methylphenyl)-2-oxo-n-( prop-2-yn- 1-yl)acetamide,Pseudomonas aeruginosa,1
+178,62,179,63,2-(2-(2-chloroacetamido)-5-nitrophenyl)-2-oxo-n-( prop-2-yn-1-yl)acetamide,Escherichia coli,1
+179,62,180,63,2-(2-(2-chloroacetamido)phenyl )-2-oxo-n-( prop-2-yn-1-yl )acetamide,Escherichia coli,1
+179,121,180,122,2-(2-(2-chloroacetamido)phenyl )-2-oxo-n-( prop-2-yn-1-yl )acetamide,Pseudomonas aeruginosa,1
+180,121,181,122,"2-(2-chloro-5-fluorophenyl)-5-(4,5-dibromo-1-methyl-1h-pyrrol-2-yl)-1,3,4-oxadiazole",Pseudomonas aeruginosa,1
+180,139,181,140,"2-(2-chloro-5-fluorophenyl)-5-(4,5-dibromo-1-methyl-1h-pyrrol-2-yl)-1,3,4-oxadiazole",Staphylococcus aureus,1
+181,161,182,162,2-(2-thienylsulfonyl)ethanethioamide,Vibrio anguillarum,1
+181,166,182,167,2-(2-thienylsulfonyl)ethanethioamide,Vibrio vulnificus,1
+182,121,183,122,"2-(4,5-dibromo-1-methyl-1h-pyrrol-2-yl)-5-(2,4-dichlorophenyl)-1,3,4-oxadiazole",Pseudomonas aeruginosa,1
+182,139,183,140,"2-(4,5-dibromo-1-methyl-1h-pyrrol-2-yl)-5-(2,4-dichlorophenyl)-1,3,4-oxadiazole",Staphylococcus aureus,1
+183,121,184,122,"2-(4,5-dibromo-1-methyl-1h-pyrrol-2-yl)-5-(4-methoxyphenyl)-1,3,4-oxadiazole",Pseudomonas aeruginosa,1
+183,139,184,140,"2-(4,5-dibromo-1-methyl-1h-pyrrol-2-yl)-5-(4-methoxyphenyl)-1,3,4-oxadiazole",Staphylococcus aureus,1
+184,121,185,122,"2-(4,5-dibromo-1-methyl-1h-pyrrol-2-yl)-5-(ethylthio)-1,3,4-oxadiazole",Pseudomonas aeruginosa,1
+184,139,185,140,"2-(4,5-dibromo-1-methyl-1h-pyrrol-2-yl)-5-(ethylthio)-1,3,4-oxadiazole",Staphylococcus aureus,1
+185,121,186,122,"2-(4,5-dibromo-1-methyl-1h-pyrrol-2-yl)-5-(methylthio)-1,3,4-oxadiazole",Pseudomonas aeruginosa,1
+185,139,186,140,"2-(4,5-dibromo-1-methyl-1h-pyrrol-2-yl)-5-(methylthio)-1,3,4-oxadiazole",Staphylococcus aureus,1
+186,121,187,122,"2-(4,5-dibromo-1-methyl-1h-pyrrol-2-yl)-5-(phenylthio)-1,3,4-oxadiazole",Pseudomonas aeruginosa,1
+186,139,187,140,"2-(4,5-dibromo-1-methyl-1h-pyrrol-2-yl)-5-(phenylthio)-1,3,4-oxadiazole",Staphylococcus aureus,1
+187,121,188,122,"2-(4,5-dibromo-1-methyl-1h-pyrrol-2-yl)-5-(pyridin-4-yl)-1,3,4-oxadiazole",Pseudomonas aeruginosa,1
+187,139,188,140,"2-(4,5-dibromo-1-methyl-1h-pyrrol-2-yl)-5-(pyridin-4-yl)-1,3,4-oxadiazole",Staphylococcus aureus,1
+188,121,189,122,"2-(4,5-dibromo-1-methyl-1h-pyrrol-2-yl)-5-phenyl-1,3,4-oxadiazole",Pseudomonas aeruginosa,1
+188,139,189,140,"2-(4,5-dibromo-1-methyl-1h-pyrrol-2-yl)-5-phenyl-1,3,4-oxadiazole",Staphylococcus aureus,1
+189,121,190,122,"2-(4,5-dibromo-1-methyl-1h-pyrrol-2-yl)-5-styryl-1,3,4-oxadiazole",Pseudomonas aeruginosa,1
+189,139,190,140,"2-(4,5-dibromo-1-methyl-1h-pyrrol-2-yl)-5-styryl-1,3,4-oxadiazole",Staphylococcus aureus,1
+190,121,191,122,"2-(4,5-dibromo-1-methyl-1h-pyrrol-2yl)-5-(4-nitrophenyl)-1,3,4-oxadiazole",Pseudomonas aeruginosa,1
+190,139,191,140,"2-(4,5-dibromo-1-methyl-1h-pyrrol-2yl)-5-(4-nitrophenyl)-1,3,4-oxadiazole",Staphylococcus aureus,1
+191,121,192,122,"2-(4-(trifluoromethyl)phenyl)-n-((2r,3r,4s,5s,6r)-2,4,5-trihydroxy-6-(hydroxymethyl)tetrahydro-2h-pyran-3-yl)acetamide",Pseudomonas aeruginosa,1
+192,121,193,122,"2-(4-bromophenyl)-n-((2r,3r,4s,5s,6r)-2,4,5-trihydroxy-6-(hydroxymethyl)tetrahydro-2h-pyran-3-yl)acetamide",Pseudomonas aeruginosa,1
+193,121,194,122,"2-(4-chlorophenyl)-5-(4,5-dibromo-1-methyl-1h-pyrrol-2-yl)-1,3,4-oxadiazole",Pseudomonas aeruginosa,1
+193,139,194,140,"2-(4-chlorophenyl)-5-(4,5-dibromo-1-methyl-1h-pyrrol-2-yl)-1,3,4-oxadiazole",Staphylococcus aureus,1
+194,121,195,122,"2-(4-chlorophenyl)-n-((2r,3r,4s,5s,6r)-2,4,5-trihydroxy-6-(hydroxymethyl)tetrahydro-2h-pyran-3-yl)acetamide",Pseudomonas aeruginosa,1
+195,121,196,122,"2-(4-fluorophenyl)-n-((2r,3r,4s,5s,6r)-2,4,5-trihydroxy-6-(hydroxymethyl)tetrahydro-2h-pyran-3-yl)acetamide",Pseudomonas aeruginosa,1
+196,121,197,122,"2-(4-methoxyphenyl)-n-((2r,3r,4s,5s,6r)-2,4,5-trihydroxy-6-(hydroxymethyl)tetrahydro-2h-pyran-3-yl)acetamide",Pseudomonas aeruginosa,1
+197,149,198,150,"2-(4-methoxyphenyl)-n-(3-{[2-(4-methoxyphenyl)ethyl]imino}-1,4-dihydro-2-quinox alinylidene)ethanamine",Streptococcus gordonii,1
+197,150,198,151,"2-(4-methoxyphenyl)-n-(3-{[2-(4-methoxyphenyl)ethyl]imino}-1,4-dihydro-2-quinox alinylidene)ethanamine",Streptococcus mutans,1
+197,156,198,157,"2-(4-methoxyphenyl)-n-(3-{[2-(4-methoxyphenyl)ethyl]imino}-1,4-dihydro-2-quinox alinylidene)ethanamine",Streptococcus sanguinis,1
+198,121,199,122,"2-(5-(4,5-dibromo-1-methyl-1h-pyrrol-2-yl)-1,3,4-oxadiazole-2-yl)phenol",Pseudomonas aeruginosa,1
+198,139,199,140,"2-(5-(4,5-dibromo-1-methyl-1h-pyrrol-2-yl)-1,3,4-oxadiazole-2-yl)phenol",Staphylococcus aureus,1
+199,121,200,122,2-(5-bromo-2-(2-chloroacetamido)phenyl )-2-oxo-n-( prop-2-yn-1-yl)acetamide,Pseudomonas aeruginosa,1
+200,62,201,63,2-(5-chloro-2-(2-chloroacetamido)phenyl )-2-oxo-n-( prop-2-yn-1-yl)acetamide,Escherichia coli,1
+201,139,202,140,2-(aminomethyl)-l-phenylalanine,Staphylococcus aureus,1
+202,121,203,122,"2-(hexylsulfonyl)-4-(1h-1,2,3-triazol-1-yl)pyrimidine",Pseudomonas aeruginosa,1
+203,139,204,140,2-(trifluoromethyl)-d-phenylalanine,Staphylococcus aureus,1
+205,139,206,140,2-amino-3-(3-chlorophenyl)propanoic acid,Staphylococcus aureus,1
+206,139,207,140,2-amino-3-(3-nitrophenyl)propanoic acid,Staphylococcus aureus,1
+207,5,208,6,2-amino-3-(4-methylbenzenesulfinyl)propanoic acid,Actinomyces oris,1
+207,150,208,151,2-amino-3-(4-methylbenzenesulfinyl)propanoic acid,Streptococcus mutans,1
+208,150,209,151,2-amino-3-(prop-2-ene-1-sulfinyl)propanoic acid,Streptococcus mutans,1
+209,150,210,151,2-amino-3-(propane-1-sulfinyl)propanoic acid,Streptococcus mutans,1
+210,27,211,28,2-amino-4-chlorobenzoic acid,Burkholderia cenocepacia,1
+210,30,211,31,2-amino-4-chlorobenzoic acid,Burkholderia multivorans,1
+211,139,212,140,2-amino-5-methoxy-5-oxopentanoic acid,Staphylococcus aureus,1
+212,27,213,28,2-amino-6-chlorobenzoic acid,Burkholderia cenocepacia,1
+212,30,213,31,2-amino-6-chlorobenzoic acid,Burkholderia multivorans,1
+212,121,213,122,2-amino-6-chlorobenzoic acid,Pseudomonas aeruginosa,1
+213,27,214,28,2-amino-6-fluorobenzoic acid,Burkholderia cenocepacia,1
+213,30,214,31,2-amino-6-fluorobenzoic acid,Burkholderia multivorans,1
+214,150,215,151,2-amino-imidazole/ triazole conjugate,Streptococcus mutans,1
+215,121,216,122,"2-benzyl-5-(4,5-dibromo-1-methyl-1h-pyrrol-2-yl)-1,3,4-oxadiazole",Pseudomonas aeruginosa,1
+215,139,216,140,"2-benzyl-5-(4,5-dibromo-1-methyl-1h-pyrrol-2-yl)-1,3,4-oxadiazole",Staphylococcus aureus,1
+216,139,217,140,"2-bromo-4-methyl-6-(3,4,5-tribromo-1h-pyrrole-2-carbonyl)phenol",Staphylococcus aureus,1
+216,144,217,145,"2-bromo-4-methyl-6-(3,4,5-tribromo-1h-pyrrole-2-carbonyl)phenol",Staphylococcus epidermidis,1
+217,121,218,122,2-bromodecanoic acid,Pseudomonas aeruginosa,1
+218,121,219,122,2-bromohexanoic acid,Pseudomonas aeruginosa,1
+219,121,220,122,2-bromooctanoic acid,Pseudomonas aeruginosa,1
+220,139,221,140,2-carbamoylphenylalanine,Staphylococcus aureus,1
+224,139,225,140,2-geranyloxy-1-(2-methylpropanoyl)phloroglucinol,Staphylococcus aureus,1
+224,144,225,145,2-geranyloxy-1-(2-methylpropanoyl)phloroglucinol,Staphylococcus epidermidis,1
+225,139,226,140,"2-geranyloxy-4,6-dihydroxybenzophenone",Staphylococcus aureus,1
+225,144,226,145,"2-geranyloxy-4,6-dihydroxybenzophenone",Staphylococcus epidermidis,1
+226,130,227,131,2-hexylmaleic anhydride,Salmonella enterica,1
+227,66,228,67,2-hydroxychalcone,Haemophilus influenzae,1
+228,62,229,63,2-methoxy-4-propylphenol,Escherichia coli,1
+229,161,230,162,2-methoxy-cinnamaldehyde,Vibrio anguillarum,1
+229,166,230,167,2-methoxy-cinnamaldehyde,Vibrio vulnificus,1
+230,139,231,140,2-methoxy-d-phenylalanine,Staphylococcus aureus,1
+231,62,232,63,2-methoxyhydroquinone,Escherichia coli,1
+232,161,233,162,2-nitro-cinnamaldehyde,Vibrio anguillarum,1
+232,163,233,164,2-nitro-cinnamaldehyde,Vibrio cholerae,1
+232,164,233,165,2-nitro-cinnamaldehyde,Vibrio harveyi,1
+232,166,233,167,2-nitro-cinnamaldehyde,Vibrio vulnificus,1
+233,121,234,122,2-oxindole,Pseudomonas aeruginosa,1
+234,5,235,6,2-phenylethane-1-so-thioperoxol,Actinomyces oris,1
+235,121,236,122,"2-{[5-hydroxy-1,7-bis(4-hydroxyphenyl)heptan-3-yl]oxy}-6-(hydroxymethyl)oxane-3,4,5-triol",Pseudomonas aeruginosa,1
+236,150,237,151,2c-4,Streptococcus mutans,1
+237,121,238,122,"3,3-dimethyl-13-{7-methyl-[1,2,3,4]tetrazolo[1,5-a]quinolin-4-yl}-1h,2h,3h,4h,6h,11h,13h-indazolo[1,2-b]phthalazine-1,6,11-trione",Pseudomonas aeruginosa,1
+238,121,239,122,"3,3-dimethyl-13-{8-methyl-[1,2,3,4]tetrazolo[1,5-a]quinolin-4-yl}-1h,2h,3h,4h,6h,11h,13h-indazolo[1,2-b]phthalazine-1,6,11-trione",Pseudomonas aeruginosa,1
+239,121,240,122,"3,3-dimethyl-13-{9-methyl-[1,2,3,4]tetrazolo[1,5-a]quinolin-4-yl}-1h,2h,3h,4h,6h,11h,13h-indazolo[1,2-b]phthalazine-1,6,11-trione",Pseudomonas aeruginosa,1
+240,121,241,122,"3,3-dimethyl-13-{[1,2,3,4]tetrazolo[1,5-a]quinolin-4-yl}-2h,4h,13h-indazolo[1,2-b]phthalazine-1,6,11-trione",Pseudomonas aeruginosa,1
+242,19,243,20,"3,4-dichloro-5-[(1,3-dichloropropan-2-yloxy)]-2(5h)-furanone",Bacillus subtilis,1
+243,19,244,20,"3,4-dichloro-5-[(4-methylphenylsulfonyl)]-2(5h)-furanone",Bacillus subtilis,1
+244,163,245,164,"3,4-dichloro-cinnamaldehyde",Vibrio cholerae,1
+244,164,245,165,"3,4-dichloro-cinnamaldehyde",Vibrio harveyi,1
+246,66,247,67,"3,4-dimethoxychalcone",Haemophilus influenzae,1
+248,139,249,140,"3,5-diiodotyrosine",Staphylococcus aureus,1
+249,121,250,122,"3,5-dimethyl benzyl dodecyl beta-maltoside",Pseudomonas aeruginosa,1
+250,121,251,122,"3,5-dimethylaniline",Pseudomonas aeruginosa,1
+251,139,252,140,3-(1-naphthyl)-d-alanine,Staphylococcus aureus,1
+252,1,253,2,3-(2-furyl)-d-alanine,Acinetobacter baumannii,1
+252,121,253,122,3-(2-furyl)-d-alanine,Pseudomonas aeruginosa,1
+252,130,253,131,3-(2-furyl)-d-alanine,Salmonella enterica,1
+252,139,253,140,3-(2-furyl)-d-alanine,Staphylococcus aureus,1
+253,139,254,140,3-(2-naphthyl)-d-alanine,Staphylococcus aureus,1
+254,139,255,140,3-(2-naphthyl)alanine,Staphylococcus aureus,1
+255,139,256,140,3-(2-pyridinyl)alanine,Staphylococcus aureus,1
+256,139,257,140,3-(2-thienyl)-d-alanine,Staphylococcus aureus,1
+257,139,258,140,3-(2-thienyl)alanine,Staphylococcus aureus,1
+258,56,259,57,3-(3-fluorophenyl)-5-(3-ethoxy-4-hydroxybenzylidene)-2-thioxothiazolidin-4-one,Enterococcus faecalis,1
+258,57,259,58,3-(3-fluorophenyl)-5-(3-ethoxy-4-hydroxybenzylidene)-2-thioxothiazolidin-4-one,Enterococcus faecium,1
+258,58,259,59,3-(3-fluorophenyl)-5-(3-ethoxy-4-hydroxybenzylidene)-2-thioxothiazolidin-4-one,Enterococcus gallinarum,1
+258,62,259,63,3-(3-fluorophenyl)-5-(3-ethoxy-4-hydroxybenzylidene)-2-thioxothiazolidin-4-one,Escherichia coli,1
+258,121,259,122,3-(3-fluorophenyl)-5-(3-ethoxy-4-hydroxybenzylidene)-2-thioxothiazolidin-4-one,Pseudomonas aeruginosa,1
+258,139,259,140,3-(3-fluorophenyl)-5-(3-ethoxy-4-hydroxybenzylidene)-2-thioxothiazolidin-4-one,Staphylococcus aureus,1
+258,144,259,145,3-(3-fluorophenyl)-5-(3-ethoxy-4-hydroxybenzylidene)-2-thioxothiazolidin-4-one,Staphylococcus epidermidis,1
+259,139,260,140,3-(3-pyridinyl)alanine,Staphylococcus aureus,1
+260,56,261,57,3-(4-fluorophenyl)-5-(3-(allyloxy)-4-hydroxybenzylidene)-2-thioxothiazolidin-4-one,Enterococcus faecalis,1
+260,57,261,58,3-(4-fluorophenyl)-5-(3-(allyloxy)-4-hydroxybenzylidene)-2-thioxothiazolidin-4-one,Enterococcus faecium,1
+260,58,261,59,3-(4-fluorophenyl)-5-(3-(allyloxy)-4-hydroxybenzylidene)-2-thioxothiazolidin-4-one,Enterococcus gallinarum,1
+260,62,261,63,3-(4-fluorophenyl)-5-(3-(allyloxy)-4-hydroxybenzylidene)-2-thioxothiazolidin-4-one,Escherichia coli,1
+260,121,261,122,3-(4-fluorophenyl)-5-(3-(allyloxy)-4-hydroxybenzylidene)-2-thioxothiazolidin-4-one,Pseudomonas aeruginosa,1
+260,139,261,140,3-(4-fluorophenyl)-5-(3-(allyloxy)-4-hydroxybenzylidene)-2-thioxothiazolidin-4-one,Staphylococcus aureus,1
+260,144,261,145,3-(4-fluorophenyl)-5-(3-(allyloxy)-4-hydroxybenzylidene)-2-thioxothiazolidin-4-one,Staphylococcus epidermidis,1
+261,56,262,57,3-(4-fluorophenyl)-5-(3-ethoxy- 4-hydroxybenzylidene)-2-thioxothiazolidin-4-one,Enterococcus faecalis,1
+261,57,262,58,3-(4-fluorophenyl)-5-(3-ethoxy- 4-hydroxybenzylidene)-2-thioxothiazolidin-4-one,Enterococcus faecium,1
+261,58,262,59,3-(4-fluorophenyl)-5-(3-ethoxy- 4-hydroxybenzylidene)-2-thioxothiazolidin-4-one,Enterococcus gallinarum,1
+261,62,262,63,3-(4-fluorophenyl)-5-(3-ethoxy- 4-hydroxybenzylidene)-2-thioxothiazolidin-4-one,Escherichia coli,1
+261,121,262,122,3-(4-fluorophenyl)-5-(3-ethoxy- 4-hydroxybenzylidene)-2-thioxothiazolidin-4-one,Pseudomonas aeruginosa,1
+261,139,262,140,3-(4-fluorophenyl)-5-(3-ethoxy- 4-hydroxybenzylidene)-2-thioxothiazolidin-4-one,Staphylococcus aureus,1
+261,144,262,145,3-(4-fluorophenyl)-5-(3-ethoxy- 4-hydroxybenzylidene)-2-thioxothiazolidin-4-one,Staphylococcus epidermidis,1
+262,139,263,140,3-(4-pyridinyl)alanine,Staphylococcus aureus,1
+264,56,265,57,3-(pyridin-3-yl)-5-(3-ethoxy-4-hydroxybenzylidene)-2-thioxothiazolidin-4-one,Enterococcus faecalis,1
+264,57,265,58,3-(pyridin-3-yl)-5-(3-ethoxy-4-hydroxybenzylidene)-2-thioxothiazolidin-4-one,Enterococcus faecium,1
+264,58,265,59,3-(pyridin-3-yl)-5-(3-ethoxy-4-hydroxybenzylidene)-2-thioxothiazolidin-4-one,Enterococcus gallinarum,1
+264,62,265,63,3-(pyridin-3-yl)-5-(3-ethoxy-4-hydroxybenzylidene)-2-thioxothiazolidin-4-one,Escherichia coli,1
+264,121,265,122,3-(pyridin-3-yl)-5-(3-ethoxy-4-hydroxybenzylidene)-2-thioxothiazolidin-4-one,Pseudomonas aeruginosa,1
+264,139,265,140,3-(pyridin-3-yl)-5-(3-ethoxy-4-hydroxybenzylidene)-2-thioxothiazolidin-4-one,Staphylococcus aureus,1
+264,144,265,145,3-(pyridin-3-yl)-5-(3-ethoxy-4-hydroxybenzylidene)-2-thioxothiazolidin-4-one,Staphylococcus epidermidis,1
+265,139,266,140,3-(trifluoromethyl)phenylalanine,Staphylococcus aureus,1
+266,150,267,151,3-[(prop-2-ene-1-sulfinyl)sulfanyl]prop-1-ene,Streptococcus mutans,1
+267,139,268,140,"3-amino-4-(2,4-difluorophenyl)-2-butanone",Staphylococcus aureus,1
+268,19,269,20,3-bromo-5-methoxy-4-[(4-methylphenylsulfanyl)]-2(5h)-furanone,Bacillus subtilis,1
+270,139,271,140,3-carbamoylphenylalanine,Staphylococcus aureus,1
+271,19,272,20,3-chloro-5-[(2-chloroethoxy)]-4-[(4-methylphenylsulfanyl)]-2(5h)-furanone,Bacillus subtilis,1
+272,19,273,20,3-chloro-5-hydroxy-4-[(4-methylphenylsulfonyl)]-2(5h)-furanone,Bacillus subtilis,1
+273,139,274,140,3-chlorotyrosine,Staphylococcus aureus,1
+274,139,275,140,3-fluoro-dl-phenylalanine,Staphylococcus aureus,1
+275,121,276,122,3-fluoroaniline,Pseudomonas aeruginosa,1
+276,139,277,140,3-geranyl-1-(2-methylbutanoyl)phloroglucinol,Staphylococcus aureus,1
+276,144,277,145,3-geranyl-1-(2-methylbutanoyl)phloroglucinol,Staphylococcus epidermidis,1
+277,139,278,140,3-geranyl-1-(2-methylpropanoyl)phloroglucinol,Staphylococcus aureus,1
+277,144,278,145,3-geranyl-1-(2-methylpropanoyl)phloroglucinol,Staphylococcus epidermidis,1
+278,130,279,131,3-hexyl-4-bromo-5-methylene-2(5h)-furanone,Salmonella enterica,1
+279,130,280,131,3-hexyl-5-bromomethylene-2(5h)-furanone,Salmonella enterica,1
+280,66,281,67,3-hydroxychalcone,Haemophilus influenzae,1
+281,139,282,140,3-hydroxyphenylalanine,Staphylococcus aureus,1
+282,139,283,140,3-hydroxytyrosine,Staphylococcus aureus,1
+283,62,284,63,3-indolylacetonitrile,Escherichia coli,1
+283,121,284,122,3-indolylacetonitrile,Pseudomonas aeruginosa,1
+284,139,285,140,3-iodotyrosine,Staphylococcus aureus,1
+285,139,286,140,3-methoxy-d-phenylalanine,Staphylococcus aureus,1
+286,66,287,67,3-methoxychalcone,Haemophilus influenzae,1
+287,139,288,140,3-methyl-d-phenylalanine,Staphylococcus aureus,1
+288,139,289,140,3-nitro-d-tyrosine,Staphylococcus aureus,1
+289,139,290,140,3-nitrophenylalanine,Staphylococcus aureus,1
+290,131,291,132,3-oxo-c6-hsl,Serratia liquefaciens,1
+291,67,292,68,3-oxo-c8-hsl,Hafnia alvei,1
+292,139,293,140,3-tetra- decanoyltetronic,Staphylococcus aureus,1
+293,139,294,140,3-tetradecanoylthiotetronic,Staphylococcus aureus,1
+294,139,295,140,"3-{2-[(1s,2r,4ar,8ar)-1,2,4a,5-tetramethyl-1,2,3,4,4a,7,8,8a-octahydronaphthalen-1-yl]ethyl}-5-methylidene-n-phenyl-2,5-dihydrofuran-2-amine",Staphylococcus aureus,1
+294,150,295,151,"3-{2-[(1s,2r,4ar,8ar)-1,2,4a,5-tetramethyl-1,2,3,4,4a,7,8,8a-octahydronaphthalen-1-yl]ethyl}-5-methylidene-n-phenyl-2,5-dihydrofuran-2-amine",Streptococcus mutans,1
+295,118,296,119,"3-{2-[(1s,2r,4ar,8ar)-1,2,4a,5-tetramethyl-1,2,3,4,4a,7,8,8a-octahydronaphthalen-1-yl]ethyl}-n-(2-fluorophenyl)-5-methylidene-2,5-dihydrofuran-2-amine",Proteus mirabilis,1
+295,139,296,140,"3-{2-[(1s,2r,4ar,8ar)-1,2,4a,5-tetramethyl-1,2,3,4,4a,7,8,8a-octahydronaphthalen-1-yl]ethyl}-n-(2-fluorophenyl)-5-methylidene-2,5-dihydrofuran-2-amine",Staphylococcus aureus,1
+295,150,296,151,"3-{2-[(1s,2r,4ar,8ar)-1,2,4a,5-tetramethyl-1,2,3,4,4a,7,8,8a-octahydronaphthalen-1-yl]ethyl}-n-(2-fluorophenyl)-5-methylidene-2,5-dihydrofuran-2-amine",Streptococcus mutans,1
+296,118,297,119,"3-{2-[(1s,2r,4ar,8ar)-1,2,4a,5-tetramethyl-1,2,3,4,4a,7,8,8a-octahydronaphthalen-1-yl]ethyl}-n-(3-fluorophenyl)-5-methylidene-2,5-dihydrofuran-2-amine",Proteus mirabilis,1
+296,139,297,140,"3-{2-[(1s,2r,4ar,8ar)-1,2,4a,5-tetramethyl-1,2,3,4,4a,7,8,8a-octahydronaphthalen-1-yl]ethyl}-n-(3-fluorophenyl)-5-methylidene-2,5-dihydrofuran-2-amine",Staphylococcus aureus,1
+296,150,297,151,"3-{2-[(1s,2r,4ar,8ar)-1,2,4a,5-tetramethyl-1,2,3,4,4a,7,8,8a-octahydronaphthalen-1-yl]ethyl}-n-(3-fluorophenyl)-5-methylidene-2,5-dihydrofuran-2-amine",Streptococcus mutans,1
+297,121,298,122,3beta-hydroxyolean-12-en-28-al 3-p-coumarate,Pseudomonas aeruginosa,1
+299,15,300,16,"4,5-dihydroxy-2,3-pentanedione",Bacillus cereus,1
+299,139,300,140,"4,5-dihydroxy-2,3-pentanedione",Staphylococcus aureus,1
+300,121,301,122,"4-(2-(5-(4,5-dibromo-1-methyl-1h-pyrrol-2-yl)-1,3,4-oxadiazol-2-yl)vinyl)-2-methoxyphenol",Pseudomonas aeruginosa,1
+300,139,301,140,"4-(2-(5-(4,5-dibromo-1-methyl-1h-pyrrol-2-yl)-1,3,4-oxadiazol-2-yl)vinyl)-2-methoxyphenol",Staphylococcus aureus,1
+302,121,303,122,"4-(5-(4,5-dibromo-1-methyl-1h-pyrrol-2-yl)-1,3,4-oxadiazole-2-yl)aniline",Pseudomonas aeruginosa,1
+302,139,303,140,"4-(5-(4,5-dibromo-1-methyl-1h-pyrrol-2-yl)-1,3,4-oxadiazole-2-yl)aniline",Staphylococcus aureus,1
+303,139,304,140,4-(aminomethyl)-d-phenylalanine,Staphylococcus aureus,1
+305,139,306,140,4-acetamido-d-phenylalanine,Staphylococcus aureus,1
+306,139,307,140,4-amino-d-phenylalanine,Staphylococcus aureus,1
+307,139,308,140,4-benzoylphenylalanine,Staphylococcus aureus,1
+308,19,309,20,4-benzyl-sulfonyl-5-hydroxy-3-chloro-2(5h)-furanone,Bacillus subtilis,1
+309,121,310,122,4-br-phl,Pseudomonas aeruginosa,1
+310,144,311,145,4-bromo-5-(bromomethylene)-3-(1-( 2-propynyloxy)butyl)-2(5h)-furanone,Staphylococcus epidermidis,1
+311,144,312,145,4-bromo-5-(bromomethylene)-3-(1-(2-(2-(2-azidoethoxy)ethoxy)ethoxy)butyl)-2(5h)-furanone,Staphylococcus epidermidis,1
+312,130,313,131,4-bromo-5-(bromomethylene)-3-(1-acetoxybutyl)-2(5h)-furanone,Salmonella enterica,1
+313,144,314,145,4-bromo-5-(bromomethylene)-3-(1-bromobutyl)-2(5h)-furanone,Staphylococcus epidermidis,1
+314,130,315,131,4-bromo-5-(dibromomethylene)-3-(1-acetoxyoethyl)-2(5h)-furanone,Salmonella enterica,1
+315,130,316,131,4-bromo-5-(dibromomethylene)-3-(1-bromoethyl)-2(5h)-furanone,Salmonella enterica,1
+316,130,317,131,4-bromo-5-(dibromomethylene)-3-ethyl-2(5h)-furanone,Salmonella enterica,1
+317,139,318,140,4-bromo-d-phenylalanine,Staphylococcus aureus,1
+318,121,319,122,4-bromoaniline,Pseudomonas aeruginosa,1
+319,139,320,140,4-chloro-2-fluoro-dl-phenylalanine,Staphylococcus aureus,1
+320,121,321,122,4-chloro-7-(trifluoromethyl)quinoline,Pseudomonas aeruginosa,1
+321,121,322,122,4-chloroaniline,Pseudomonas aeruginosa,1
+322,66,323,67,4-chlorochalcone,Haemophilus influenzae,1
+323,132,324,133,4-chloroquinoline,Serratia marcescens,1
+324,139,325,140,4-cyanophenylalanine,Staphylococcus aureus,1
+325,161,326,162,4-dimethyl-amino-cinnamaldehyde,Vibrio anguillarum,1
+325,166,326,167,4-dimethyl-amino-cinnamaldehyde,Vibrio vulnificus,1
+326,62,327,63,4-ethylcatechol,Escherichia coli,1
+327,62,328,63,4-ethylguaiacol,Escherichia coli,1
+328,164,329,165,"4-fluoro-(s)-4,5-dihydroxypentane-2,3-dione",Vibrio harveyi,1
+329,139,330,140,4-fluoro-2-methyl-d-phenylalanine,Staphylococcus aureus,1
+330,139,331,140,4-fluoro-d-phenylalanine,Staphylococcus aureus,1
+331,121,332,122,4-fluoroindole,Pseudomonas aeruginosa,1
+331,139,332,140,4-fluoroindole,Staphylococcus aureus,1
+332,62,333,63,4-hydroxy benzoate,Escherichia coli,1
+333,62,334,63,4-hydroxy coumarin,Escherichia coli,1
+334,121,335,122,"4-hydroxy-2,5-dimethyl-3(2h)-furanone",Pseudomonas aeruginosa,1
+335,66,336,67,4-hydroxychalcone,Haemophilus influenzae,1
+335,150,336,151,4-hydroxychalcone,Streptococcus mutans,1
+336,139,337,140,4-iodo-d-phenylalanine,Staphylococcus aureus,1
+337,121,338,122,4-methanesulfonylaniline,Pseudomonas aeruginosa,1
+338,161,339,162,4-methoxy-cinnamaldehyde,Vibrio anguillarum,1
+338,166,339,167,4-methoxy-cinnamaldehyde,Vibrio vulnificus,1
+339,121,340,122,4-methoxycarbonylphenylboronic acid,Pseudomonas aeruginosa,1
+339,161,340,162,4-methoxycarbonylphenylboronic acid,Vibrio anguillarum,1
+339,162,340,163,4-methoxycarbonylphenylboronic acid,Vibrio campbellii,1
+339,163,340,164,4-methoxycarbonylphenylboronic acid,Vibrio cholerae,1
+339,166,340,167,4-methoxycarbonylphenylboronic acid,Vibrio vulnificus,1
+340,66,341,67,4-methoxychalcone,Haemophilus influenzae,1
+341,121,342,122,4-methyl benzyl dodecyl beta-maltoside,Pseudomonas aeruginosa,1
+342,139,343,140,4-methylphenylalanine,Staphylococcus aureus,1
+343,139,344,140,4-nitro-cinnamaldehyde,Staphylococcus aureus,1
+343,166,344,167,4-nitro-cinnamaldehyde,Vibrio vulnificus,1
+344,27,345,28,4-nitropyridine n -oxide,Burkholderia cenocepacia,1
+344,30,345,31,4-nitropyridine n -oxide,Burkholderia multivorans,1
+345,121,346,122,"4-phenyl-n-((2r,3r,4s,5s,6r)-2,4,5-trihydroxy-6-(hydroxymethyl)tetrahydro-2h-pyran-3-yl)butanamide",Pseudomonas aeruginosa,1
+346,121,347,122,4-tertiary butyl benzyl decyl beta-maltoside,Pseudomonas aeruginosa,1
+347,121,348,122,4-tertiary butyl benzyl dodecyl beta-maltoside,Pseudomonas aeruginosa,1
+350,164,351,165,"5,7,8,4-tetramethoxyflavone",Vibrio harveyi,1
+352,139,353,140,5- hydroxyethyl-3-tetradecanoyltetramic acid,Staphylococcus aureus,1
+353,121,354,122,"5-(4,5-dibromo-1-methyl-1h-pyrrol-2-yl)-1,3,4-oxadiazole-2-thiol",Pseudomonas aeruginosa,1
+353,139,354,140,"5-(4,5-dibromo-1-methyl-1h-pyrrol-2-yl)-1,3,4-oxadiazole-2-thiol",Staphylococcus aureus,1
+354,130,355,131,5-(dibromomethylene)-3-(1-acetoxyethyl)-2(5h)-furanone,Salmonella enterica,1
+355,130,356,131,5-(dibromomethylene)-3-(1-bromobutyl)-2(5h)-furanone,Salmonella enterica,1
+356,130,357,131,5-(dibromomethylene)-3-(1-bromoethyl)-2(5h)-furanone,Salmonella enterica,1
+357,130,358,131,5-(dibromomethylene)-3-butyl-2(5h)-furanone,Salmonella enterica,1
+358,130,359,131,5-(dibromomethylene)-3-ethyl-2(5h)-furanone,Salmonella enterica,1
+359,130,360,131,5-(dibromomethylene)-3-hexyl-2(5h)-furanone,Salmonella enterica,1
+360,121,361,122,5-bicyclic brominated furanones,Pseudomonas aeruginosa,1
+361,121,362,122,"5-bromo-1-(2-chloroacetyl)indoline-2,3-dione",Pseudomonas aeruginosa,1
+362,121,363,122,5-bromoindole,Pseudomonas aeruginosa,1
+363,131,364,132,5-bromomethylene-2 (5h)-furanone,Serratia liquefaciens,1
+364,121,365,122,"5-chloro-1-(2-chloroacetyl)indoline-2,3-dione",Pseudomonas aeruginosa,1
+365,62,366,63,5-chloroindole,Escherichia coli,1
+365,121,366,122,5-chloroindole,Pseudomonas aeruginosa,1
+368,121,369,122,5-fluoroindole,Pseudomonas aeruginosa,1
+368,139,369,140,5-fluoroindole,Staphylococcus aureus,1
+369,121,370,122,5-fluorooxiindole,Pseudomonas aeruginosa,1
+370,62,371,63,5-fluorouracil,Escherichia coli,1
+370,121,371,122,5-fluorouracil,Pseudomonas aeruginosa,1
+370,139,371,140,5-fluorouracil,Staphylococcus aureus,1
+370,164,371,165,5-fluorouracil,Vibrio harveyi,1
+371,19,372,20,5-hydroxy-4-[(4-methylphenyl)sulfonyl]-3-chloro-2(5h)-furanone,Bacillus subtilis,1
+373,19,374,20,"6-(4-chlorophenyl)-1,3-dimethyl-5-[3-(4-methylphenyl)-1-phenyl-1h-pyrazol-4-yl]-1h,2h,3h,4h,5h,6h-pyrimido[4,5-d][1,3]diazine-2,4-dione",Bacillus subtilis,1
+373,103,374,104,"6-(4-chlorophenyl)-1,3-dimethyl-5-[3-(4-methylphenyl)-1-phenyl-1h-pyrazol-4-yl]-1h,2h,3h,4h,5h,6h-pyrimido[4,5-d][1,3]diazine-2,4-dione",Micrococcus luteus,1
+373,139,374,140,"6-(4-chlorophenyl)-1,3-dimethyl-5-[3-(4-methylphenyl)-1-phenyl-1h-pyrazol-4-yl]-1h,2h,3h,4h,5h,6h-pyrimido[4,5-d][1,3]diazine-2,4-dione",Staphylococcus aureus,1
+374,94,375,95,6-amino penicillinic acid,Klebsiella pneumoniae,1
+374,118,375,119,6-amino penicillinic acid,Proteus mirabilis,1
+374,139,375,140,6-amino penicillinic acid,Staphylococcus aureus,1
+374,150,375,151,6-amino penicillinic acid,Streptococcus mutans,1
+375,62,376,63,6-aminoflavone,Escherichia coli,1
+376,121,377,122,6-bicyclic brominated furanones,Pseudomonas aeruginosa,1
+377,121,378,122,6-chloroindole,Pseudomonas aeruginosa,1
+378,121,379,122,6-chlorooxindole,Pseudomonas aeruginosa,1
+379,121,380,122,6-fluoroindole,Pseudomonas aeruginosa,1
+380,121,381,122,6-gingerol,Pseudomonas aeruginosa,1
+381,62,382,63,6-hydroxyflavone,Escherichia coli,1
+382,121,383,122,7-bicyclic brominated furanones,Pseudomonas aeruginosa,1
+383,62,384,63,7-bromoindole,Escherichia coli,1
+383,121,384,122,7-bromoindole,Pseudomonas aeruginosa,1
+383,139,384,140,7-bromoindole,Staphylococcus aureus,1
+384,121,385,122,7-chloroindole,Pseudomonas aeruginosa,1
+385,132,386,133,7-chloroquinolin-4-ol,Serratia marcescens,1
+386,121,387,122,7-fluoroindole,Pseudomonas aeruginosa,1
+387,121,388,122,"7-fluoroindoline-2,3-dione",Pseudomonas aeruginosa,1
+388,121,389,122,7-formylindole,Pseudomonas aeruginosa,1
+389,62,390,63,7-hydroxyindole,Escherichia coli,1
+389,121,390,122,7-hydroxyindole,Pseudomonas aeruginosa,1
+390,121,391,122,7-methoxyindole,Pseudomonas aeruginosa,1
+391,121,392,122,7-methylindole,Pseudomonas aeruginosa,1
+392,121,393,122,7-nitroindole,Pseudomonas aeruginosa,1
+393,139,394,140,7p-ac,Staphylococcus aureus,1
+393,144,394,145,7p-ac,Staphylococcus epidermidis,1
+394,121,395,122,8-fluoroquinoline,Pseudomonas aeruginosa,1
+395,115,396,116,"9-hydroxy-2-propyl-4h-pyrido[1,2-a]pyrimidin-4-one",Porphyromonas gingivalis,1
+397,150,398,151,Aap2,Streptococcus mutans,1
+398,121,399,122,Aceroside viii,Pseudomonas aeruginosa,1
+399,19,400,20,Acetohydroxamic acid,Bacillus subtilis,1
+399,51,400,52,Acetohydroxamic acid,Enterobacter aerogenes,1
+399,62,400,63,Acetohydroxamic acid,Escherichia coli,1
+399,118,400,119,Acetohydroxamic acid,Proteus mirabilis,1
+401,62,402,63,Acetylsalicylic acid,Escherichia coli,1
+401,121,402,122,Acetylsalicylic acid,Pseudomonas aeruginosa,1
+401,130,402,131,Acetylsalicylic acid,Salmonella enterica,1
+402,76,403,77,Acyclovir,Human alphaherpesvirus 1,1
+402,77,403,78,Acyclovir,Human alphaherpesvirus 2,1
+402,78,403,79,Acyclovir,Human alphaherpesvirus 3,1
+402,80,403,81,Acyclovir,Human gammaherpesvirus 4,1
+402,84,403,85,Acyclovir,Human immunodeficiency virus,1
+403,121,404,122,Adamantane dodecyl beta-maltoside,Pseudomonas aeruginosa,1
+405,37,406,38,Afp1,Candida tropicalis,1
+405,62,406,63,Afp1,Escherichia coli,1
+406,121,407,122,Ajoene,Pseudomonas aeruginosa,1
+409,19,410,20,Allicin,Bacillus subtilis,1
+409,62,410,63,Allicin,Escherichia coli,1
+409,118,410,119,Allicin,Proteus mirabilis,1
+409,121,410,122,Allicin,Pseudomonas aeruginosa,1
+409,139,410,140,Allicin,Staphylococcus aureus,1
+410,62,411,63,Aloe-emodin,Escherichia coli,1
+410,139,411,140,Aloe-emodin,Staphylococcus aureus,1
+410,144,411,145,Aloe-emodin,Staphylococcus epidermidis,1
+410,150,411,151,Aloe-emodin,Streptococcus mutans,1
+412,45,413,46,Alpha-defensin-3,Cryptococcus neoformans,1
+415,1,416,2,Alpha-mangostin,Acinetobacter baumannii,1
+415,62,416,63,Alpha-mangostin,Escherichia coli,1
+415,139,416,140,Alpha-mangostin,Staphylococcus aureus,1
+415,144,416,145,Alpha-mangostin,Staphylococcus epidermidis,1
+416,15,417,16,Alpha-pinene,Bacillus cereus,1
+416,62,417,63,Alpha-pinene,Escherichia coli,1
+417,62,418,63,Alpha-tocopherol,Escherichia coli,1
+417,139,418,140,Alpha-tocopherol,Staphylococcus aureus,1
+418,90,419,91,Amantadine,Influenza a virus,1
+419,62,420,63,Amikacin,Escherichia coli,1
+419,106,420,107,Amikacin,Morganella morganii,1
+419,118,420,119,Amikacin,Proteus mirabilis,1
+419,119,420,120,Amikacin,Proteus vulgaris,1
+419,120,420,121,Amikacin,Providencia stuartii,1
+419,121,420,122,Amikacin,Pseudomonas aeruginosa,1
+419,130,420,131,Amikacin,Salmonella enterica,1
+420,62,421,63,Amikacin disulfate salt,Escherichia coli,1
+420,121,421,122,Amikacin disulfate salt,Pseudomonas aeruginosa,1
+421,62,422,63,Amiloride,Escherichia coli,1
+422,121,423,122,Aminocyclopropane,Pseudomonas aeruginosa,1
+423,62,424,63,Amiodarone,Escherichia coli,1
+423,121,424,122,Amiodarone,Pseudomonas aeruginosa,1
+424,19,425,20,Amlodipine,Bacillus subtilis,1
+424,139,425,140,Amlodipine,Staphylococcus aureus,1
+426,19,427,20,Amoxicillin,Bacillus subtilis,1
+426,42,427,43,Amoxicillin,Clostridium perfringens,1
+426,98,427,99,Amoxicillin,Listeria monocytogenes,1
+426,163,427,164,Amoxicillin,Vibrio cholerae,1
+427,19,428,20,Ampicillin,Bacillus subtilis,1
+427,66,428,67,Ampicillin,Haemophilus influenzae,1
+427,98,428,99,Ampicillin,Listeria monocytogenes,1
+427,121,428,122,Ampicillin,Pseudomonas aeruginosa,1
+427,139,428,140,Ampicillin,Staphylococcus aureus,1
+427,143,428,144,Ampicillin,Staphylococcus cohnii,1
+427,147,428,148,Ampicillin,Staphylococcus saprophyticus,1
+427,153,428,154,Ampicillin,Streptococcus pneumoniae,1
+428,121,429,122,Aniline,Pseudomonas aeruginosa,1
+430,150,431,151,Anthraflavic acid,Streptococcus mutans,1
+431,19,432,20,Anthranilate,Bacillus subtilis,1
+431,121,432,122,Anthranilate,Pseudomonas aeruginosa,1
+431,130,432,131,Anthranilate,Salmonella enterica,1
+431,166,432,167,Anthranilate,Vibrio vulnificus,1
+432,62,433,63,Apigenin,Escherichia coli,1
+432,94,433,95,Apigenin,Klebsiella pneumoniae,1
+432,121,433,122,Apigenin,Pseudomonas aeruginosa,1
+432,150,433,151,Apigenin,Streptococcus mutans,1
+432,164,433,165,Apigenin,Vibrio harveyi,1
+434,62,435,63,Artesunate,Escherichia coli,1
+434,121,435,122,Artesunate,Pseudomonas aeruginosa,1
+435,121,436,122,Asperdiol,Pseudomonas aeruginosa,1
+435,139,436,140,Asperdiol,Staphylococcus aureus,1
+435,164,436,165,Asperdiol,Vibrio harveyi,1
+436,121,437,122,Asperdiol acetate,Pseudomonas aeruginosa,1
+436,139,437,140,Asperdiol acetate,Staphylococcus aureus,1
+436,164,437,165,Asperdiol acetate,Vibrio harveyi,1
+437,121,438,122,Aspirin,Pseudomonas aeruginosa,1
+437,139,438,140,Aspirin,Staphylococcus aureus,1
+438,121,439,122,Auranofin,Pseudomonas aeruginosa,1
+439,62,440,63,Autoinducer-2,Escherichia coli,1
+439,144,440,145,Autoinducer-2,Staphylococcus epidermidis,1
+442,27,443,28,Azithromycin,Burkholderia cenocepacia,1
+442,30,443,31,Azithromycin,Burkholderia multivorans,1
+442,62,443,63,Azithromycin,Escherichia coli,1
+442,107,443,108,Azithromycin,Mycobacterium avium,1
+442,121,443,122,Azithromycin,Pseudomonas aeruginosa,1
+442,139,443,140,Azithromycin,Staphylococcus aureus,1
+443,42,444,43,Azlocillin,Clostridium perfringens,1
+443,98,444,99,Azlocillin,Listeria monocytogenes,1
+444,150,445,151,Bac8c,Streptococcus mutans,1
+445,27,446,28,Bacalin hydrate,Burkholderia cenocepacia,1
+445,30,446,31,Bacalin hydrate,Burkholderia multivorans,1
+446,19,447,20,Bacitracin,Bacillus subtilis,1
+446,139,447,140,Bacitracin,Staphylococcus aureus,1
+446,150,447,151,Bacitracin,Streptococcus mutans,1
+447,31,448,32,Bactenecin,Burkholderia pseudomallei,1
+448,27,449,28,Baicalein,Burkholderia cenocepacia,1
+448,30,449,31,Baicalein,Burkholderia multivorans,1
+448,121,449,122,Baicalein,Pseudomonas aeruginosa,1
+448,139,449,140,Baicalein,Staphylococcus aureus,1
+449,62,450,63,Baicalin,Escherichia coli,1
+449,121,450,122,Baicalin,Pseudomonas aeruginosa,1
+449,139,450,140,Baicalin,Staphylococcus aureus,1
+450,125,451,126,Baloxavir marboxil,Rabies lyssavirus,1
+452,163,453,164,Benzalacetone,Vibrio cholerae,1
+452,164,453,165,Benzalacetone,Vibrio harveyi,1
+453,98,454,99,Benzathine benzylpenicillin,Listeria monocytogenes,1
+453,111,454,112,Benzathine benzylpenicillin,Neisseria gonorrhoeae,1
+455,1,456,2,"Benzenesul-fonamide,4-amino-n-methyl-n-[3-(3,4,7,8-tetrahydro-2,4-dioxo-2h-thiopyrano[4,3-d]pyrimidin-1(5h)-yl)propyl",Acinetobacter baumannii,1
+455,121,456,122,"Benzenesul-fonamide,4-amino-n-methyl-n-[3-(3,4,7,8-tetrahydro-2,4-dioxo-2h-thiopyrano[4,3-d]pyrimidin-1(5h)-yl)propyl",Pseudomonas aeruginosa,1
+456,121,457,122,Benzethonium chloride,Pseudomonas aeruginosa,1
+457,121,458,122,Benzocaine,Pseudomonas aeruginosa,1
+458,121,459,122,Benzophenonyl decyl beta-maltoside,Pseudomonas aeruginosa,1
+461,121,462,122,Benzyl decyl beta-maltoside,Pseudomonas aeruginosa,1
+462,121,463,122,Benzyl dodecyl beta-maltoside,Pseudomonas aeruginosa,1
+463,121,464,122,Berberine,Pseudomonas aeruginosa,1
+464,62,465,63,Bergamottin,Escherichia coli,1
+465,144,466,145,Beta-6-20-g3k6,Staphylococcus epidermidis,1
+467,45,468,46,Beta-defensin-1,Cryptococcus neoformans,1
+468,45,469,46,Beta-defensin-3,Cryptococcus neoformans,1
+470,62,471,63,Beta-sitosterol glucoside,Escherichia coli,1
+471,13,472,14,Betulin,Bacillus amyloliquefaciens,1
+471,19,472,20,Betulin,Bacillus subtilis,1
+471,68,472,69,Betulin,Hafnia paralvei,1
+471,113,472,114,Betulin,Obesumbacterium proteus,1
+471,121,472,122,Betulin,Pseudomonas aeruginosa,1
+471,132,472,133,Betulin,Serratia marcescens,1
+472,62,473,63,Betulinic acid,Escherichia coli,1
+474,121,475,122,Biphenyl,Pseudomonas aeruginosa,1
+474,139,475,140,Biphenyl,Staphylococcus aureus,1
+475,15,476,16,"Bis-o-acetyl-4,5-dihydroxy-2,3-pentanedione",Bacillus cereus,1
+476,121,477,122,Bis[(4-methylphenyl)methyl] disulfide,Pseudomonas aeruginosa,1
+478,31,479,32,Bmap-18,Burkholderia pseudomallei,1
+478,139,479,140,Bmap-18,Staphylococcus aureus,1
+479,121,480,122,Bmap-27,Pseudomonas aeruginosa,1
+479,139,480,140,Bmap-27,Staphylococcus aureus,1
+479,148,480,149,Bmap-27,Stenotrophomonas maltophilia,1
+480,36,481,37,Bmap-28,Candida glabrata,1
+480,56,481,57,Bmap-28,Enterococcus faecalis,1
+480,121,481,122,Bmap-28,Pseudomonas aeruginosa,1
+480,139,481,140,Bmap-28,Staphylococcus aureus,1
+480,148,481,149,Bmap-28,Stenotrophomonas maltophilia,1
+483,90,484,91,Brequinar,Influenza a virus,1
+485,78,486,79,Brivudine,Human alphaherpesvirus 3,1
+486,130,487,131,Bromohexylmaleic anhydride,Salmonella enterica,1
+487,121,488,122,Bromophenyl ahl,Pseudomonas aeruginosa,1
+489,132,490,133,"Butane-1,4-diamine",Serratia marcescens,1
+491,66,492,67,Butein,Haemophilus influenzae,1
+491,121,492,122,Butein,Pseudomonas aeruginosa,1
+494,56,495,57,Butyl gallate,Enterococcus faecalis,1
+494,121,495,122,Butyl gallate,Pseudomonas aeruginosa,1
+494,139,495,140,Butyl gallate,Staphylococcus aureus,1
+494,144,495,145,Butyl gallate,Staphylococcus epidermidis,1
+494,150,495,151,Butyl gallate,Streptococcus mutans,1
+495,160,496,161,C12hsl,Trueperella pyogenes,1
+496,150,497,151,C16-33,Streptococcus mutans,1
+496,156,497,157,C16-33,Streptococcus sanguinis,1
+497,139,498,140,C16g2,Staphylococcus aureus,1
+497,149,498,150,C16g2,Streptococcus gordonii,1
+497,150,498,151,C16g2,Streptococcus mutans,1
+497,156,498,157,C16g2,Streptococcus sanguinis,1
+498,67,499,68,C4-hsl,Hafnia alvei,1
+498,131,499,132,C4-hsl,Serratia liquefaciens,1
+499,62,500,63,C6-hsl,Escherichia coli,1
+499,67,500,68,C6-hsl,Hafnia alvei,1
+499,121,500,122,C6-hsl,Pseudomonas aeruginosa,1
+499,122,500,123,C6-hsl,Pseudomonas chlororaphis,1
+499,131,500,132,C6-hsl,Serratia liquefaciens,1
+499,169,500,170,C6-hsl,Yersinia enterocolitica,1
+500,121,501,122,C8-hsl,Pseudomonas aeruginosa,1
+500,160,501,161,C8-hsl,Trueperella pyogenes,1
+501,121,502,122,Cadmium ion,Pseudomonas aeruginosa,1
+502,62,503,63,Caffeic acid,Escherichia coli,1
+502,121,503,122,Caffeic acid,Pseudomonas aeruginosa,1
+502,139,503,140,Caffeic acid,Staphylococcus aureus,1
+502,144,503,145,Caffeic acid,Staphylococcus epidermidis,1
+502,150,503,151,Caffeic acid,Streptococcus mutans,1
+503,62,504,63,Caffeine,Escherichia coli,1
+503,121,504,122,Caffeine,Pseudomonas aeruginosa,1
+503,139,504,140,Caffeine,Staphylococcus aureus,1
+504,121,505,122,Calcium chloride,Pseudomonas aeruginosa,1
+504,123,505,124,Calcium chloride,Pseudomonas fluorescens,1
+510,62,511,63,Carbonyl cyanide m-chlorophenylhydrazone,Escherichia coli,1
+510,121,511,122,Carbonyl cyanide m-chlorophenylhydrazone,Pseudomonas aeruginosa,1
+510,139,511,140,Carbonyl cyanide m-chlorophenylhydrazone,Staphylococcus aureus,1
+511,28,512,29,Carboxymethyl chitosan,Burkholderia cepacia,1
+511,62,512,63,Carboxymethyl chitosan,Escherichia coli,1
+511,96,512,97,Carboxymethyl chitosan,Kocuria rhizophila,1
+511,121,512,122,Carboxymethyl chitosan,Pseudomonas aeruginosa,1
+511,139,512,140,Carboxymethyl chitosan,Staphylococcus aureus,1
+511,144,512,145,Carboxymethyl chitosan,Staphylococcus epidermidis,1
+512,150,513,151,Carminic acid,Streptococcus mutans,1
+513,5,514,6,Carnitine hydrochloride,Actinomyces oris,1
+513,150,514,151,Carnitine hydrochloride,Streptococcus mutans,1
+514,150,515,151,Carolacton,Streptococcus mutans,1
+515,39,516,40,Carvacrol,Chromobacterium violaceum,1
+515,56,516,57,Carvacrol,Enterococcus faecalis,1
+515,62,516,63,Carvacrol,Escherichia coli,1
+515,94,516,95,Carvacrol,Klebsiella pneumoniae,1
+515,121,516,122,Carvacrol,Pseudomonas aeruginosa,1
+515,130,516,131,Carvacrol,Salmonella enterica,1
+515,139,516,140,Carvacrol,Staphylococcus aureus,1
+515,144,516,145,Carvacrol,Staphylococcus epidermidis,1
+515,150,516,151,Carvacrol,Streptococcus mutans,1
+515,164,516,165,Carvacrol,Vibrio harveyi,1
+516,94,517,95,Caspofungin,Klebsiella pneumoniae,1
+516,121,517,122,Caspofungin,Pseudomonas aeruginosa,1
+517,62,518,63,Cat-age-rk2,Escherichia coli,1
+517,139,518,140,Cat-age-rk2,Staphylococcus aureus,1
+518,139,519,140,Cecropin (1-7)-melittin a (2-9) amide,Staphylococcus aureus,1
+519,121,520,122,Cecropin b,Pseudomonas aeruginosa,1
+519,139,520,140,Cecropin b,Staphylococcus aureus,1
+520,42,521,43,Cefaclor,Clostridium perfringens,1
+520,98,521,99,Cefaclor,Listeria monocytogenes,1
+520,121,521,122,Cefaclor,Pseudomonas aeruginosa,1
+520,153,521,154,Cefaclor,Streptococcus pneumoniae,1
+521,98,522,99,Cefalonium,Listeria monocytogenes,1
+521,139,522,140,Cefalonium,Staphylococcus aureus,1
+522,62,523,63,Cefazolin,Escherichia coli,1
+522,139,523,140,Cefazolin,Staphylococcus aureus,1
+523,62,524,63,Cefepime,Escherichia coli,1
+523,121,524,122,Cefepime,Pseudomonas aeruginosa,1
+524,19,525,20,Cefixime,Bacillus subtilis,1
+524,66,525,67,Cefixime,Haemophilus influenzae,1
+524,94,525,95,Cefixime,Klebsiella pneumoniae,1
+524,98,525,99,Cefixime,Listeria monocytogenes,1
+524,118,525,119,Cefixime,Proteus mirabilis,1
+524,139,525,140,Cefixime,Staphylococcus aureus,1
+524,150,525,151,Cefixime,Streptococcus mutans,1
+525,62,526,63,Cefmetazole,Escherichia coli,1
+525,98,526,99,Cefmetazole,Listeria monocytogenes,1
+525,139,526,140,Cefmetazole,Staphylococcus aureus,1
+526,1,527,2,Cefotaxime,Acinetobacter baumannii,1
+526,19,527,20,Cefotaxime,Bacillus subtilis,1
+526,66,527,67,Cefotaxime,Haemophilus influenzae,1
+526,98,527,99,Cefotaxime,Listeria monocytogenes,1
+526,153,527,154,Cefotaxime,Streptococcus pneumoniae,1
+527,42,528,43,Cefotiam,Clostridium perfringens,1
+527,98,528,99,Cefotiam,Listeria monocytogenes,1
+528,62,529,63,Cefoxitin,Escherichia coli,1
+528,98,529,99,Cefoxitin,Listeria monocytogenes,1
+528,139,529,140,Cefoxitin,Staphylococcus aureus,1
+528,153,529,154,Cefoxitin,Streptococcus pneumoniae,1
+529,31,530,32,Ceftazidime,Burkholderia pseudomallei,1
+529,62,530,63,Ceftazidime,Escherichia coli,1
+529,106,530,107,Ceftazidime,Morganella morganii,1
+529,119,530,120,Ceftazidime,Proteus vulgaris,1
+529,120,530,121,Ceftazidime,Providencia stuartii,1
+529,121,530,122,Ceftazidime,Pseudomonas aeruginosa,1
+529,148,530,149,Ceftazidime,Stenotrophomonas maltophilia,1
+529,153,530,154,Ceftazidime,Streptococcus pneumoniae,1
+530,27,531,28,Ceftazidime hydrate,Burkholderia cenocepacia,1
+530,30,531,31,Ceftazidime hydrate,Burkholderia multivorans,1
+531,42,532,43,Cefuroxime,Clostridium perfringens,1
+531,66,532,67,Cefuroxime,Haemophilus influenzae,1
+531,98,532,99,Cefuroxime,Listeria monocytogenes,1
+532,19,533,20,Cephalexin,Bacillus subtilis,1
+532,66,533,67,Cephalexin,Haemophilus influenzae,1
+532,153,533,154,Cephalexin,Streptococcus pneumoniae,1
+535,139,536,140,Ch dhvar5 ads,Staphylococcus aureus,1
+536,139,537,140,Ch_gg_nt-dhvar5,Staphylococcus aureus,1
+537,121,538,122,Chelerythrine,Pseudomonas aeruginosa,1
+537,139,538,140,Chelerythrine,Staphylococcus aureus,1
+537,144,538,145,Chelerythrine,Staphylococcus epidermidis,1
+537,150,538,151,Chelerythrine,Streptococcus mutans,1
+538,31,539,32,Chitosan,Burkholderia pseudomallei,1
+538,62,539,63,Chitosan,Escherichia coli,1
+538,139,539,140,Chitosan,Staphylococcus aureus,1
+538,144,539,145,Chitosan,Staphylococcus epidermidis,1
+539,19,540,20,Chloramphenicol,Bacillus subtilis,1
+539,35,540,36,Chloramphenicol,Campylobacter jejuni,1
+539,62,540,63,Chloramphenicol,Escherichia coli,1
+539,66,540,67,Chloramphenicol,Haemophilus influenzae,1
+540,62,541,63,Chlorhexidine,Escherichia coli,1
+540,121,541,122,Chlorhexidine,Pseudomonas aeruginosa,1
+540,150,541,151,Chlorhexidine,Streptococcus mutans,1
+541,139,542,140,Chlorhexidine acetate,Staphylococcus aureus,1
+541,150,542,151,Chlorhexidine acetate,Streptococcus mutans,1
+542,139,543,140,Chloroquine,Staphylococcus aureus,1
+544,19,545,20,Chlorpromazine,Bacillus subtilis,1
+544,62,545,63,Chlorpromazine,Escherichia coli,1
+544,121,545,122,Chlorpromazine,Pseudomonas aeruginosa,1
+544,139,545,140,Chlorpromazine,Staphylococcus aureus,1
+545,121,546,122,Chromate,Pseudomonas aeruginosa,1
+546,62,547,63,Chrysin,Escherichia coli,1
+546,139,547,140,Chrysin,Staphylococcus aureus,1
+547,121,548,122,Chrysophanol,Pseudomonas aeruginosa,1
+547,148,548,149,Chrysophanol,Stenotrophomonas maltophilia,1
+547,150,548,151,Chrysophanol,Streptococcus mutans,1
+548,56,549,57,Chrysophsin-1,Enterococcus faecalis,1
+548,150,549,151,Chrysophsin-1,Streptococcus mutans,1
+550,83,551,84,Cidofovir,Human herpesvirus 5,1
+551,27,552,28,Cinnamaldehyde,Burkholderia cenocepacia,1
+551,30,552,31,Cinnamaldehyde,Burkholderia multivorans,1
+551,139,552,140,Cinnamaldehyde,Staphylococcus aureus,1
+551,161,552,162,Cinnamaldehyde,Vibrio anguillarum,1
+551,163,552,164,Cinnamaldehyde,Vibrio cholerae,1
+551,164,552,165,Cinnamaldehyde,Vibrio harveyi,1
+551,166,552,167,Cinnamaldehyde,Vibrio vulnificus,1
+552,121,553,122,Cinnamic acid,Pseudomonas aeruginosa,1
+553,1,554,2,Cinnamon oil,Acinetobacter baumannii,1
+553,62,554,63,Cinnamon oil,Escherichia coli,1
+553,94,554,95,Cinnamon oil,Klebsiella pneumoniae,1
+553,121,554,122,Cinnamon oil,Pseudomonas aeruginosa,1
+553,130,554,131,Cinnamon oil,Salmonella enterica,1
+553,139,554,140,Cinnamon oil,Staphylococcus aureus,1
+553,144,554,145,Cinnamon oil,Staphylococcus epidermidis,1
+554,19,555,20,Ciprofloxacin,Bacillus subtilis,1
+554,62,555,63,Ciprofloxacin,Escherichia coli,1
+554,66,555,67,Ciprofloxacin,Haemophilus influenzae,1
+554,94,555,95,Ciprofloxacin,Klebsiella pneumoniae,1
+554,98,555,99,Ciprofloxacin,Listeria monocytogenes,1
+554,106,555,107,Ciprofloxacin,Morganella morganii,1
+554,110,555,111,Ciprofloxacin,Mycobacterium tuberculosis,1
+554,118,555,119,Ciprofloxacin,Proteus mirabilis,1
+554,119,555,120,Ciprofloxacin,Proteus vulgaris,1
+554,120,555,121,Ciprofloxacin,Providencia stuartii,1
+554,121,555,122,Ciprofloxacin,Pseudomonas aeruginosa,1
+554,139,555,140,Ciprofloxacin,Staphylococcus aureus,1
+554,144,555,145,Ciprofloxacin,Staphylococcus epidermidis,1
+554,148,555,149,Ciprofloxacin,Stenotrophomonas maltophilia,1
+554,150,555,151,Ciprofloxacin,Streptococcus mutans,1
+555,62,556,63,Ciprofloxacin lactate,Escherichia coli,1
+556,121,557,122,Cis-2-dodecenoic acid,Pseudomonas aeruginosa,1
+557,144,558,145,Cis-4-hydroxy-l-proline,Staphylococcus epidermidis,1
+558,139,559,140,Cis-stillbene,Staphylococcus aureus,1
+559,19,560,20,Citral,Bacillus subtilis,1
+559,44,560,45,Citral,Cronobacter sakazakii,1
+559,62,560,63,Citral,Escherichia coli,1
+559,118,560,119,Citral,Proteus mirabilis,1
+559,121,560,122,Citral,Pseudomonas aeruginosa,1
+559,150,560,151,Citral,Streptococcus mutans,1
+559,163,560,164,Citral,Vibrio cholerae,1
+560,139,561,140,Citropin 1.1,Staphylococcus aureus,1
+560,144,561,145,Citropin 1.1,Staphylococcus epidermidis,1
+561,62,562,63,Clarithromycin,Escherichia coli,1
+561,66,562,67,Clarithromycin,Haemophilus influenzae,1
+561,94,562,95,Clarithromycin,Klebsiella pneumoniae,1
+561,107,562,108,Clarithromycin,Mycobacterium avium,1
+561,121,562,122,Clarithromycin,Pseudomonas aeruginosa,1
+561,137,562,138,Clarithromycin,Shigella flexneri,1
+561,139,562,140,Clarithromycin,Staphylococcus aureus,1
+562,62,563,63,Clindamycin,Escherichia coli,1
+562,121,563,122,Clindamycin,Pseudomonas aeruginosa,1
+562,137,563,138,Clindamycin,Shigella flexneri,1
+564,139,565,140,Clotrimazole,Staphylococcus aureus,1
+564,150,565,151,Clotrimazole,Streptococcus mutans,1
+565,19,566,20,Clove oil,Bacillus subtilis,1
+565,56,566,57,Clove oil,Enterococcus faecalis,1
+565,62,566,63,Clove oil,Escherichia coli,1
+565,121,566,122,Clove oil,Pseudomonas aeruginosa,1
+565,144,566,145,Clove oil,Staphylococcus epidermidis,1
+565,150,566,151,Clove oil,Streptococcus mutans,1
+566,37,567,38,Cloxacillin,Candida tropicalis,1
+566,42,567,43,Cloxacillin,Clostridium perfringens,1
+566,62,567,63,Cloxacillin,Escherichia coli,1
+566,98,567,99,Cloxacillin,Listeria monocytogenes,1
+566,121,567,122,Cloxacillin,Pseudomonas aeruginosa,1
+566,153,567,154,Cloxacillin,Streptococcus pneumoniae,1
+568,62,569,63,Cobalt ion,Escherichia coli,1
+568,121,569,122,Cobalt ion,Pseudomonas aeruginosa,1
+569,62,570,63,Coladonin,Escherichia coli,1
+570,62,571,63,Colistin sodium methanesulfonate,Escherichia coli,1
+570,121,571,122,Colistin sodium methanesulfonate,Pseudomonas aeruginosa,1
+570,139,571,140,Colistin sodium methanesulfonate,Staphylococcus aureus,1
+571,139,572,140,Colostrum hexasaccharide,Staphylococcus aureus,1
+573,28,574,29,Copper sulfate,Burkholderia cepacia,1
+573,56,574,57,Copper sulfate,Enterococcus faecalis,1
+573,62,574,63,Copper sulfate,Escherichia coli,1
+573,96,574,97,Copper sulfate,Kocuria rhizophila,1
+573,121,574,122,Copper sulfate,Pseudomonas aeruginosa,1
+573,139,574,140,Copper sulfate,Staphylococcus aureus,1
+573,144,574,145,Copper sulfate,Staphylococcus epidermidis,1
+573,150,574,151,Copper sulfate,Streptococcus mutans,1
+574,121,575,122,Coprinuslactone,Pseudomonas aeruginosa,1
+575,62,576,63,Coumarin-3-carboxylic acid,Escherichia coli,1
+576,115,577,116,Cov-gk7-nh2,Porphyromonas gingivalis,1
+577,62,578,63,Cramp,Escherichia coli,1
+577,121,578,122,Cramp,Pseudomonas aeruginosa,1
+577,139,578,140,Cramp,Staphylococcus aureus,1
+578,121,579,122,Crocin,Pseudomonas aeruginosa,1
+579,149,580,150,Csp,Streptococcus gordonii,1
+579,150,580,151,Csp,Streptococcus mutans,1
+579,156,580,157,Csp,Streptococcus sanguinis,1
+580,149,581,150,Csp-c16,Streptococcus gordonii,1
+580,150,581,151,Csp-c16,Streptococcus mutans,1
+580,156,581,157,Csp-c16,Streptococcus sanguinis,1
+581,6,582,7,Curcumin,Aeromonas hydrophila,1
+581,27,582,28,Curcumin,Burkholderia cenocepacia,1
+581,30,582,31,Curcumin,Burkholderia multivorans,1
+581,40,582,41,Curcumin,Citrobacter freundii,1
+581,48,582,49,Curcumin,Edwardsiella tarda,1
+581,53,582,54,Curcumin,Enterobacter cancerogenus,1
+581,62,582,63,Curcumin,Escherichia coli,1
+581,95,582,96,Curcumin,Klebsiella variicola,1
+581,118,582,119,Curcumin,Proteus mirabilis,1
+581,121,582,122,Curcumin,Pseudomonas aeruginosa,1
+581,126,582,127,Curcumin,Raoultella ornithinolytica,1
+581,132,582,133,Curcumin,Serratia marcescens,1
+581,139,582,140,Curcumin,Staphylococcus aureus,1
+581,150,582,151,Curcumin,Streptococcus mutans,1
+581,161,582,162,Curcumin,Vibrio anguillarum,1
+581,164,582,165,Curcumin,Vibrio harveyi,1
+581,165,582,166,Curcumin,Vibrio parahaemolyticus,1
+581,166,582,167,Curcumin,Vibrio vulnificus,1
+582,121,583,122,Cwr11,Pseudomonas aeruginosa,1
+583,62,584,63,Cyanidin,Escherichia coli,1
+583,94,584,95,Cyanidin,Klebsiella pneumoniae,1
+583,121,584,122,Cyanidin,Pseudomonas aeruginosa,1
+583,139,584,140,Cyanidin,Staphylococcus aureus,1
+584,121,585,122,Cyclo(trp-ser),Pseudomonas aeruginosa,1
+585,121,586,122,Cyclobutanamine,Pseudomonas aeruginosa,1
+586,62,587,63,Cyclosporine,Escherichia coli,1
+587,121,588,122,Cynarin,Pseudomonas aeruginosa,1
+588,121,589,122,"D, l- k6l9",Pseudomonas aeruginosa,1
+589,139,590,140,D-2-aminoadipic acid,Staphylococcus aureus,1
+592,139,593,140,D-asparagine,Staphylococcus aureus,1
+593,139,594,140,D-aspartate,Staphylococcus aureus,1
+594,139,595,140,D-citrulline,Staphylococcus aureus,1
+595,139,596,140,D-cystine,Staphylococcus aureus,1
+596,121,597,122,D-galactose cluster,Pseudomonas aeruginosa,1
+597,139,598,140,D-glutamine,Staphylococcus aureus,1
+598,139,599,140,D-histidine,Staphylococcus aureus,1
+603,139,604,140,D-tert-leucine,Staphylococcus aureus,1
+604,139,605,140,D-tryptophan,Staphylococcus aureus,1
+605,62,606,63,D-tyrosine,Escherichia coli,1
+605,121,606,122,D-tyrosine,Pseudomonas aeruginosa,1
+605,139,606,140,D-tyrosine,Staphylococcus aureus,1
+606,139,607,140,D/l-aspartate,Staphylococcus aureus,1
+607,62,608,63,Daidzein,Escherichia coli,1
+608,56,609,57,Dalbavancin,Enterococcus faecalis,1
+608,139,609,140,Dalbavancin,Staphylococcus aureus,1
+608,144,609,145,Dalbavancin,Staphylococcus epidermidis,1
+608,150,609,151,Dalbavancin,Streptococcus mutans,1
+608,153,609,154,Dalbavancin,Streptococcus pneumoniae,1
+609,150,610,151,Danthron,Streptococcus mutans,1
+610,139,611,140,Daptomycin,Staphylococcus aureus,1
+611,139,612,140,Dasamp1,Staphylococcus aureus,1
+612,139,613,140,Dd13,Staphylococcus aureus,1
+614,121,615,122,Decyl beta-maltoside,Pseudomonas aeruginosa,1
+615,121,616,122,Delphinidin,Pseudomonas aeruginosa,1
+616,121,617,122,Den-sb056-1,Pseudomonas aeruginosa,1
+616,144,617,145,Den-sb056-1,Staphylococcus epidermidis,1
+617,62,618,63,Dephnetin,Escherichia coli,1
+618,37,619,38,Df17-6k,Candida tropicalis,1
+619,37,620,38,Df21-10k,Candida tropicalis,1
+621,5,622,6,Dibenzyl disulphide,Actinomyces oris,1
+621,121,622,122,Dibenzyl disulphide,Pseudomonas aeruginosa,1
+621,150,622,151,Dibenzyl disulphide,Streptococcus mutans,1
+622,5,623,6,Dibenzyl sulphide,Actinomyces oris,1
+622,150,623,151,Dibenzyl sulphide,Streptococcus mutans,1
+623,139,624,140,Dichloromethane,Staphylococcus aureus,1
+624,139,625,140,Dicinnamyl,Staphylococcus aureus,1
+625,121,626,122,Diclofenac sodium,Pseudomonas aeruginosa,1
+626,98,627,99,Dicloxacillin,Listeria monocytogenes,1
+626,153,627,154,Dicloxacillin,Streptococcus pneumoniae,1
+627,31,628,32,Dicyclohexylamine,Burkholderia pseudomallei,1
+627,121,628,122,Dicyclohexylamine,Pseudomonas aeruginosa,1
+628,139,629,140,Dihydroxybenzofuran,Staphylococcus aureus,1
+628,144,629,145,Dihydroxybenzofuran,Staphylococcus epidermidis,1
+629,50,630,51,"Dihydroxybenzoic acid (2,3-dhba)",Eikenella corrodens,1
+630,50,631,51,"Dihydroxybenzoic acid (2,4-dhba)",Eikenella corrodens,1
+631,50,632,51,"Dihydroxybenzoic acid (3,4-dhba)",Eikenella corrodens,1
+632,62,633,63,Dimethyl sulfoxide,Escherichia coli,1
+632,121,633,122,Dimethyl sulfoxide,Pseudomonas aeruginosa,1
+632,130,633,131,Dimethyl sulfoxide,Salmonella enterica,1
+632,139,633,140,Dimethyl sulfoxide,Staphylococcus aureus,1
+633,36,634,37,Diphenyl diselenide,Candida glabrata,1
+634,5,635,6,Diphenyl disulphide,Actinomyces oris,1
+634,121,635,122,Diphenyl disulphide,Pseudomonas aeruginosa,1
+634,150,635,151,Diphenyl disulphide,Streptococcus mutans,1
+635,62,636,63,Diphenyl methane,Escherichia coli,1
+635,139,636,140,Diphenyl methane,Staphylococcus aureus,1
+636,1,637,2,Dispersinb-ksl-w wound gel,Acinetobacter baumannii,1
+636,94,637,95,Dispersinb-ksl-w wound gel,Klebsiella pneumoniae,1
+636,139,637,140,Dispersinb-ksl-w wound gel,Staphylococcus aureus,1
+636,144,637,145,Dispersinb-ksl-w wound gel,Staphylococcus epidermidis,1
+637,121,638,122,Diterpene phytol,Pseudomonas aeruginosa,1
+638,5,639,6,Djenkolic acid,Actinomyces oris,1
+638,150,639,151,Djenkolic acid,Streptococcus mutans,1
+639,1,640,2,Djk5,Acinetobacter baumannii,1
+639,62,640,63,Djk5,Escherichia coli,1
+639,94,640,95,Djk5,Klebsiella pneumoniae,1
+639,121,640,122,Djk5,Pseudomonas aeruginosa,1
+639,130,640,131,Djk5,Salmonella enterica,1
+640,1,641,2,Djk6,Acinetobacter baumannii,1
+640,62,641,63,Djk6,Escherichia coli,1
+640,94,641,95,Djk6,Klebsiella pneumoniae,1
+640,121,641,122,Djk6,Pseudomonas aeruginosa,1
+640,130,641,131,Djk6,Salmonella enterica,1
+641,76,642,77,Docosanol,Human alphaherpesvirus 1,1
+641,77,642,78,Docosanol,Human alphaherpesvirus 2,1
+642,121,643,122,Dodecyl beta-maltoside,Pseudomonas aeruginosa,1
+643,62,644,63,Doxycycline,Escherichia coli,1
+643,94,644,95,Doxycycline,Klebsiella pneumoniae,1
+643,121,644,122,Doxycycline,Pseudomonas aeruginosa,1
+643,139,644,140,Doxycycline,Staphylococcus aureus,1
+646,62,647,63,Ellagic acid,Escherichia coli,1
+646,121,647,122,Ellagic acid,Pseudomonas aeruginosa,1
+646,139,647,140,Ellagic acid,Staphylococcus aureus,1
+646,144,647,145,Ellagic acid,Staphylococcus epidermidis,1
+646,150,647,151,Ellagic acid,Streptococcus mutans,1
+647,139,648,140,Elliptophenone a,Staphylococcus aureus,1
+647,144,648,145,Elliptophenone a,Staphylococcus epidermidis,1
+649,121,650,122,Emodin,Pseudomonas aeruginosa,1
+649,148,650,149,Emodin,Stenotrophomonas maltophilia,1
+649,150,650,151,Emodin,Streptococcus mutans,1
+650,19,651,20,Enalapril,Bacillus subtilis,1
+651,121,652,122,Ephedrine,Pseudomonas aeruginosa,1
+652,27,653,28,Epicatechin,Burkholderia cenocepacia,1
+652,30,653,31,Epicatechin,Burkholderia multivorans,1
+652,50,653,51,Epicatechin,Eikenella corrodens,1
+652,121,653,122,Epicatechin,Pseudomonas aeruginosa,1
+653,50,654,51,Epicatechin-3-gallate,Eikenella corrodens,1
+654,6,655,7,Epigallocatechin gallate,Aeromonas hydrophila,1
+654,27,655,28,Epigallocatechin gallate,Burkholderia cenocepacia,1
+654,30,655,31,Epigallocatechin gallate,Burkholderia multivorans,1
+654,40,655,41,Epigallocatechin gallate,Citrobacter freundii,1
+654,50,655,51,Epigallocatechin gallate,Eikenella corrodens,1
+654,53,655,54,Epigallocatechin gallate,Enterobacter cancerogenus,1
+654,95,655,96,Epigallocatechin gallate,Klebsiella variicola,1
+654,126,655,127,Epigallocatechin gallate,Raoultella ornithinolytica,1
+654,132,655,133,Epigallocatechin gallate,Serratia marcescens,1
+654,139,655,140,Epigallocatechin gallate,Staphylococcus aureus,1
+654,144,655,145,Epigallocatechin gallate,Staphylococcus epidermidis,1
+654,150,655,151,Epigallocatechin gallate,Streptococcus mutans,1
+654,153,655,154,Epigallocatechin gallate,Streptococcus pneumoniae,1
+655,62,656,63,Epsilon-polylysine,Escherichia coli,1
+655,139,656,140,Epsilon-polylysine,Staphylococcus aureus,1
+656,62,657,63,Epsilon-viniferin,Escherichia coli,1
+656,121,657,122,Epsilon-viniferin,Pseudomonas aeruginosa,1
+658,150,659,151,Erythritol,Streptococcus mutans,1
+659,62,660,63,Erythromycin,Escherichia coli,1
+659,121,660,122,Erythromycin,Pseudomonas aeruginosa,1
+660,121,661,122,Esculentin,Pseudomonas aeruginosa,1
+661,27,662,28,Esculetin,Burkholderia cenocepacia,1
+661,30,662,31,Esculetin,Burkholderia multivorans,1
+661,62,662,63,Esculetin,Escherichia coli,1
+661,121,662,122,Esculetin,Pseudomonas aeruginosa,1
+662,121,663,122,Esculin,Pseudomonas aeruginosa,1
+663,27,664,28,Esculin hydrate,Burkholderia cenocepacia,1
+663,30,664,31,Esculin hydrate,Burkholderia multivorans,1
+664,19,665,20,Esomeprazole,Bacillus subtilis,1
+664,121,665,122,Esomeprazole,Pseudomonas aeruginosa,1
+664,139,665,140,Esomeprazole,Staphylococcus aureus,1
+665,132,666,133,"Ethane-1,2-diamine",Serratia marcescens,1
+666,121,667,122,Ethyl acetate,Pseudomonas aeruginosa,1
+666,139,667,140,Ethyl acetate,Staphylococcus aureus,1
+666,150,667,151,Ethyl acetate,Streptococcus mutans,1
+667,56,668,57,Ethyl gallate,Enterococcus faecalis,1
+667,121,668,122,Ethyl gallate,Pseudomonas aeruginosa,1
+667,139,668,140,Ethyl gallate,Staphylococcus aureus,1
+667,144,668,145,Ethyl gallate,Staphylococcus epidermidis,1
+667,150,668,151,Ethyl gallate,Streptococcus mutans,1
+668,139,669,140,Ethylene glycol tetraacetic acid,Staphylococcus aureus,1
+669,19,670,20,Ethylenediametetraacetic acid,Bacillus subtilis,1
+669,98,670,99,Ethylenediametetraacetic acid,Listeria monocytogenes,1
+671,19,672,20,Eugenol,Bacillus subtilis,1
+671,62,672,63,Eugenol,Escherichia coli,1
+671,121,672,122,Eugenol,Pseudomonas aeruginosa,1
+671,130,672,131,Eugenol,Salmonella enterica,1
+671,139,672,140,Eugenol,Staphylococcus aureus,1
+671,144,672,145,Eugenol,Staphylococcus epidermidis,1
+671,150,672,151,Eugenol,Streptococcus mutans,1
+672,35,673,36,Evodiamine,Campylobacter jejuni,1
+674,144,675,145,"F2,5,12w",Staphylococcus epidermidis,1
+675,76,676,77,Famciclovir,Human alphaherpesvirus 1,1
+675,77,676,78,Famciclovir,Human alphaherpesvirus 2,1
+675,78,676,79,Famciclovir,Human alphaherpesvirus 3,1
+675,84,676,85,Famciclovir,Human immunodeficiency virus,1
+676,27,677,28,Farnesol,Burkholderia cenocepacia,1
+676,30,677,31,Farnesol,Burkholderia multivorans,1
+676,37,677,38,Farnesol,Candida tropicalis,1
+676,139,677,140,Farnesol,Staphylococcus aureus,1
+676,144,677,145,Farnesol,Staphylococcus epidermidis,1
+677,90,678,91,Favipiravir,Influenza a virus,1
+677,91,678,92,Favipiravir,Influenza b virus,1
+678,139,679,140,Fenclonine,Staphylococcus aureus,1
+680,94,681,95,Ferric chloride,Klebsiella pneumoniae,1
+680,121,681,122,Ferric chloride,Pseudomonas aeruginosa,1
+681,121,682,122,Ferrous,Pseudomonas aeruginosa,1
+682,62,683,63,Ferulic acid,Escherichia coli,1
+682,121,683,122,Ferulic acid,Pseudomonas aeruginosa,1
+682,139,683,140,Ferulic acid,Staphylococcus aureus,1
+686,6,687,7,Flavone,Aeromonas hydrophila,1
+686,62,687,63,Flavone,Escherichia coli,1
+686,121,687,122,Flavone,Pseudomonas aeruginosa,1
+686,139,687,140,Flavone,Staphylococcus aureus,1
+686,150,687,151,Flavone,Streptococcus mutans,1
+686,164,687,165,Flavone,Vibrio harveyi,1
+687,164,688,165,Flavonoids 3,Vibrio harveyi,1
+688,164,689,165,Flavonoids 7,Vibrio harveyi,1
+696,76,697,77,Foscarnet,Human alphaherpesvirus 1,1
+696,77,697,78,Foscarnet,Human alphaherpesvirus 2,1
+697,121,698,122,Fraxin,Pseudomonas aeruginosa,1
+697,148,698,149,Fraxin,Stenotrophomonas maltophilia,1
+698,139,699,140,Fs8,Staphylococcus aureus,1
+699,121,700,122,Furanone,Pseudomonas aeruginosa,1
+700,121,701,122,Furanone 56,Pseudomonas aeruginosa,1
+700,130,701,131,Furanone 56,Salmonella enterica,1
+700,144,701,145,Furanone 56,Staphylococcus epidermidis,1
+701,121,702,122,Furanone c-30,Pseudomonas aeruginosa,1
+701,150,702,151,Furanone c-30,Streptococcus mutans,1
+702,62,703,63,Furanone f202,Escherichia coli,1
+703,130,704,131,Furanone-2,Salmonella enterica,1
+704,130,705,131,Furanone-3,Salmonella enterica,1
+705,130,706,131,Furanone-5,Salmonella enterica,1
+706,19,707,20,Furanone-6,Bacillus subtilis,1
+706,130,707,131,Furanone-6,Salmonella enterica,1
+706,139,707,140,Furanone-6,Staphylococcus aureus,1
+706,144,707,145,Furanone-6,Staphylococcus epidermidis,1
+707,130,708,131,Furanone-8,Salmonella enterica,1
+708,121,709,122,Furvina,Pseudomonas aeruginosa,1
+709,62,710,63,Fusidic acid,Escherichia coli,1
+709,139,710,140,Fusidic acid,Staphylococcus aureus,1
+709,159,710,160,Fusidic acid,Thermus thermophilus,1
+710,62,711,63,Fv7,Escherichia coli,1
+710,121,711,122,Fv7,Pseudomonas aeruginosa,1
+711,149,712,150,G h12,Streptococcus gordonii,1
+711,150,712,151,G h12,Streptococcus mutans,1
+711,155,712,156,G h12,Streptococcus salivarius,1
+711,156,712,157,G h12,Streptococcus sanguinis,1
+711,157,712,158,G h12,Streptococcus sobrinus,1
+712,121,713,122,G10khc,Pseudomonas aeruginosa,1
+713,149,714,150,G2,Streptococcus gordonii,1
+713,150,714,151,G2,Streptococcus mutans,1
+713,156,714,157,G2,Streptococcus sanguinis,1
+715,50,716,51,Gallic acid,Eikenella corrodens,1
+715,62,716,63,Gallic acid,Escherichia coli,1
+715,121,716,122,Gallic acid,Pseudomonas aeruginosa,1
+715,139,716,140,Gallic acid,Staphylococcus aureus,1
+715,150,716,151,Gallic acid,Streptococcus mutans,1
+715,156,716,157,Gallic acid,Streptococcus sanguinis,1
+715,164,716,165,Gallic acid,Vibrio harveyi,1
+716,121,717,122,Gallium cation,Pseudomonas aeruginosa,1
+717,1,718,2,Gallium nitrate,Acinetobacter baumannii,1
+717,62,718,63,Gallium nitrate,Escherichia coli,1
+717,94,718,95,Gallium nitrate,Klebsiella pneumoniae,1
+717,121,718,122,Gallium nitrate,Pseudomonas aeruginosa,1
+717,139,718,140,Gallium nitrate,Staphylococcus aureus,1
+718,50,719,51,Gallocatechin,Eikenella corrodens,1
+719,50,720,51,Gallocatechin gallate,Eikenella corrodens,1
+720,81,721,82,Ganciclovir,Human herpesvirus 1,1
+722,139,723,140,Gemcitabine,Staphylococcus aureus,1
+723,22,724,23,Genistein,Bacteroides uniformis,1
+723,62,724,63,Genistein,Escherichia coli,1
+724,19,725,20,Gentamicin,Bacillus subtilis,1
+724,62,725,63,Gentamicin,Escherichia coli,1
+724,121,725,122,Gentamicin,Pseudomonas aeruginosa,1
+724,139,725,140,Gentamicin,Staphylococcus aureus,1
+725,94,726,95,Gentamycin sulphate,Klebsiella pneumoniae,1
+725,118,726,119,Gentamycin sulphate,Proteus mirabilis,1
+725,139,726,140,Gentamycin sulphate,Staphylococcus aureus,1
+725,150,726,151,Gentamycin sulphate,Streptococcus mutans,1
+726,121,727,122,Geraniol,Pseudomonas aeruginosa,1
+726,144,727,145,Geraniol,Staphylococcus epidermidis,1
+727,121,728,122,Ginger extract,Pseudomonas aeruginosa,1
+727,139,728,140,Ginger extract,Staphylococcus aureus,1
+728,19,729,20,Glipizide,Bacillus subtilis,1
+729,35,730,36,Glucose,Campylobacter jejuni,1
+730,5,731,6,Glycinamide hydrochloride,Actinomyces oris,1
+730,150,731,151,Glycinamide hydrochloride,Streptococcus mutans,1
+731,121,732,122,Glycomonoterpenes (g-citral),Pseudomonas aeruginosa,1
+731,163,732,164,Glycomonoterpenes (g-citral),Vibrio cholerae,1
+732,121,733,122,Glycomonoterpenes (g-citron),Pseudomonas aeruginosa,1
+732,163,733,164,Glycomonoterpenes (g-citron),Vibrio cholerae,1
+733,121,734,122,Glycyrrhizin,Pseudomonas aeruginosa,1
+734,164,735,165,Gossypetin hexamethyl ether,Vibrio harveyi,1
+735,148,736,149,Grepafloxacin,Stenotrophomonas maltophilia,1
+737,62,738,63,Guaiacol,Escherichia coli,1
+741,27,742,28,Hamamelitannin,Burkholderia cenocepacia,1
+741,121,742,122,Hamamelitannin,Pseudomonas aeruginosa,1
+741,139,742,140,Hamamelitannin,Staphylococcus aureus,1
+741,140,742,141,Hamamelitannin,Staphylococcus capitis,1
+741,141,742,142,Hamamelitannin,Staphylococcus caprae,1
+741,142,742,143,Hamamelitannin,Staphylococcus chromogenes,1
+741,143,742,144,Hamamelitannin,Staphylococcus cohnii,1
+741,144,742,145,Hamamelitannin,Staphylococcus epidermidis,1
+742,139,743,140,He12,Staphylococcus aureus,1
+743,139,744,140,He4,Staphylococcus aureus,1
+744,57,745,58,Hepcidin 20,Enterococcus faecium,1
+744,121,745,122,Hepcidin 20,Pseudomonas aeruginosa,1
+744,144,745,145,Hepcidin 20,Staphylococcus epidermidis,1
+745,121,746,122,Heptadecanoic acid,Pseudomonas aeruginosa,1
+746,62,747,63,Heptamethoxyflavone,Escherichia coli,1
+746,164,747,165,Heptamethoxyflavone,Vibrio harveyi,1
+747,139,748,140,Hesperetin,Staphylococcus aureus,1
+748,62,749,63,Hesperidin,Escherichia coli,1
+748,139,749,140,Hesperidin,Staphylococcus aureus,1
+748,164,749,165,Hesperidin,Vibrio harveyi,1
+748,169,749,170,Hesperidin,Yersinia enterocolitica,1
+749,19,750,20,Hexachlorophene,Bacillus subtilis,1
+749,66,750,67,Hexachlorophene,Haemophilus influenzae,1
+750,62,751,63,Hexameric peptide,Escherichia coli,1
+751,56,752,57,Hexyl gallate,Enterococcus faecalis,1
+751,121,752,122,Hexyl gallate,Pseudomonas aeruginosa,1
+751,139,752,140,Hexyl gallate,Staphylococcus aureus,1
+751,144,752,145,Hexyl gallate,Staphylococcus epidermidis,1
+751,150,752,151,Hexyl gallate,Streptococcus mutans,1
+752,36,753,37,Hinokitiol,Candida glabrata,1
+752,37,753,38,Hinokitiol,Candida tropicalis,1
+753,36,754,37,Histatin 5,Candida glabrata,1
+753,150,754,151,Histatin 5,Streptococcus mutans,1
+754,36,755,37,Hlf1-11,Candida glabrata,1
+755,121,756,122,Holothuroidin 1,Pseudomonas aeruginosa,1
+755,139,756,140,Holothuroidin 1,Staphylococcus aureus,1
+755,144,756,145,Holothuroidin 1,Staphylococcus epidermidis,1
+756,121,757,122,Holothuroidin 2,Pseudomonas aeruginosa,1
+756,139,757,140,Holothuroidin 2,Staphylococcus aureus,1
+756,144,757,145,Holothuroidin 2,Staphylococcus epidermidis,1
+758,150,759,151,Hsn5 12-mer,Streptococcus mutans,1
+759,139,760,140,Human beta-defensin 3,Staphylococcus aureus,1
+759,144,760,145,Human beta-defensin 3,Staphylococcus epidermidis,1
+759,150,760,151,Human beta-defensin 3,Streptococcus mutans,1
+759,156,760,157,Human beta-defensin 3,Streptococcus sanguinis,1
+760,139,761,140,Hydnocarpin d,Staphylococcus aureus,1
+761,19,762,20,Hydrogen peroxide,Bacillus subtilis,1
+761,121,762,122,Hydrogen peroxide,Pseudomonas aeruginosa,1
+761,139,762,140,Hydrogen peroxide,Staphylococcus aureus,1
+763,56,764,57,Hypericin,Enterococcus faecalis,1
+763,62,764,63,Hypericin,Escherichia coli,1
+763,121,764,122,Hypericin,Pseudomonas aeruginosa,1
+763,139,764,140,Hypericin,Staphylococcus aureus,1
+763,150,764,151,Hypericin,Streptococcus mutans,1
+764,121,765,122,Hyperoside,Pseudomonas aeruginosa,1
+765,76,766,77,Idoxuridine,Human alphaherpesvirus 1,1
+765,77,766,78,Idoxuridine,Human alphaherpesvirus 2,1
+765,81,766,82,Idoxuridine,Human herpesvirus 1,1
+766,1,767,2,Idr-1018,Acinetobacter baumannii,1
+766,27,767,28,Idr-1018,Burkholderia cenocepacia,1
+766,62,767,63,Idr-1018,Escherichia coli,1
+766,94,767,95,Idr-1018,Klebsiella pneumoniae,1
+766,121,767,122,Idr-1018,Pseudomonas aeruginosa,1
+766,130,767,131,Idr-1018,Salmonella enterica,1
+766,139,767,140,Idr-1018,Staphylococcus aureus,1
+767,31,768,32,Ig-13,Burkholderia pseudomallei,1
+768,31,769,32,Ig-19,Burkholderia pseudomallei,1
+771,150,772,151,Imb-2,Streptococcus mutans,1
+771,156,772,157,Imb-2,Streptococcus sanguinis,1
+772,62,773,63,Imperatorin,Escherichia coli,1
+772,139,773,140,Imperatorin,Staphylococcus aureus,1
+773,121,774,122,Indirubin,Pseudomonas aeruginosa,1
+774,121,775,122,Indol ahl,Pseudomonas aeruginosa,1
+775,27,776,28,Indole,Burkholderia cenocepacia,1
+775,30,776,31,Indole,Burkholderia multivorans,1
+775,62,776,63,Indole,Escherichia coli,1
+775,114,776,115,Indole,Pantoea agglomerans,1
+775,121,776,122,Indole,Pseudomonas aeruginosa,1
+775,161,776,162,Indole,Vibrio anguillarum,1
+775,162,776,163,Indole,Vibrio campbellii,1
+776,121,777,122,Indole-3-acetaldehyde,Pseudomonas aeruginosa,1
+777,121,778,122,Indole-3-acetamide,Pseudomonas aeruginosa,1
+777,162,778,163,Indole-3-acetamide,Vibrio campbellii,1
+778,62,779,63,Indole-3-acetic acid,Escherichia coli,1
+778,162,779,163,Indole-3-acetic acid,Vibrio campbellii,1
+779,121,780,122,Indole-3-carboxyaldehyde,Pseudomonas aeruginosa,1
+779,163,780,164,Indole-3-carboxyaldehyde,Vibrio cholerae,1
+780,121,781,122,Indole-7-carboxylic acid,Pseudomonas aeruginosa,1
+781,62,782,63,Indolicidin,Escherichia coli,1
+781,121,782,122,Indolicidin,Pseudomonas aeruginosa,1
+781,139,782,140,Indolicidin,Staphylococcus aureus,1
+783,121,784,122,Ionic silver,Pseudomonas aeruginosa,1
+783,139,784,140,Ionic silver,Staphylococcus aureus,1
+784,121,785,122,Isatin,Pseudomonas aeruginosa,1
+787,62,788,63,Isoeugenol,Escherichia coli,1
+788,139,789,140,Isohydnocarpin,Staphylococcus aureus,1
+789,66,790,67,Isoliquiritigenin,Haemophilus influenzae,1
+789,139,790,140,Isoliquiritigenin,Staphylococcus aureus,1
+792,139,793,140,Isosilybin a,Staphylococcus aureus,1
+793,164,794,165,Isosinensetin,Vibrio harveyi,1
+794,121,795,122,Isothiocyanate,Pseudomonas aeruginosa,1
+797,139,798,140,Ivermectin,Staphylococcus aureus,1
+798,62,799,63,K4-s4,Escherichia coli,1
+798,150,799,151,K4-s4,Streptococcus mutans,1
+799,37,800,38,Kabt-amp,Candida tropicalis,1
+800,62,801,63,Kaempferol,Escherichia coli,1
+800,139,801,140,Kaempferol,Staphylococcus aureus,1
+800,164,801,165,Kaempferol,Vibrio harveyi,1
+801,62,802,63,Kappa-pyrosulfite,Escherichia coli,1
+802,150,803,151,Kaurenoic acid,Streptococcus mutans,1
+803,31,804,32,Kd-13,Burkholderia pseudomallei,1
+804,139,805,140,Ketoconazole,Staphylococcus aureus,1
+805,121,806,122,Knightine,Pseudomonas aeruginosa,1
+805,139,806,140,Knightine,Staphylococcus aureus,1
+805,164,806,165,Knightine,Vibrio harveyi,1
+806,62,807,63,Kojic acid,Escherichia coli,1
+806,121,807,122,Kojic acid,Pseudomonas aeruginosa,1
+807,62,808,63,Ksl-w,Escherichia coli,1
+807,139,808,140,Ksl-w,Staphylococcus aureus,1
+807,150,808,151,Ksl-w,Streptococcus mutans,1
+808,62,809,63,Kt2,Escherichia coli,1
+810,139,811,140,L-4-carbamoylphenylalanine,Staphylococcus aureus,1
+812,139,813,140,L-aspartate,Staphylococcus aureus,1
+812,142,813,143,L-aspartate,Staphylococcus chromogenes,1
+812,145,813,146,L-aspartate,Staphylococcus equorum,1
+812,146,813,147,L-aspartate,Staphylococcus haemolyticus,1
+812,147,813,148,L-aspartate,Staphylococcus saprophyticus,1
+813,27,814,28,L-canavanine,Burkholderia cenocepacia,1
+813,30,814,31,L-canavanine,Burkholderia multivorans,1
+813,121,814,122,L-canavanine,Pseudomonas aeruginosa,1
+814,150,815,151,L-carnosine,Streptococcus mutans,1
+815,5,816,6,L-cysteic acid,Actinomyces oris,1
+815,150,816,151,L-cysteic acid,Streptococcus mutans,1
+816,121,817,122,L-fucose cluster,Pseudomonas aeruginosa,1
+817,150,818,151,L-k6,Streptococcus mutans,1
+820,139,821,140,L-phenylalanine-l-lysine,Staphylococcus aureus,1
+821,139,822,140,L-pipecolic acid,Staphylococcus aureus,1
+822,19,823,20,L-tryptophan,Bacillus subtilis,1
+822,121,823,122,L-tryptophan,Pseudomonas aeruginosa,1
+822,130,823,131,L-tryptophan,Salmonella enterica,1
+822,139,823,140,L-tryptophan,Staphylococcus aureus,1
+822,166,823,167,L-tryptophan,Vibrio vulnificus,1
+823,62,824,63,L-tyrosine,Escherichia coli,1
+823,139,824,140,L-tyrosine,Staphylococcus aureus,1
+825,123,826,124,Lanthanum chloride,Pseudomonas fluorescens,1
+827,62,828,63,Levofloxacin,Escherichia coli,1
+827,66,828,67,Levofloxacin,Haemophilus influenzae,1
+827,121,828,122,Levofloxacin,Pseudomonas aeruginosa,1
+827,139,828,140,Levofloxacin,Staphylococcus aureus,1
+827,148,828,149,Levofloxacin,Stenotrophomonas maltophilia,1
+827,153,828,154,Levofloxacin,Streptococcus pneumoniae,1
+828,121,829,122,Lf11-227,Pseudomonas aeruginosa,1
+829,121,830,122,Lf11-322,Pseudomonas aeruginosa,1
+830,62,831,63,Lf11-324,Escherichia coli,1
+830,121,831,122,Lf11-324,Pseudomonas aeruginosa,1
+831,121,832,122,Lfampin,Pseudomonas aeruginosa,1
+832,121,833,122,Lfcin,Pseudomonas aeruginosa,1
+833,15,834,16,Limonene,Bacillus cereus,1
+833,62,834,63,Limonene,Escherichia coli,1
+833,70,834,71,Limonene,Helicobacter pylori,1
+833,121,834,122,Limonene,Pseudomonas aeruginosa,1
+833,139,834,140,Limonene,Staphylococcus aureus,1
+833,150,834,151,Limonene,Streptococcus mutans,1
+833,154,834,155,Limonene,Streptococcus pyogenes,1
+834,121,835,122,Lin-sb056,Pseudomonas aeruginosa,1
+834,144,835,145,Lin-sb056,Staphylococcus epidermidis,1
+835,121,836,122,Lin-sb056-1,Pseudomonas aeruginosa,1
+835,144,836,145,Lin-sb056-1,Staphylococcus epidermidis,1
+836,1,837,2,Linalool,Acinetobacter baumannii,1
+836,15,837,16,Linalool,Bacillus cereus,1
+836,62,837,63,Linalool,Escherichia coli,1
+836,94,837,95,Linalool,Klebsiella pneumoniae,1
+836,118,837,119,Linalool,Proteus mirabilis,1
+836,121,837,122,Linalool,Pseudomonas aeruginosa,1
+837,62,838,63,Lipoic acid,Escherichia coli,1
+837,121,838,122,Lipoic acid,Pseudomonas aeruginosa,1
+838,139,839,140,Listerine,Staphylococcus aureus,1
+838,150,839,151,Listerine,Streptococcus mutans,1
+839,31,840,32,Ll-13,Burkholderia pseudomallei,1
+839,139,840,140,Ll-13,Staphylococcus aureus,1
+840,31,841,32,Ll-19,Burkholderia pseudomallei,1
+841,31,842,32,Ll-25,Burkholderia pseudomallei,1
+842,31,843,32,Ll-31,Burkholderia pseudomallei,1
+843,1,844,2,Ll-37,Acinetobacter baumannii,1
+843,4,844,5,Ll-37,Actinobacillus actinomycetemcomitans,1
+843,7,844,8,Ll-37,Aggregatibacter actinomycetemcomitans,1
+843,31,844,32,Ll-37,Burkholderia pseudomallei,1
+843,33,844,34,Ll-37,Burkholderia thailandensis,1
+843,56,844,57,Ll-37,Enterococcus faecalis,1
+843,85,844,86,Ll-37,Human immunodeficiency virus 1,1
+843,121,844,122,Ll-37,Pseudomonas aeruginosa,1
+843,139,844,140,Ll-37,Staphylococcus aureus,1
+843,144,844,145,Ll-37,Staphylococcus epidermidis,1
+843,150,844,151,Ll-37,Streptococcus mutans,1
+844,31,845,32,Ll13-37,Burkholderia pseudomallei,1
+844,121,845,122,Ll13-37,Pseudomonas aeruginosa,1
+845,84,846,85,Lopinavir,Human immunodeficiency virus,1
+845,85,846,86,Lopinavir,Human immunodeficiency virus 1,1
+845,86,846,87,Lopinavir,Human immunodeficiency virus 2,1
+847,19,848,20,Losartran,Bacillus subtilis,1
+849,62,850,63,Luteolin,Escherichia coli,1
+849,121,850,122,Luteolin,Pseudomonas aeruginosa,1
+849,139,850,140,Luteolin,Staphylococcus aureus,1
+850,121,851,122,Lys-a1,Pseudomonas aeruginosa,1
+850,150,851,151,Lys-a1,Streptococcus mutans,1
+850,151,851,152,Lys-a1,Streptococcus oralis,1
+850,152,851,153,Lys-a1,Streptococcus parasanguinis,1
+850,155,851,156,Lys-a1,Streptococcus salivarius,1
+850,156,851,157,Lys-a1,Streptococcus sanguinis,1
+850,157,851,158,Lys-a1,Streptococcus sobrinus,1
+851,150,852,151,M8-33,Streptococcus mutans,1
+851,156,852,157,M8-33,Streptococcus sanguinis,1
+852,150,853,151,M8g2,Streptococcus mutans,1
+852,156,853,157,M8g2,Streptococcus sanguinis,1
+853,163,854,164,Macromomycin b,Vibrio cholerae,1
+854,45,855,46,Magainin-i,Cryptococcus neoformans,1
+854,56,855,57,Magainin-i,Enterococcus faecalis,1
+854,139,855,140,Magainin-i,Staphylococcus aureus,1
+855,121,856,122,Magainin-ii,Pseudomonas aeruginosa,1
+855,150,856,151,Magainin-ii,Streptococcus mutans,1
+856,121,857,122,Malabaricone c,Pseudomonas aeruginosa,1
+857,121,858,122,Melittin,Pseudomonas aeruginosa,1
+857,139,858,140,Melittin,Staphylococcus aureus,1
+858,150,859,151,Melittin b,Streptococcus mutans,1
+859,6,860,7,Menthol,Aeromonas hydrophila,1
+859,121,860,122,Menthol,Pseudomonas aeruginosa,1
+859,139,860,140,Menthol,Staphylococcus aureus,1
+860,154,861,155,Merimepodib,Streptococcus pyogenes,1
+861,62,862,63,Meropenem,Escherichia coli,1
+861,121,862,122,Meropenem,Pseudomonas aeruginosa,1
+862,121,863,122,Meta-bromo-thiolactone,Pseudomonas aeruginosa,1
+862,139,863,140,Meta-bromo-thiolactone,Staphylococcus aureus,1
+863,121,864,122,Meta-toluidine,Pseudomonas aeruginosa,1
+864,121,865,122,Metformin,Pseudomonas aeruginosa,1
+865,121,866,122,Methanesulfonylbenzene,Pseudomonas aeruginosa,1
+866,139,867,140,Methanol,Staphylococcus aureus,1
+868,62,869,63,Methyl eugenol,Escherichia coli,1
+869,56,870,57,Methyl gallate,Enterococcus faecalis,1
+869,121,870,122,Methyl gallate,Pseudomonas aeruginosa,1
+869,139,870,140,Methyl gallate,Staphylococcus aureus,1
+869,144,870,145,Methyl gallate,Staphylococcus epidermidis,1
+869,150,870,151,Methyl gallate,Streptococcus mutans,1
+870,121,871,122,Methyl indole-7-carboxylate,Pseudomonas aeruginosa,1
+871,31,872,32,Methylthiopropylamine,Burkholderia pseudomallei,1
+872,21,873,22,Metronidazole,Bacteroides fragilis,1
+872,41,873,42,Metronidazole,Clostridium pasteurianum,1
+872,42,873,43,Metronidazole,Clostridium perfringens,1
+872,62,873,63,Metronidazole,Escherichia coli,1
+872,70,873,71,Metronidazole,Helicobacter pylori,1
+872,115,873,116,Metronidazole,Porphyromonas gingivalis,1
+872,121,873,122,Metronidazole,Pseudomonas aeruginosa,1
+873,121,874,122,Micafungin,Pseudomonas aeruginosa,1
+874,62,875,63,Miconazole,Escherichia coli,1
+874,121,875,122,Miconazole,Pseudomonas aeruginosa,1
+876,62,877,63,Minocycline,Escherichia coli,1
+876,139,877,140,Minocycline,Staphylococcus aureus,1
+880,62,881,63,Moxifloxacin,Escherichia coli,1
+880,66,881,67,Moxifloxacin,Haemophilus influenzae,1
+880,94,881,95,Moxifloxacin,Klebsiella pneumoniae,1
+880,98,881,99,Moxifloxacin,Listeria monocytogenes,1
+880,107,881,108,Moxifloxacin,Mycobacterium avium,1
+880,121,881,122,Moxifloxacin,Pseudomonas aeruginosa,1
+880,139,881,140,Moxifloxacin,Staphylococcus aureus,1
+880,148,881,149,Moxifloxacin,Stenotrophomonas maltophilia,1
+880,153,881,154,Moxifloxacin,Streptococcus pneumoniae,1
+881,150,882,151,Muc7 12-mer-l,Streptococcus mutans,1
+882,150,883,151,Muc7 12-mer-l4,Streptococcus mutans,1
+883,150,884,151,Muc7 20-mer,Streptococcus mutans,1
+884,19,885,20,Mucobromic acid,Bacillus subtilis,1
+885,19,886,20,Mucochloric acid,Bacillus subtilis,1
+886,139,887,140,Mycophenolic acid,Staphylococcus aureus,1
+887,139,888,140,Myricetin,Staphylococcus aureus,1
+887,150,888,151,Myricetin,Streptococcus mutans,1
+888,62,889,63,Myricitrin,Escherichia coli,1
+888,121,889,122,Myricitrin,Pseudomonas aeruginosa,1
+888,139,889,140,Myricitrin,Staphylococcus aureus,1
+889,62,890,63,Myristic acid,Escherichia coli,1
+889,94,890,95,Myristic acid,Klebsiella pneumoniae,1
+889,118,890,119,Myristic acid,Proteus mirabilis,1
+889,119,890,120,Myristic acid,Proteus vulgaris,1
+889,121,890,122,Myristic acid,Pseudomonas aeruginosa,1
+889,132,890,133,Myristic acid,Serratia marcescens,1
+889,163,890,164,Myristic acid,Vibrio cholerae,1
+890,121,891,122,Myristoyl-dl-carnitine,Pseudomonas aeruginosa,1
+891,98,892,99,Myxinidin,Listeria monocytogenes,1
+891,121,892,122,Myxinidin,Pseudomonas aeruginosa,1
+891,139,892,140,Myxinidin,Staphylococcus aureus,1
+892,98,893,99,Myxinidin1,Listeria monocytogenes,1
+892,121,893,122,Myxinidin1,Pseudomonas aeruginosa,1
+892,139,893,140,Myxinidin1,Staphylococcus aureus,1
+893,98,894,99,Myxinidin2,Listeria monocytogenes,1
+893,121,894,122,Myxinidin2,Pseudomonas aeruginosa,1
+893,139,894,140,Myxinidin2,Staphylococcus aureus,1
+894,98,895,99,Myxinidin3,Listeria monocytogenes,1
+894,121,895,122,Myxinidin3,Pseudomonas aeruginosa,1
+894,139,895,140,Myxinidin3,Staphylococcus aureus,1
+895,56,896,57,N -(3-nitro-4-hydroxy-benzylidene)benzohydrazide,Enterococcus faecalis,1
+895,121,896,122,N -(3-nitro-4-hydroxy-benzylidene)benzohydrazide,Pseudomonas aeruginosa,1
+895,139,896,140,N -(3-nitro-4-hydroxy-benzylidene)benzohydrazide,Staphylococcus aureus,1
+895,144,896,145,N -(3-nitro-4-hydroxy-benzylidene)benzohydrazide,Staphylococcus epidermidis,1
+895,150,896,151,N -(3-nitro-4-hydroxy-benzylidene)benzohydrazide,Streptococcus mutans,1
+896,56,897,57,N -(4-trifluoromethyl-benzylidene)benzohydrazide,Enterococcus faecalis,1
+896,121,897,122,N -(4-trifluoromethyl-benzylidene)benzohydrazide,Pseudomonas aeruginosa,1
+896,139,897,140,N -(4-trifluoromethyl-benzylidene)benzohydrazide,Staphylococcus aureus,1
+896,144,897,145,N -(4-trifluoromethyl-benzylidene)benzohydrazide,Staphylococcus epidermidis,1
+896,150,897,151,N -(4-trifluoromethyl-benzylidene)benzohydrazide,Streptococcus mutans,1
+897,56,898,57,N -(5-bromo-2-hydroxy-benzylidene)benzohydrazide,Enterococcus faecalis,1
+897,121,898,122,N -(5-bromo-2-hydroxy-benzylidene)benzohydrazide,Pseudomonas aeruginosa,1
+897,139,898,140,N -(5-bromo-2-hydroxy-benzylidene)benzohydrazide,Staphylococcus aureus,1
+897,144,898,145,N -(5-bromo-2-hydroxy-benzylidene)benzohydrazide,Staphylococcus epidermidis,1
+897,150,898,151,N -(5-bromo-2-hydroxy-benzylidene)benzohydrazide,Streptococcus mutans,1
+898,56,899,57,N -(pyridin-3-yl-methylene)benzohydrazide,Enterococcus faecalis,1
+898,121,899,122,N -(pyridin-3-yl-methylene)benzohydrazide,Pseudomonas aeruginosa,1
+898,139,899,140,N -(pyridin-3-yl-methylene)benzohydrazide,Staphylococcus aureus,1
+898,144,899,145,N -(pyridin-3-yl-methylene)benzohydrazide,Staphylococcus epidermidis,1
+898,150,899,151,N -(pyridin-3-yl-methylene)benzohydrazide,Streptococcus mutans,1
+899,27,900,28,"N 3-(2-thienylcarbonyl)-4-bromo-1,5-dimethyl-1h-pyrazole-3-carbohydrazide",Burkholderia cenocepacia,1
+899,30,900,31,"N 3-(2-thienylcarbonyl)-4-bromo-1,5-dimethyl-1h-pyrazole-3-carbohydrazide",Burkholderia multivorans,1
+900,1,901,2,"N-((1e)-{4-ethoxy-3-[(8-oxo-1,5,6,8-tetrahydro-2h-1,5-methanopyrido[1,2-a][1,5]diazocin-3(4h)-yl)methyl]phenyl}methylene)-3,4,5-trihydroxybenzohydrazide",Acinetobacter baumannii,1
+900,121,901,122,"N-((1e)-{4-ethoxy-3-[(8-oxo-1,5,6,8-tetrahydro-2h-1,5-methanopyrido[1,2-a][1,5]diazocin-3(4h)-yl)methyl]phenyl}methylene)-3,4,5-trihydroxybenzohydrazide",Pseudomonas aeruginosa,1
+901,121,902,122,"N-((2r,3r,4s,5s,6r)-2,4,5-trihydroxy-6-(hydroxymethyl)tetrahydro-2h-pyran-3-yl)butyramide",Pseudomonas aeruginosa,1
+902,121,903,122,"N-((2r,3r,4s,5s,6r)-2,4,5-trihydroxy-6-(hydroxymethyl)tetrahydro-2h-pyran-3-yl)dodecanamide",Pseudomonas aeruginosa,1
+903,121,904,122,"N-((2r,3r,4s,5s,6r)-2,4,5-trihydroxy-6-(hydroxymethyl)tetrahydro-2h-pyran-3-yl)hexanamide",Pseudomonas aeruginosa,1
+904,121,905,122,"N-((2r,3r,4s,5s,6r)-2,4,5-trihydroxy-6-(hydroxymethyl)tetrahydro-2h-pyran-3-yl)octanamide",Pseudomonas aeruginosa,1
+905,121,906,122,"N-(1,3-benzothiazol-2-yl)butanamide",Pseudomonas aeruginosa,1
+906,121,907,122,"N-(1,3-thiazol-2-yl)butanamide",Pseudomonas aeruginosa,1
+907,121,908,122,N-(2-oxothiolan-3-yl)butanamide,Pseudomonas aeruginosa,1
+908,121,909,122,N-(2-pyridinyl)butanamide,Pseudomonas aeruginosa,1
+909,121,910,122,N-(2-pyrimidinyl)butanamide,Pseudomonas aeruginosa,1
+910,121,911,122,"N-(4,5-dihydro-1,3-thiazol-2-yl)butanamide",Pseudomonas aeruginosa,1
+911,56,912,57,N-(4-bromobenzylidene)benzohydrazide,Enterococcus faecalis,1
+911,121,912,122,N-(4-bromobenzylidene)benzohydrazide,Pseudomonas aeruginosa,1
+911,139,912,140,N-(4-bromobenzylidene)benzohydrazide,Staphylococcus aureus,1
+911,144,912,145,N-(4-bromobenzylidene)benzohydrazide,Staphylococcus epidermidis,1
+911,150,912,151,N-(4-bromobenzylidene)benzohydrazide,Streptococcus mutans,1
+912,115,913,116,N-(4-hydroxy-2-methylphenyl)-3-oxododecanamide,Porphyromonas gingivalis,1
+913,121,914,122,N-(4-hydroxyphenyl)butanamide,Pseudomonas aeruginosa,1
+914,121,915,122,N-(4-morpholinyl)butanamide,Pseudomonas aeruginosa,1
+915,121,916,122,N-(4-pyridinyl)butanamide,Pseudomonas aeruginosa,1
+916,121,917,122,"N-(5-methyl-1,2-oxazol-3-yl)butanamide",Pseudomonas aeruginosa,1
+917,27,918,28,"N-(6-tert-butyl-2,3-dihydro- 2-methylpyridazin-4-yl)-5-chlorothiophene-2-carbohydrazide",Burkholderia cenocepacia,1
+917,30,918,31,"N-(6-tert-butyl-2,3-dihydro- 2-methylpyridazin-4-yl)-5-chlorothiophene-2-carbohydrazide",Burkholderia multivorans,1
+918,115,919,116,N-(pyrrolidin-3-yl)dodecanamide,Porphyromonas gingivalis,1
+919,56,920,57,N-[(3-chloro-isoquinolin-4-yl)methylene]benzohydrazide,Enterococcus faecalis,1
+919,121,920,122,N-[(3-chloro-isoquinolin-4-yl)methylene]benzohydrazide,Pseudomonas aeruginosa,1
+919,139,920,140,N-[(3-chloro-isoquinolin-4-yl)methylene]benzohydrazide,Staphylococcus aureus,1
+919,144,920,145,N-[(3-chloro-isoquinolin-4-yl)methylene]benzohydrazide,Staphylococcus epidermidis,1
+919,150,920,151,N-[(3-chloro-isoquinolin-4-yl)methylene]benzohydrazide,Streptococcus mutans,1
+920,161,921,162,N-[5-(6-amino-9h-purin-9-yl)-4-hydroxy-2-(hydroxymethyl)oxolan-3-yl]-3-(4-methoxyphenyl)propanamide,Vibrio anguillarum,1
+920,162,921,163,N-[5-(6-amino-9h-purin-9-yl)-4-hydroxy-2-(hydroxymethyl)oxolan-3-yl]-3-(4-methoxyphenyl)propanamide,Vibrio campbellii,1
+920,166,921,167,N-[5-(6-amino-9h-purin-9-yl)-4-hydroxy-2-(hydroxymethyl)oxolan-3-yl]-3-(4-methoxyphenyl)propanamide,Vibrio vulnificus,1
+921,43,922,44,N-acetylcysteine,Corynebacterium ammoniagenes,1
+921,45,922,46,N-acetylcysteine,Cryptococcus neoformans,1
+921,66,922,67,N-acetylcysteine,Haemophilus influenzae,1
+921,109,922,110,N-acetylcysteine,Mycobacterium smegmatis,1
+921,121,922,122,N-acetylcysteine,Pseudomonas aeruginosa,1
+921,139,922,140,N-acetylcysteine,Staphylococcus aureus,1
+921,154,922,155,N-acetylcysteine,Streptococcus pyogenes,1
+922,121,923,122,N-decanoyl cyclopentylamide,Pseudomonas aeruginosa,1
+923,121,924,122,N-decanoyl-l- homoserine benzyl ester,Pseudomonas aeruginosa,1
+924,121,925,122,N-ethylacetanilide,Pseudomonas aeruginosa,1
+925,62,926,63,N-hexane,Escherichia coli,1
+925,139,926,140,N-hexane,Staphylococcus aureus,1
+925,164,926,165,N-hexane,Vibrio harveyi,1
+926,139,927,140,N-methyl-d-valine,Staphylococcus aureus,1
+927,132,928,133,N-nonanoyl-cyclopentylamide,Serratia marcescens,1
+928,121,929,122,"N1-(7-chloroquinolin-4-yl)dodecane-1,12-diamine",Pseudomonas aeruginosa,1
+928,132,929,133,"N1-(7-chloroquinolin-4-yl)dodecane-1,12-diamine",Serratia marcescens,1
+929,132,930,133,"N1-(7-chloroquinolin-4-yl)ethane-1,2-diamine",Serratia marcescens,1
+930,121,931,122,"N1-(7-chloroquinolin-4-yl)octane-1,8-diamine",Pseudomonas aeruginosa,1
+930,132,931,133,"N1-(7-chloroquinolin-4-yl)octane-1,8-diamine",Serratia marcescens,1
+931,121,932,122,"N1-[7-(trifluoromethyl)quinolin-4-yl]dodecane-1,12-diamine",Pseudomonas aeruginosa,1
+931,132,932,133,"N1-[7-(trifluoromethyl)quinolin-4-yl]dodecane-1,12-diamine",Serratia marcescens,1
+932,132,933,133,"N1-[7-(trifluoromethyl)quinolin-4-yl]ethane-1,2-diamine",Serratia marcescens,1
+933,132,934,133,"N1-[7-(trifluoromethyl)quinolin-4-yl]octane-1,8-diamine",Serratia marcescens,1
+935,56,936,57,N_ethylmaleimide,Enterococcus faecalis,1
+935,139,936,140,N_ethylmaleimide,Staphylococcus aureus,1
+936,139,937,140,Na-benzoate,Staphylococcus aureus,1
+937,139,938,140,Na-propionate,Staphylococcus aureus,1
+938,62,939,63,Na-pyrosulfite,Escherichia coli,1
+938,150,939,151,Na-pyrosulfite,Streptococcus mutans,1
+944,62,945,63,Naringenin,Escherichia coli,1
+944,121,945,122,Naringenin,Pseudomonas aeruginosa,1
+944,164,945,165,Naringenin,Vibrio harveyi,1
+945,62,946,63,Naringin,Escherichia coli,1
+945,164,946,165,Naringin,Vibrio harveyi,1
+945,169,946,170,Naringin,Yersinia enterocolitica,1
+947,84,948,85,Nelfinavir,Human immunodeficiency virus,1
+947,85,948,86,Nelfinavir,Human immunodeficiency virus 1,1
+947,135,948,136,Nelfinavir,Severe acute respiratory syndrome-related coronavirus-2,1
+948,62,949,63,Neoeriocitrin,Escherichia coli,1
+948,164,949,165,Neoeriocitrin,Vibrio harveyi,1
+949,62,950,63,Neohesperidin,Escherichia coli,1
+949,164,950,165,Neohesperidin,Vibrio harveyi,1
+949,169,950,170,Neohesperidin,Yersinia enterocolitica,1
+950,139,951,140,Nerolidol,Staphylococcus aureus,1
+950,150,951,151,Nerolidol,Streptococcus mutans,1
+951,121,952,122,Niclosamide,Pseudomonas aeruginosa,1
+951,139,952,140,Niclosamide,Staphylococcus aureus,1
+952,56,953,57,Nisin,Enterococcus faecalis,1
+952,98,953,99,Nisin,Listeria monocytogenes,1
+952,121,953,122,Nisin,Pseudomonas aeruginosa,1
+952,139,953,140,Nisin,Staphylococcus aureus,1
+952,144,953,145,Nisin,Staphylococcus epidermidis,1
+953,62,954,63,Nitazoxanide,Escherichia coli,1
+953,139,954,140,Nitazoxanide,Staphylococcus aureus,1
+954,62,955,63,Nobiletin,Escherichia coli,1
+954,164,955,165,Nobiletin,Vibrio harveyi,1
+955,121,956,122,Nodakenetin,Pseudomonas aeruginosa,1
+955,148,956,149,Nodakenetin,Stenotrophomonas maltophilia,1
+956,121,957,122,Norbgugaine 12,Pseudomonas aeruginosa,1
+957,121,958,122,Norfloxacin,Pseudomonas aeruginosa,1
+957,148,958,149,Norfloxacin,Stenotrophomonas maltophilia,1
+958,139,959,140,Norgestimate,Staphylococcus aureus,1
+958,144,959,145,Norgestimate,Staphylococcus epidermidis,1
+959,121,960,122,Norpinguisone,Pseudomonas aeruginosa,1
+960,121,961,122,Novobiocin,Pseudomonas aeruginosa,1
+960,139,961,140,Novobiocin,Staphylococcus aureus,1
+961,121,962,122,Nrc-16,Pseudomonas aeruginosa,1
+963,139,964,140,"O-(2,6-dichlorobenzyl)-d-tyrosine",Staphylococcus aureus,1
+964,121,965,122,O-lf11-215,Pseudomonas aeruginosa,1
+965,139,966,140,O-methyl-d-tyrosine,Staphylococcus aureus,1
+967,56,968,57,Octadecyl gallate,Enterococcus faecalis,1
+967,121,968,122,Octadecyl gallate,Pseudomonas aeruginosa,1
+967,139,968,140,Octadecyl gallate,Staphylococcus aureus,1
+967,144,968,145,Octadecyl gallate,Staphylococcus epidermidis,1
+967,150,968,151,Octadecyl gallate,Streptococcus mutans,1
+968,62,969,63,Octameric peptide,Escherichia coli,1
+969,132,970,133,"Octane-1,8-diamine",Serratia marcescens,1
+970,56,971,57,Octyl gallate,Enterococcus faecalis,1
+970,121,971,122,Octyl gallate,Pseudomonas aeruginosa,1
+970,139,971,140,Octyl gallate,Staphylococcus aureus,1
+970,144,971,145,Octyl gallate,Staphylococcus epidermidis,1
+970,150,971,151,Octyl gallate,Streptococcus mutans,1
+971,62,972,63,Ofloxacin,Escherichia coli,1
+971,66,972,67,Ofloxacin,Haemophilus influenzae,1
+971,121,972,122,Ofloxacin,Pseudomonas aeruginosa,1
+971,139,972,140,Ofloxacin,Staphylococcus aureus,1
+971,148,972,149,Ofloxacin,Stenotrophomonas maltophilia,1
+972,31,973,32,Ohc10hl,Burkholderia pseudomallei,1
+973,31,974,32,Ohc8hl,Burkholderia pseudomallei,1
+974,109,975,110,Oleanolic acid,Mycobacterium smegmatis,1
+974,139,975,140,Oleanolic acid,Staphylococcus aureus,1
+975,121,976,122,Oleic acid,Pseudomonas aeruginosa,1
+976,19,977,20,Olmesartran,Bacillus subtilis,1
+978,36,979,37,Osip108,Candida glabrata,1
+979,115,980,116,Oxantel,Porphyromonas gingivalis,1
+981,121,982,122,Oxyresveratrol,Pseudomonas aeruginosa,1
+981,139,982,140,Oxyresveratrol,Staphylococcus aureus,1
+982,62,983,63,Oxytetracycline,Escherichia coli,1
+983,62,984,63,P-coumaric acid,Escherichia coli,1
+983,121,984,122,P-coumaric acid,Pseudomonas aeruginosa,1
+984,118,985,119,P-nitrophenyl glycerol,Proteus mirabilis,1
+985,139,986,140,P10,Staphylococcus aureus,1
+986,139,987,140,P60.4ac,Staphylococcus aureus,1
+987,62,988,63,Pa-map,Escherichia coli,1
+987,94,988,95,Pa-map,Klebsiella pneumoniae,1
+988,62,989,63,Palmitic acid,Escherichia coli,1
+988,121,989,122,Palmitic acid,Pseudomonas aeruginosa,1
+989,62,990,63,Palmitoyl-dl-carnitine,Escherichia coli,1
+989,121,990,122,Palmitoyl-dl-carnitine,Pseudomonas aeruginosa,1
+990,19,991,20,Pantaprazole,Bacillus subtilis,1
+991,121,992,122,Para-anisidine,Pseudomonas aeruginosa,1
+992,27,993,28,Para-benzoquinone,Burkholderia cenocepacia,1
+992,30,993,31,Para-benzoquinone,Burkholderia multivorans,1
+992,139,993,140,Para-benzoquinone,Staphylococcus aureus,1
+993,121,994,122,Para-ethoxyaniline,Pseudomonas aeruginosa,1
+994,121,995,122,Para-ethylaniline,Pseudomonas aeruginosa,1
+995,121,996,122,Para-toluidine,Pseudomonas aeruginosa,1
+996,0,997,1,Patulin,Achromobacter xylosoxidans,1
+996,62,997,63,Patulin,Escherichia coli,1
+996,121,997,122,Patulin,Pseudomonas aeruginosa,1
+997,121,998,122,Pelargonidin,Pseudomonas aeruginosa,1
+998,121,999,122,Penicillenol a1,Pseudomonas aeruginosa,1
+998,139,999,140,Penicillenol a1,Staphylococcus aureus,1
+999,121,1000,122,Penicillenol a2,Pseudomonas aeruginosa,1
+999,139,1000,140,Penicillenol a2,Staphylococcus aureus,1
+1000,121,1001,122,Penicillenol b1,Pseudomonas aeruginosa,1
+1000,139,1001,140,Penicillenol b1,Staphylococcus aureus,1
+1001,121,1002,122,Penicillenol b2,Pseudomonas aeruginosa,1
+1001,139,1002,140,Penicillenol b2,Staphylococcus aureus,1
+1002,121,1003,122,Penicillenol c1,Pseudomonas aeruginosa,1
+1002,139,1003,140,Penicillenol c1,Staphylococcus aureus,1
+1003,121,1004,122,Penicillenol c2,Pseudomonas aeruginosa,1
+1003,139,1004,140,Penicillenol c2,Staphylococcus aureus,1
+1004,0,1005,1,Penicillic acid,Achromobacter xylosoxidans,1
+1004,15,1005,16,Penicillic acid,Bacillus cereus,1
+1004,19,1005,20,Penicillic acid,Bacillus subtilis,1
+1004,121,1005,122,Penicillic acid,Pseudomonas aeruginosa,1
+1005,98,1006,99,Penicillin g,Listeria monocytogenes,1
+1005,121,1006,122,Penicillin g,Pseudomonas aeruginosa,1
+1005,139,1006,140,Penicillin g,Staphylococcus aureus,1
+1006,62,1007,63,Pentagalloylglucose,Escherichia coli,1
+1006,121,1007,122,Pentagalloylglucose,Pseudomonas aeruginosa,1
+1006,139,1007,140,Pentagalloylglucose,Staphylococcus aureus,1
+1007,164,1008,165,Pentamethoxyflavone,Vibrio harveyi,1
+1010,6,1011,7,Peppermint oil,Aeromonas hydrophila,1
+1010,62,1011,63,Peppermint oil,Escherichia coli,1
+1010,121,1011,122,Peppermint oil,Pseudomonas aeruginosa,1
+1010,139,1011,140,Peppermint oil,Staphylococcus aureus,1
+1010,144,1011,145,Peppermint oil,Staphylococcus epidermidis,1
+1012,27,1013,28,Peptide 1037,Burkholderia cenocepacia,1
+1012,98,1013,99,Peptide 1037,Listeria monocytogenes,1
+1012,121,1013,122,Peptide 1037,Pseudomonas aeruginosa,1
+1013,45,1014,46,Pg-1,Cryptococcus neoformans,1
+1013,111,1014,112,Pg-1,Neisseria gonorrhoeae,1
+1013,121,1014,122,Pg-1,Pseudomonas aeruginosa,1
+1014,19,1015,20,Phenanthrene,Bacillus subtilis,1
+1014,62,1015,63,Phenanthrene,Escherichia coli,1
+1014,94,1015,95,Phenanthrene,Klebsiella pneumoniae,1
+1014,118,1015,119,Phenanthrene,Proteus mirabilis,1
+1014,119,1015,120,Phenanthrene,Proteus vulgaris,1
+1014,121,1015,122,Phenanthrene,Pseudomonas aeruginosa,1
+1014,132,1015,133,Phenanthrene,Serratia marcescens,1
+1016,132,1017,133,"Phenol,2,4-bis(1,1-dimethylethyl)",Serratia marcescens,1
+1017,62,1018,63,Phenyl-arginine-b-naphthylamide,Escherichia coli,1
+1017,121,1018,122,Phenyl-arginine-b-naphthylamide,Pseudomonas aeruginosa,1
+1017,139,1018,140,Phenyl-arginine-b-naphthylamide,Staphylococcus aureus,1
+1018,62,1019,63,Phenytoin,Escherichia coli,1
+1018,139,1019,140,Phenytoin,Staphylococcus aureus,1
+1019,62,1020,63,Phloretin,Escherichia coli,1
+1019,121,1020,122,Phloretin,Pseudomonas aeruginosa,1
+1019,139,1020,140,Phloretin,Staphylococcus aureus,1
+1019,150,1020,151,Phloretin,Streptococcus mutans,1
+1020,139,1021,140,Phloridzin,Staphylococcus aureus,1
+1021,62,1022,63,Phosphate,Escherichia coli,1
+1021,121,1022,122,Phosphate,Pseudomonas aeruginosa,1
+1022,139,1023,140,Phosphorylserine,Staphylococcus aureus,1
+1022,144,1023,145,Phosphorylserine,Staphylococcus epidermidis,1
+1023,139,1024,140,Phylloseptin-1,Staphylococcus aureus,1
+1024,115,1025,116,Phys-gl13k,Porphyromonas gingivalis,1
+1024,121,1025,122,Phys-gl13k,Pseudomonas aeruginosa,1
+1024,149,1025,150,Phys-gl13k,Streptococcus gordonii,1
+1025,19,1026,20,Picolinic acid,Bacillus subtilis,1
+1025,62,1026,63,Picolinic acid,Escherichia coli,1
+1025,121,1026,122,Picolinic acid,Pseudomonas aeruginosa,1
+1026,121,1027,122,Pinguisenol,Pseudomonas aeruginosa,1
+1027,66,1028,67,Piperacillin,Haemophilus influenzae,1
+1027,98,1028,99,Piperacillin,Listeria monocytogenes,1
+1027,121,1028,122,Piperacillin,Pseudomonas aeruginosa,1
+1027,153,1028,154,Piperacillin,Streptococcus pneumoniae,1
+1028,62,1029,63,Piperacillin-tazobactam,Escherichia coli,1
+1028,66,1029,67,Piperacillin-tazobactam,Haemophilus influenzae,1
+1028,121,1029,122,Piperacillin-tazobactam,Pseudomonas aeruginosa,1
+1029,121,1030,122,Platyphylloside,Pseudomonas aeruginosa,1
+1032,1,1033,2,Polyethyleneimine,Acinetobacter baumannii,1
+1032,139,1033,140,Polyethyleneimine,Staphylococcus aureus,1
+1032,144,1033,145,Polyethyleneimine,Staphylococcus epidermidis,1
+1033,62,1034,63,Polymyxin b,Escherichia coli,1
+1033,121,1034,122,Polymyxin b,Pseudomonas aeruginosa,1
+1033,139,1034,140,Polymyxin b,Staphylococcus aureus,1
+1033,148,1034,149,Polymyxin b,Stenotrophomonas maltophilia,1
+1034,121,1035,122,Polysorbate 80,Pseudomonas aeruginosa,1
+1034,139,1035,140,Polysorbate 80,Staphylococcus aureus,1
+1034,147,1035,148,Polysorbate 80,Staphylococcus saprophyticus,1
+1034,148,1035,149,Polysorbate 80,Stenotrophomonas maltophilia,1
+1034,150,1035,151,Polysorbate 80,Streptococcus mutans,1
+1036,121,1037,122,Povidone iodine,Pseudomonas aeruginosa,1
+1036,139,1037,140,Povidone iodine,Staphylococcus aureus,1
+1036,150,1037,151,Povidone iodine,Streptococcus mutans,1
+1037,121,1038,122,Pro-gly,Pseudomonas aeruginosa,1
+1038,139,1039,140,Prolificin a,Staphylococcus aureus,1
+1038,144,1039,145,Prolificin a,Staphylococcus epidermidis,1
+1039,150,1040,151,Prop-2-ene-1-so-thioperoxol,Streptococcus mutans,1
+1041,56,1042,57,Propyl gallate,Enterococcus faecalis,1
+1041,121,1042,122,Propyl gallate,Pseudomonas aeruginosa,1
+1041,139,1042,140,Propyl gallate,Staphylococcus aureus,1
+1041,144,1042,145,Propyl gallate,Staphylococcus epidermidis,1
+1041,150,1042,151,Propyl gallate,Streptococcus mutans,1
+1042,121,1043,122,Protocatechuic acid,Pseudomonas aeruginosa,1
+1043,121,1044,122,Pseudomonas quinolone signal,Pseudomonas aeruginosa,1
+1043,150,1044,151,Pseudomonas quinolone signal,Streptococcus mutans,1
+1044,115,1045,116,Psoralen,Porphyromonas gingivalis,1
+1044,121,1045,122,Psoralen,Pseudomonas aeruginosa,1
+1045,139,1046,140,Ptp-7,Staphylococcus aureus,1
+1046,139,1047,140,Pyrimidinedione,Staphylococcus aureus,1
+1046,144,1047,145,Pyrimidinedione,Staphylococcus epidermidis,1
+1046,153,1047,154,Pyrimidinedione,Streptococcus pneumoniae,1
+1047,161,1048,162,Pyrogallol,Vibrio anguillarum,1
+1047,162,1048,163,Pyrogallol,Vibrio campbellii,1
+1047,163,1048,164,Pyrogallol,Vibrio cholerae,1
+1047,164,1048,165,Pyrogallol,Vibrio harveyi,1
+1047,165,1048,166,Pyrogallol,Vibrio parahaemolyticus,1
+1047,166,1048,167,Pyrogallol,Vibrio vulnificus,1
+1048,139,1049,140,Pyrvinium pamoate,Staphylococcus aureus,1
+1049,62,1050,63,Quercetin,Escherichia coli,1
+1049,84,1050,85,Quercetin,Human immunodeficiency virus,1
+1049,121,1050,122,Quercetin,Pseudomonas aeruginosa,1
+1049,135,1050,136,Quercetin,Severe acute respiratory syndrome-related coronavirus-2,1
+1049,139,1050,140,Quercetin,Staphylococcus aureus,1
+1049,164,1050,165,Quercetin,Vibrio harveyi,1
+1050,139,1051,140,Quercetin dihydrate,Staphylococcus aureus,1
+1051,139,1052,140,Quercetin-3-o-glucuronide,Staphylococcus aureus,1
+1052,150,1053,151,Quinizarin,Streptococcus mutans,1
+1053,132,1054,133,Quinolin-8-ol,Serratia marcescens,1
+1054,57,1055,58,R-fv-i16,Enterococcus faecium,1
+1054,62,1055,63,R-fv-i16,Escherichia coli,1
+1054,121,1055,122,R-fv-i16,Pseudomonas aeruginosa,1
+1054,139,1055,140,R-fv-i16,Staphylococcus aureus,1
+1054,150,1055,151,R-fv-i16,Streptococcus mutans,1
+1055,144,1056,145,R-thanatin,Staphylococcus epidermidis,1
+1055,146,1056,147,R-thanatin,Staphylococcus haemolyticus,1
+1056,90,1057,91,Raloxifene,Influenza a virus,1
+1056,121,1057,122,Raloxifene,Pseudomonas aeruginosa,1
+1057,100,1058,101,Remdesivir,Marburg marburgvirus,1
+1057,134,1058,135,Remdesivir,Severe acute respiratory syndrome-related coronavirus,1
+1057,135,1058,136,Remdesivir,Severe acute respiratory syndrome-related coronavirus-2,1
+1058,121,1059,122,Reserpine,Pseudomonas aeruginosa,1
+1058,139,1059,140,Reserpine,Staphylococcus aureus,1
+1058,150,1059,151,Reserpine,Streptococcus mutans,1
+1059,139,1060,140,Resorcinol,Staphylococcus aureus,1
+1060,27,1061,28,Resveratrol,Burkholderia cenocepacia,1
+1060,30,1061,31,Resveratrol,Burkholderia multivorans,1
+1060,62,1061,63,Resveratrol,Escherichia coli,1
+1060,121,1061,122,Resveratrol,Pseudomonas aeruginosa,1
+1060,139,1061,140,Resveratrol,Staphylococcus aureus,1
+1061,121,1062,122,Rhein,Pseudomonas aeruginosa,1
+1061,139,1062,140,Rhein,Staphylococcus aureus,1
+1061,148,1062,149,Rhein,Stenotrophomonas maltophilia,1
+1061,150,1062,151,Rhein,Streptococcus mutans,1
+1062,15,1063,16,Rhodomyrtone,Bacillus cereus,1
+1062,56,1063,57,Rhodomyrtone,Enterococcus faecalis,1
+1062,139,1063,140,Rhodomyrtone,Staphylococcus aureus,1
+1062,144,1063,145,Rhodomyrtone,Staphylococcus epidermidis,1
+1062,149,1063,150,Rhodomyrtone,Streptococcus gordonii,1
+1062,150,1063,151,Rhodomyrtone,Streptococcus mutans,1
+1062,153,1063,154,Rhodomyrtone,Streptococcus pneumoniae,1
+1062,154,1063,155,Rhodomyrtone,Streptococcus pyogenes,1
+1062,155,1063,156,Rhodomyrtone,Streptococcus salivarius,1
+1063,31,1064,32,Ri-19,Burkholderia pseudomallei,1
+1064,88,1065,89,Ribavirin,Human orthopneumovirus,1
+1064,90,1065,91,Ribavirin,Influenza a virus,1
+1065,66,1066,67,Rifampin,Haemophilus influenzae,1
+1065,111,1066,112,Rifampin,Neisseria gonorrhoeae,1
+1065,139,1066,140,Rifampin,Staphylococcus aureus,1
+1065,144,1066,145,Rifampin,Staphylococcus epidermidis,1
+1066,84,1067,85,Ritonavir,Human immunodeficiency virus,1
+1066,85,1067,86,Ritonavir,Human immunodeficiency virus 1,1
+1066,86,1067,87,Ritonavir,Human immunodeficiency virus 2,1
+1067,31,1068,32,Rk-19,Burkholderia pseudomallei,1
+1068,31,1069,32,Rk-25,Burkholderia pseudomallei,1
+1069,31,1070,32,Rk-31,Burkholderia pseudomallei,1
+1069,121,1070,122,Rk-31,Pseudomonas aeruginosa,1
+1070,139,1071,140,Rnaiii-inhibiting peptide,Staphylococcus aureus,1
+1070,144,1071,145,Rnaiii-inhibiting peptide,Staphylococcus epidermidis,1
+1071,6,1072,7,Rosmarinic acid,Aeromonas hydrophila,1
+1071,121,1072,122,Rosmarinic acid,Pseudomonas aeruginosa,1
+1071,151,1072,152,Rosmarinic acid,Streptococcus oralis,1
+1071,155,1072,156,Rosmarinic acid,Streptococcus salivarius,1
+1072,62,1073,63,Rt2,Escherichia coli,1
+1073,31,1074,32,Rta3,Burkholderia pseudomallei,1
+1073,62,1074,63,Rta3,Escherichia coli,1
+1073,121,1074,122,Rta3,Pseudomonas aeruginosa,1
+1074,62,1075,63,Rufloxacin,Escherichia coli,1
+1074,66,1075,67,Rufloxacin,Haemophilus influenzae,1
+1074,148,1075,149,Rufloxacin,Stenotrophomonas maltophilia,1
+1075,35,1076,36,Rutaecarpine,Campylobacter jejuni,1
+1076,62,1077,63,Rutin,Escherichia coli,1
+1076,121,1077,122,Rutin,Pseudomonas aeruginosa,1
+1076,164,1077,165,Rutin,Vibrio harveyi,1
+1077,150,1078,151,S-(2-aminoethyl)-l-cysteine hydrochloride,Streptococcus mutans,1
+1078,150,1079,151,S-(2-thiazoyl)-l-cysteine,Streptococcus mutans,1
+1079,5,1080,6,S-(2-thienyl)-l-cysteine,Actinomyces oris,1
+1079,150,1080,151,S-(2-thienyl)-l-cysteine,Streptococcus mutans,1
+1080,5,1081,6,S-(4-tolyl)-l-cysteine,Actinomyces oris,1
+1080,150,1081,151,S-(4-tolyl)-l-cysteine,Streptococcus mutans,1
+1081,5,1082,6,S-carboxylmethyl-l-cysteine,Actinomyces oris,1
+1081,150,1082,151,S-carboxylmethyl-l-cysteine,Streptococcus mutans,1
+1082,150,1083,151,S-ethyl-l-cysteine,Streptococcus mutans,1
+1083,150,1084,151,S-methyl- l-cysteine,Streptococcus mutans,1
+1085,5,1086,6,S-phenyl-l-cysteine,Actinomyces oris,1
+1085,84,1086,85,S-phenyl-l-cysteine,Human immunodeficiency virus,1
+1085,150,1086,151,S-phenyl-l-cysteine,Streptococcus mutans,1
+1086,121,1087,122,S-phenyl-l-cysteine sulfoxide,Pseudomonas aeruginosa,1
+1087,150,1088,151,S-propyl-l-cysteine,Streptococcus mutans,1
+1088,150,1089,151,S6l3-33,Streptococcus mutans,1
+1088,156,1089,157,S6l3-33,Streptococcus sanguinis,1
+1089,51,1090,52,Salicylic acid,Enterobacter aerogenes,1
+1089,56,1090,57,Salicylic acid,Enterococcus faecalis,1
+1089,62,1090,63,Salicylic acid,Escherichia coli,1
+1089,94,1090,95,Salicylic acid,Klebsiella pneumoniae,1
+1089,121,1090,122,Salicylic acid,Pseudomonas aeruginosa,1
+1089,139,1090,140,Salicylic acid,Staphylococcus aureus,1
+1090,62,1091,63,Sanguinarine,Escherichia coli,1
+1090,121,1091,122,Sanguinarine,Pseudomonas aeruginosa,1
+1090,139,1091,140,Sanguinarine,Staphylococcus aureus,1
+1090,144,1091,145,Sanguinarine,Staphylococcus epidermidis,1
+1091,57,1092,58,Scopoletin,Enterococcus faecium,1
+1091,62,1092,63,Scopoletin,Escherichia coli,1
+1091,121,1092,122,Scopoletin,Pseudomonas aeruginosa,1
+1091,139,1092,140,Scopoletin,Staphylococcus aureus,1
+1092,121,1093,122,Seg6l,Pseudomonas aeruginosa,1
+1093,150,1094,151,Sennidin a,Streptococcus mutans,1
+1095,98,1096,99,Shikonin,Listeria monocytogenes,1
+1095,121,1096,122,Shikonin,Pseudomonas aeruginosa,1
+1095,139,1096,140,Shikonin,Staphylococcus aureus,1
+1095,148,1096,149,Shikonin,Stenotrophomonas maltophilia,1
+1096,56,1097,57,Siamycin i,Enterococcus faecalis,1
+1097,62,1098,63,Silver dihydrogen citrate,Escherichia coli,1
+1097,85,1098,86,Silver dihydrogen citrate,Human immunodeficiency virus 1,1
+1097,90,1098,91,Silver dihydrogen citrate,Influenza a virus,1
+1097,98,1098,99,Silver dihydrogen citrate,Listeria monocytogenes,1
+1097,121,1098,122,Silver dihydrogen citrate,Pseudomonas aeruginosa,1
+1097,139,1098,140,Silver dihydrogen citrate,Staphylococcus aureus,1
+1098,62,1099,63,Silver ion,Escherichia coli,1
+1098,121,1099,122,Silver ion,Pseudomonas aeruginosa,1
+1098,139,1099,140,Silver ion,Staphylococcus aureus,1
+1099,28,1100,29,Silver nitrate,Burkholderia cepacia,1
+1099,62,1100,63,Silver nitrate,Escherichia coli,1
+1099,96,1100,97,Silver nitrate,Kocuria rhizophila,1
+1099,121,1100,122,Silver nitrate,Pseudomonas aeruginosa,1
+1099,139,1100,140,Silver nitrate,Staphylococcus aureus,1
+1099,144,1100,145,Silver nitrate,Staphylococcus epidermidis,1
+1100,121,1101,122,Silver sulfadiazine,Pseudomonas aeruginosa,1
+1100,139,1101,140,Silver sulfadiazine,Staphylococcus aureus,1
+1101,139,1102,140,Silver sulphate,Staphylococcus aureus,1
+1102,19,1103,20,Silybin,Bacillus subtilis,1
+1102,139,1103,140,Silybin,Staphylococcus aureus,1
+1102,144,1103,145,Silybin,Staphylococcus epidermidis,1
+1103,121,1104,122,Simvastatin,Pseudomonas aeruginosa,1
+1103,139,1104,140,Simvastatin,Staphylococcus aureus,1
+1104,62,1105,63,Sinapic acid,Escherichia coli,1
+1105,153,1106,154,Sinefungin,Streptococcus pneumoniae,1
+1106,62,1107,63,Sinensetin,Escherichia coli,1
+1106,164,1107,165,Sinensetin,Vibrio harveyi,1
+1108,150,1109,151,Sm6(l1)2c,Streptococcus mutans,1
+1109,150,1110,151,Sm6(l2)b33,Streptococcus mutans,1
+1110,150,1111,151,Sm6(l3)2c,Streptococcus mutans,1
+1111,33,1112,34,Smap-29,Burkholderia thailandensis,1
+1111,45,1112,46,Smap-29,Cryptococcus neoformans,1
+1111,121,1112,122,Smap-29,Pseudomonas aeruginosa,1
+1111,139,1112,140,Smap-29,Staphylococcus aureus,1
+1111,148,1112,149,Smap-29,Stenotrophomonas maltophilia,1
+1112,121,1113,122,Sodium ascorbate,Pseudomonas aeruginosa,1
+1113,35,1114,36,Sodium chloride,Campylobacter jejuni,1
+1113,70,1114,71,Sodium chloride,Helicobacter pylori,1
+1113,123,1114,124,Sodium chloride,Pseudomonas fluorescens,1
+1113,150,1114,151,Sodium chloride,Streptococcus mutans,1
+1114,123,1115,124,Sodium sulfate,Pseudomonas fluorescens,1
+1116,139,1117,140,Sorafenib,Staphylococcus aureus,1
+1117,121,1118,122,Sp1,Pseudomonas aeruginosa,1
+1117,139,1118,140,Sp1,Staphylococcus aureus,1
+1118,111,1119,112,Spermine,Neisseria gonorrhoeae,1
+1118,139,1119,140,Spermine,Staphylococcus aureus,1
+1118,163,1119,164,Spermine,Vibrio cholerae,1
+1119,150,1120,151,Ssp (a4k-a11k),Streptococcus mutans,1
+1120,15,1121,16,Stearic acid,Bacillus cereus,1
+1120,19,1121,20,Stearic acid,Bacillus subtilis,1
+1120,163,1121,164,Stearic acid,Vibrio cholerae,1
+1121,62,1122,63,Stilbene,Escherichia coli,1
+1121,139,1122,140,Stilbene,Staphylococcus aureus,1
+1122,62,1123,63,Streptomycin,Escherichia coli,1
+1122,121,1123,122,Streptomycin,Pseudomonas aeruginosa,1
+1122,130,1123,131,Streptomycin,Salmonella enterica,1
+1122,139,1123,140,Streptomycin,Staphylococcus aureus,1
+1123,139,1124,140,Streptorubin b,Staphylococcus aureus,1
+1124,51,1125,52,Subtilosin,Enterobacter aerogenes,1
+1124,62,1125,63,Subtilosin,Escherichia coli,1
+1124,64,1125,65,Subtilosin,Gardnerella vaginalis,1
+1124,98,1125,99,Subtilosin,Listeria monocytogenes,1
+1124,121,1125,122,Subtilosin,Pseudomonas aeruginosa,1
+1125,35,1126,36,Sucrose,Campylobacter jejuni,1
+1125,62,1126,63,Sucrose,Escherichia coli,1
+1125,130,1126,131,Sucrose,Salmonella enterica,1
+1125,139,1126,140,Sucrose,Staphylococcus aureus,1
+1128,109,1129,110,Suramin,Mycobacterium smegmatis,1
+1128,110,1129,111,Suramin,Mycobacterium tuberculosis,1
+1129,44,1130,45,Syringic acid,Cronobacter sakazakii,1
+1129,62,1130,63,Syringic acid,Escherichia coli,1
+1130,121,1131,122,Tachyplesin iii,Pseudomonas aeruginosa,1
+1131,1,1132,2,Tamoxifen,Acinetobacter baumannii,1
+1131,62,1132,63,Tamoxifen,Escherichia coli,1
+1132,1,1133,2,Tannic acid,Acinetobacter baumannii,1
+1132,19,1133,20,Tannic acid,Bacillus subtilis,1
+1132,56,1133,57,Tannic acid,Enterococcus faecalis,1
+1132,62,1133,63,Tannic acid,Escherichia coli,1
+1132,84,1133,85,Tannic acid,Human immunodeficiency virus,1
+1132,94,1133,95,Tannic acid,Klebsiella pneumoniae,1
+1132,118,1133,119,Tannic acid,Proteus mirabilis,1
+1132,121,1133,122,Tannic acid,Pseudomonas aeruginosa,1
+1132,139,1133,140,Tannic acid,Staphylococcus aureus,1
+1132,150,1133,151,Tannic acid,Streptococcus mutans,1
+1132,154,1133,155,Tannic acid,Streptococcus pyogenes,1
+1132,169,1133,170,Tannic acid,Yersinia enterocolitica,1
+1134,5,1135,6,Taurine,Actinomyces oris,1
+1134,150,1135,151,Taurine,Streptococcus mutans,1
+1135,56,1136,57,Teichoplanin,Enterococcus faecalis,1
+1135,139,1136,140,Teichoplanin,Staphylococcus aureus,1
+1136,164,1137,165,Telekin,Vibrio harveyi,1
+1137,62,1138,63,Tellurite,Escherichia coli,1
+1137,121,1138,122,Tellurite,Pseudomonas aeruginosa,1
+1139,15,1140,16,Terpinene-4-ol,Bacillus cereus,1
+1139,19,1140,20,Terpinene-4-ol,Bacillus subtilis,1
+1139,62,1140,63,Terpinene-4-ol,Escherichia coli,1
+1139,98,1140,99,Terpinene-4-ol,Listeria monocytogenes,1
+1139,121,1140,122,Terpinene-4-ol,Pseudomonas aeruginosa,1
+1139,124,1140,125,Terpinene-4-ol,Pseudomonas putida,1
+1139,130,1140,131,Terpinene-4-ol,Salmonella enterica,1
+1139,139,1140,140,Terpinene-4-ol,Staphylococcus aureus,1
+1139,166,1140,167,Terpinene-4-ol,Vibrio vulnificus,1
+1140,19,1141,20,Tert-butanol,Bacillus subtilis,1
+1141,121,1142,122,Tet-20,Pseudomonas aeruginosa,1
+1142,121,1143,122,Tet-213,Pseudomonas aeruginosa,1
+1142,139,1143,140,Tet-213,Staphylococcus aureus,1
+1143,121,1144,122,Tet-26,Pseudomonas aeruginosa,1
+1144,56,1145,57,Tetrameric peptide,Enterococcus faecalis,1
+1144,62,1145,63,Tetrameric peptide,Escherichia coli,1
+1144,121,1145,122,Tetrameric peptide,Pseudomonas aeruginosa,1
+1144,139,1145,140,Tetrameric peptide,Staphylococcus aureus,1
+1145,150,1146,151,Thiazolidinedione-8,Streptococcus mutans,1
+1146,121,1147,122,Thimerosal,Pseudomonas aeruginosa,1
+1146,139,1147,140,Thimerosal,Staphylococcus aureus,1
+1147,62,1148,63,Thiophenone tf101,Escherichia coli,1
+1148,150,1149,151,Thonzonium bromide,Streptococcus mutans,1
+1149,62,1150,63,Thymol,Escherichia coli,1
+1149,98,1150,99,Thymol,Listeria monocytogenes,1
+1149,121,1150,122,Thymol,Pseudomonas aeruginosa,1
+1149,150,1150,151,Thymol,Streptococcus mutans,1
+1150,62,1151,63,Tigecycline,Escherichia coli,1
+1150,139,1151,140,Tigecycline,Staphylococcus aureus,1
+1150,144,1151,145,Tigecycline,Staphylococcus epidermidis,1
+1151,139,1152,140,Tiliroside,Staphylococcus aureus,1
+1152,38,1153,39,Tilorone,Chikungunya virus,1
+1152,75,1153,76,Tilorone,Hepatovirus a,1
+1152,76,1153,77,Tilorone,Human alphaherpesvirus 1,1
+1152,90,1153,91,Tilorone,Influenza a virus,1
+1152,91,1153,92,Tilorone,Influenza b virus,1
+1152,100,1153,101,Tilorone,Marburg marburgvirus,1
+1152,104,1153,105,Tilorone,Middle east respiratory syndrome-related coronavirus,1
+1152,135,1153,136,Tilorone,Severe acute respiratory syndrome-related coronavirus-2,1
+1152,167,1153,168,Tilorone,West nile virus,1
+1152,170,1153,171,Tilorone,Zaire ebolavirus,1
+1154,62,1155,63,Titanium dioxide,Escherichia coli,1
+1154,121,1155,122,Titanium dioxide,Pseudomonas aeruginosa,1
+1154,139,1155,140,Titanium dioxide,Staphylococcus aureus,1
+1157,27,1158,28,Tobramycin-bismuth-ethanedithiol,Burkholderia cenocepacia,1
+1157,28,1158,29,Tobramycin-bismuth-ethanedithiol,Burkholderia cepacia,1
+1157,30,1158,31,Tobramycin-bismuth-ethanedithiol,Burkholderia multivorans,1
+1157,34,1158,35,Tobramycin-bismuth-ethanedithiol,Burkholderia vietnamiensis,1
+1157,62,1158,63,Tobramycin-bismuth-ethanedithiol,Escherichia coli,1
+1157,110,1158,111,Tobramycin-bismuth-ethanedithiol,Mycobacterium tuberculosis,1
+1157,121,1158,122,Tobramycin-bismuth-ethanedithiol,Pseudomonas aeruginosa,1
+1157,139,1158,140,Tobramycin-bismuth-ethanedithiol,Staphylococcus aureus,1
+1157,148,1158,149,Tobramycin-bismuth-ethanedithiol,Stenotrophomonas maltophilia,1
+1159,36,1160,37,Toremifene,Candida glabrata,1
+1159,121,1160,122,Toremifene,Pseudomonas aeruginosa,1
+1159,139,1160,140,Toremifene,Staphylococcus aureus,1
+1159,144,1160,145,Toremifene,Staphylococcus epidermidis,1
+1159,150,1160,151,Toremifene,Streptococcus mutans,1
+1161,163,1162,164,Trans-2-nonenal,Vibrio cholerae,1
+1161,164,1162,165,Trans-2-nonenal,Vibrio harveyi,1
+1162,163,1163,164,Trans-2-pentenal,Vibrio cholerae,1
+1162,164,1163,165,Trans-2-pentenal,Vibrio harveyi,1
+1163,139,1164,140,Trans-stillbene,Staphylococcus aureus,1
+1164,121,1165,122,Tricaine,Pseudomonas aeruginosa,1
+1165,56,1166,57,"Triethyl[2-({10,15,20,24,26,29,31,33,34-nonakis[3-(triethylphosphaniumyl)propoxy]hexacyclo[21.2.2.2,.2,.2,.2]pentatriaconta-1(25),3(35),4,6(34),8,10,13,15,18,20,23,26,28,30,32-pentadecaen-4-yl}oxy)ethyl]phosphanium decabromide",Enterococcus faecalis,1
+1165,139,1166,140,"Triethyl[2-({10,15,20,24,26,29,31,33,34-nonakis[3-(triethylphosphaniumyl)propoxy]hexacyclo[21.2.2.2,.2,.2,.2]pentatriaconta-1(25),3(35),4,6(34),8,10,13,15,18,20,23,26,28,30,32-pentadecaen-4-yl}oxy)ethyl]phosphanium decabromide",Staphylococcus aureus,1
+1166,56,1167,57,"Triethyl[3-({33-[2-(triethylazaniumyl)ethoxy]-10,15,20,25,27,29,31,34-octakis[3-(triethylazaniumyl)propoxy]hexacyclo[21.2.2.2.2.2.2]pentatriaconta-1(25),3,5,8,10,13,15,18,20,23,26,28,30,32,34-pentadecaen-4-yl}oxy)propyl]azanium decabromide",Enterococcus faecalis,1
+1166,139,1167,140,"Triethyl[3-({33-[2-(triethylazaniumyl)ethoxy]-10,15,20,25,27,29,31,34-octakis[3-(triethylazaniumyl)propoxy]hexacyclo[21.2.2.2.2.2.2]pentatriaconta-1(25),3,5,8,10,13,15,18,20,23,26,28,30,32,34-pentadecaen-4-yl}oxy)propyl]azanium decabromide",Staphylococcus aureus,1
+1167,76,1168,77,Trifluridine,Human alphaherpesvirus 1,1
+1167,77,1168,78,Trifluridine,Human alphaherpesvirus 2,1
+1168,62,1169,63,Trimethoprim-sulfamethoxazole,Escherichia coli,1
+1168,66,1169,67,Trimethoprim-sulfamethoxazole,Haemophilus influenzae,1
+1168,148,1169,149,Trimethoprim-sulfamethoxazole,Stenotrophomonas maltophilia,1
+1168,154,1169,155,Trimethoprim-sulfamethoxazole,Streptococcus pyogenes,1
+1169,14,1170,15,Trimethoxyflavone,Bacillus anthracis,1
+1169,62,1170,63,Trimethoxyflavone,Escherichia coli,1
+1169,70,1170,71,Trimethoxyflavone,Helicobacter pylori,1
+1169,110,1170,111,Trimethoxyflavone,Mycobacterium tuberculosis,1
+1169,139,1170,140,Trimethoxyflavone,Staphylococcus aureus,1
+1169,150,1170,151,Trimethoxyflavone,Streptococcus mutans,1
+1169,164,1170,165,Trimethoxyflavone,Vibrio harveyi,1
+1170,56,1171,57,Trimethyl(3-{4-[3-(trimethylazaniumyl)propoxy]phenoxy}propyl)azanium dibromide,Enterococcus faecalis,1
+1170,139,1171,140,Trimethyl(3-{4-[3-(trimethylazaniumyl)propoxy]phenoxy}propyl)azanium dibromide,Staphylococcus aureus,1
+1171,56,1172,57,Trimethyl(3-{4-[3-(trimethylphosphaniumyl)propoxy]phenoxy}propyl)phosphanium dibromide,Enterococcus faecalis,1
+1171,139,1172,140,Trimethyl(3-{4-[3-(trimethylphosphaniumyl)propoxy]phenoxy}propyl)phosphanium dibromide,Staphylococcus aureus,1
+1172,56,1173,57,"Trimethyl[2-({10,15,20,24,26,29,31,33,34-nonakis[3-(trimethylphosphaniumyl)propoxy]hexacyclo[21.2.2.2,.2,.2,.2]pentatriaconta-1(25),3(35),4,6(34),8,10,13,15,18,20,23,26,28,30,32-pentadecaen-4-yl}oxy)ethyl]phosphanium decabromide",Enterococcus faecalis,1
+1172,139,1173,140,"Trimethyl[2-({10,15,20,24,26,29,31,33,34-nonakis[3-(trimethylphosphaniumyl)propoxy]hexacyclo[21.2.2.2,.2,.2,.2]pentatriaconta-1(25),3(35),4,6(34),8,10,13,15,18,20,23,26,28,30,32-pentadecaen-4-yl}oxy)ethyl]phosphanium decabromide",Staphylococcus aureus,1
+1173,56,1174,57,"Trimethyl[3-({33-[2-(trimethylazaniumyl)ethoxy]-10,15,20,25,27,29,31,34-octakis[3-(trimethylazaniumyl)propoxy]hexacyclo[21.2.2.2,.2,.2,.2]pentatriaconta-1(25),3,5,8,10,13,15,18,20,23,26,28,30,32,34-pentadecaen-4-yl}oxy)propyl]azanium decabromide",Enterococcus faecalis,1
+1173,139,1174,140,"Trimethyl[3-({33-[2-(trimethylazaniumyl)ethoxy]-10,15,20,25,27,29,31,34-octakis[3-(trimethylazaniumyl)propoxy]hexacyclo[21.2.2.2,.2,.2,.2]pentatriaconta-1(25),3,5,8,10,13,15,18,20,23,26,28,30,32,34-pentadecaen-4-yl}oxy)propyl]azanium decabromide",Staphylococcus aureus,1
+1174,36,1175,37,Tyrosol,Candida glabrata,1
+1174,121,1175,122,Tyrosol,Pseudomonas aeruginosa,1
+1174,139,1175,140,Tyrosol,Staphylococcus aureus,1
+1174,150,1175,151,Tyrosol,Streptococcus mutans,1
+1177,121,1178,122,Tzd-c8,Pseudomonas aeruginosa,1
+1178,62,1179,63,Umbelliferone,Escherichia coli,1
+1178,121,1179,122,Umbelliferone,Pseudomonas aeruginosa,1
+1178,144,1179,145,Umbelliferone,Staphylococcus epidermidis,1
+1179,90,1180,91,Umifenovir,Influenza a virus,1
+1179,91,1180,92,Umifenovir,Influenza b virus,1
+1180,62,1181,63,Undecanoic acid,Escherichia coli,1
+1180,94,1181,95,Undecanoic acid,Klebsiella pneumoniae,1
+1180,118,1181,119,Undecanoic acid,Proteus mirabilis,1
+1180,119,1181,120,Undecanoic acid,Proteus vulgaris,1
+1180,132,1181,133,Undecanoic acid,Serratia marcescens,1
+1181,121,1182,122,Undecyl beta-maltoside,Pseudomonas aeruginosa,1
+1182,62,1183,63,Ursolic acid,Escherichia coli,1
+1182,94,1183,95,Ursolic acid,Klebsiella pneumoniae,1
+1182,98,1183,99,Ursolic acid,Listeria monocytogenes,1
+1182,121,1183,122,Ursolic acid,Pseudomonas aeruginosa,1
+1182,137,1183,138,Ursolic acid,Shigella flexneri,1
+1182,139,1183,140,Ursolic acid,Staphylococcus aureus,1
+1182,164,1183,165,Ursolic acid,Vibrio harveyi,1
+1183,15,1184,16,Usnic acid,Bacillus cereus,1
+1183,19,1184,20,Usnic acid,Bacillus subtilis,1
+1183,62,1184,63,Usnic acid,Escherichia coli,1
+1183,94,1184,95,Usnic acid,Klebsiella pneumoniae,1
+1183,139,1184,140,Usnic acid,Staphylococcus aureus,1
+1184,76,1185,77,Valacyclovir,Human alphaherpesvirus 1,1
+1184,77,1185,78,Valacyclovir,Human alphaherpesvirus 2,1
+1184,78,1185,79,Valacyclovir,Human alphaherpesvirus 3,1
+1184,80,1185,81,Valacyclovir,Human gammaherpesvirus 4,1
+1184,91,1185,92,Valacyclovir,Influenza b virus,1
+1185,12,1186,13,Vancomycin,Amycolatopsis orientalis,1
+1185,37,1186,38,Vancomycin,Candida tropicalis,1
+1185,56,1186,57,Vancomycin,Enterococcus faecalis,1
+1185,57,1186,58,Vancomycin,Enterococcus faecium,1
+1185,98,1186,99,Vancomycin,Listeria monocytogenes,1
+1185,121,1186,122,Vancomycin,Pseudomonas aeruginosa,1
+1185,139,1186,140,Vancomycin,Staphylococcus aureus,1
+1185,140,1186,141,Vancomycin,Staphylococcus capitis,1
+1185,141,1186,142,Vancomycin,Staphylococcus caprae,1
+1185,142,1186,143,Vancomycin,Staphylococcus chromogenes,1
+1185,143,1186,144,Vancomycin,Staphylococcus cohnii,1
+1185,144,1186,145,Vancomycin,Staphylococcus epidermidis,1
+1185,150,1186,151,Vancomycin,Streptococcus mutans,1
+1186,62,1187,63,Vanillic acid,Escherichia coli,1
+1186,139,1187,140,Vanillic acid,Staphylococcus aureus,1
+1186,150,1187,151,Vanillic acid,Streptococcus mutans,1
+1187,6,1188,7,Vanillin,Aeromonas hydrophila,1
+1187,62,1188,63,Vanillin,Escherichia coli,1
+1187,121,1188,122,Vanillin,Pseudomonas aeruginosa,1
+1187,139,1188,140,Vanillin,Staphylococcus aureus,1
+1187,144,1188,145,Vanillin,Staphylococcus epidermidis,1
+1188,121,1189,122,Vanillylacetone,Pseudomonas aeruginosa,1
+1189,62,1190,63,Verapamil,Escherichia coli,1
+1189,110,1190,111,Verapamil,Mycobacterium tuberculosis,1
+1189,121,1190,122,Verapamil,Pseudomonas aeruginosa,1
+1190,90,1191,91,Verdinexor,Influenza a virus,1
+1190,91,1191,92,Verdinexor,Influenza b virus,1
+1191,76,1192,77,Vidarabine,Human alphaherpesvirus 1,1
+1191,77,1192,78,Vidarabine,Human alphaherpesvirus 2,1
+1191,78,1192,79,Vidarabine,Human alphaherpesvirus 3,1
+1191,81,1192,82,Vidarabine,Human herpesvirus 1,1
+1191,82,1192,83,Vidarabine,Human herpesvirus 3,1
+1192,1,1193,2,Virstatin,Acinetobacter baumannii,1
+1192,3,1193,4,Virstatin,Acinetobacter nosocomialis,1
+1192,163,1193,164,Virstatin,Vibrio cholerae,1
+1193,56,1194,57,Vitamin c,Enterococcus faecalis,1
+1193,62,1194,63,Vitamin c,Escherichia coli,1
+1193,110,1194,111,Vitamin c,Mycobacterium tuberculosis,1
+1193,121,1194,122,Vitamin c,Pseudomonas aeruginosa,1
+1193,139,1194,140,Vitamin c,Staphylococcus aureus,1
+1194,54,1195,55,Vitexin,Enterobacter cloacae,1
+1194,62,1195,63,Vitexin,Escherichia coli,1
+1194,121,1195,122,Vitexin,Pseudomonas aeruginosa,1
+1194,139,1195,140,Vitexin,Staphylococcus aureus,1
+1195,36,1196,37,Voriconazole,Candida glabrata,1
+1195,37,1196,38,Voriconazole,Candida tropicalis,1
+1196,56,1197,57,Vs2,Enterococcus faecalis,1
+1197,56,1198,57,Vsl2,Enterococcus faecalis,1
+1201,121,1202,122,Zeaxanthin,Pseudomonas aeruginosa,1
+1202,62,1203,63,Zinc,Escherichia coli,1
+1202,121,1203,122,Zinc,Pseudomonas aeruginosa,1
+1202,150,1203,151,Zinc,Streptococcus mutans,1
+1203,121,1204,122,Zinc dichloride,Pseudomonas aeruginosa,1
+1204,121,1205,122,Zinc nitrate,Pseudomonas aeruginosa,1
+1205,28,1206,29,Zinc sulfate,Burkholderia cepacia,1
+1205,62,1206,63,Zinc sulfate,Escherichia coli,1
+1205,96,1206,97,Zinc sulfate,Kocuria rhizophila,1
+1205,121,1206,122,Zinc sulfate,Pseudomonas aeruginosa,1
+1205,139,1206,140,Zinc sulfate,Staphylococcus aureus,1
+1205,144,1206,145,Zinc sulfate,Staphylococcus epidermidis,1
+1205,150,1206,151,Zinc sulfate,Streptococcus mutans,1
+1206,62,1207,63,Zno nanoparticles,Escherichia coli,1
+1206,94,1207,95,Zno nanoparticles,Klebsiella pneumoniae,1
+1206,121,1207,122,Zno nanoparticles,Pseudomonas aeruginosa,1
+1206,139,1207,140,Zno nanoparticles,Staphylococcus aureus,1
+1208,150,1209,151,[(ethanesulfinyl)sulfanyl]ethane,Streptococcus mutans,1

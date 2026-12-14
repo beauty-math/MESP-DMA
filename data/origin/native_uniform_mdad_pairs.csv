@@ -1,0 +1,2471 @@
+drug_idx0,microbe_idx0,pair_key
+0,142,1 4 chlorophenoxy 3 4 6 dimethyl 2 pyrimidinyl thio 2 propanol||staphylococcus equorum
+1,127,10r 11r hydnocarpin||salmonella enterica
+2,50,10r 11r hydnocarpin d||cronobacter sakazakii
+3,0,10s 11s hydnocarpin d||achromobacter sp
+3,171,10s 11s hydnocarpin d||vibrio vulnificus
+4,82,1e 1 1e prop 1 ene 1 sulfinyl sulfanyl prop 1 ene||hepatitis c virus
+4,119,1e 1 1e prop 1 ene 1 sulfinyl sulfanyl prop 1 ene||pseudoalteromonas sp
+5,61,1r 2s 7r 3e 11e 2 18 diacetoxycembra 3 8 19 11 15 17 tetraen 7 ol||enterobacter cloacae
+5,103,1r 2s 7r 3e 11e 2 18 diacetoxycembra 3 8 19 11 15 17 tetraen 7 ol||micrococcus luteus
+5,130,1r 2s 7r 3e 11e 2 18 diacetoxycembra 3 8 19 11 15 17 tetraen 7 ol||serratia liquefaciens
+7,23,1r 2s 7r 8r 2 18 diacetoxyasperdiol||bacteroides eggerthii
+9,89,1r 4r 8s 11s 12r 4 hydroxy 1 4 8 trimethyl 12 propan 2 yl tricyclo 9 3 0 0 tetradec 3 7 en 6 one||human parainfluenza virus type 2
+9,104,1r 4r 8s 11s 12r 4 hydroxy 1 4 8 trimethyl 12 propan 2 yl tricyclo 9 3 0 0 tetradec 3 7 en 6 one||morganella morganii
+10,70,1z 2 phenylethylidene lambda4 sulfanyliumolate||firmicutes
+10,167,1z 2 phenylethylidene lambda4 sulfanyliumolate||vibrio campbellii
+11,110,1z prop 2 en 1 ylidene lambda4 sulfanyliumolate||obesumbacterium proteus
+11,151,1z prop 2 en 1 ylidene lambda4 sulfanyliumolate||streptococcus parasanguinis
+12,150,1z ethylidene lambda4 sulfanyliumolate||streptococcus oralis
+13,78,2 4 chlorophenyl 4 6 methyl 2 pyridinyl amino methylene 1 3 oxazol 5 4h one||halomonas pacifica
+13,150,2 4 chlorophenyl 4 6 methyl 2 pyridinyl amino methylene 1 3 oxazol 5 4h one||streptococcus oralis
+14,52,2 2 phenylethyl sulfanyl sulfinyl ethyl benzene||dengue virus type 2
+14,56,2 2 phenylethyl sulfanyl sulfinyl ethyl benzene||eggerthella lenta
+14,70,2 2 phenylethyl sulfanyl sulfinyl ethyl benzene||firmicutes
+14,142,2 2 phenylethyl sulfanyl sulfinyl ethyl benzene||staphylococcus equorum
+15,67,2e 1 1 3 benzodioxol 5 yl 3 2 naphthyl 2 propen 1 one||escherichia coli
+16,73,2e 1 1 3 benzodioxol 5 yl 3 2 chloro quinolin 3 yl 2 propen 1 one||gardnerella vaginalis
+17,112,2e 1 1 3 benzodioxol 5 yl 3 5 2 nitro phenyl furan 2 yl 2 propen 1 one||pichia anomala
+18,48,2e 1 2 4 5 trimethoxyphenyl 3 2 chloro 6 methoxy quinolin 3 yl 2 propen 1 one||coagulase negative staphylococci
+18,91,2e 1 2 4 5 trimethoxyphenyl 3 2 chloro 6 methoxy quinolin 3 yl 2 propen 1 one||influenza a virus
+20,8,2e 1 2 4 5 trimethoxyphenyl 3 2 naphthyl 2 propen 1 one||actinoplanes missouriensis
+20,40,2e 1 2 4 5 trimethoxyphenyl 3 2 naphthyl 2 propen 1 one||candida spp
+20,150,2e 1 2 4 5 trimethoxyphenyl 3 2 naphthyl 2 propen 1 one||streptococcus oralis
+20,162,2e 1 2 4 5 trimethoxyphenyl 3 2 naphthyl 2 propen 1 one||thermus thermophilus
+21,36,2e 1 2 5 dimethoxyphenyl 3 2 naphthyl 2 propen 1 one||candida glabrata
+21,160,2e 1 2 5 dimethoxyphenyl 3 2 naphthyl 2 propen 1 one||streptomyces rubiginosus
+22,48,2e 1 2 5 dimethoxyphenyl 3 2 5 dimethyl 1 3 trifluoromethyl phenyl 1h pirrol 3 yl 2 propen 1 one||coagulase negative staphylococci
+22,92,2e 1 2 5 dimethoxyphenyl 3 2 5 dimethyl 1 3 trifluoromethyl phenyl 1h pirrol 3 yl 2 propen 1 one||influenza b virus
+23,2,2e 1 3 4 5 trimethoxyphenyl 3 2 naphthyl 2 propen 1 one||acinetobacter baumannii
+23,19,2e 1 3 4 5 trimethoxyphenyl 3 2 naphthyl 2 propen 1 one||bacillus cereus
+23,52,2e 1 3 4 5 trimethoxyphenyl 3 2 naphthyl 2 propen 1 one||dengue virus type 2
+23,158,2e 1 3 4 5 trimethoxyphenyl 3 2 naphthyl 2 propen 1 one||streptococcus sobrinus
+24,74,2e 1 3 4 dimethoxyphenyl 3 2 naphthyl 2 propen 1 one||geobacillus kaustophilus
+25,18,2e 1 3 5 dimethoxyphenyl 3 2 naphthyl 2 propen 1 one||bacillus anthracis
+25,85,2e 1 3 5 dimethoxyphenyl 3 2 naphthyl 2 propen 1 one||human herpesvirus 4
+25,159,2e 1 3 5 dimethoxyphenyl 3 2 naphthyl 2 propen 1 one||streptomyces gordonii
+26,19,2e 1 3 methoxyphenyl 3 2 naphthyl 2 propen 1 one||bacillus cereus
+26,58,2e 1 3 methoxyphenyl 3 2 naphthyl 2 propen 1 one||enteric bacteria and other eubacteria
+26,147,2e 1 3 methoxyphenyl 3 2 naphthyl 2 propen 1 one||streptococcus gordonii
+26,171,2e 1 3 methoxyphenyl 3 2 naphthyl 2 propen 1 one||vibrio vulnificus
+31,63,2e 1 4 3 nitropyridin 2 yl piperazin 1 yl 3 phenylprop 2 en 1 one||enterobacteria phage t4
+31,91,2e 1 4 3 nitropyridin 2 yl piperazin 1 yl 3 phenylprop 2 en 1 one||influenza a virus
+32,152,2e 1 4 4 nitrophenyl piperazin 1 yl 3 phenylprop 2 en 1 one||streptococcus pneumoniae
+33,54,2e 3 3 hydroxy 4 methoxyphenyl 1 phenylprop 2 en 1 one||dihydropteroate synthase type 1
+34,16,2e 3 4 hydroxy 3 methoxyphenyl 1 phenyl 2 propen 1 one||aspergillus niger
+34,156,2e 3 4 hydroxy 3 methoxyphenyl 1 phenyl 2 propen 1 one||streptococcus sanguinis
+35,24,2e 5 1s 2r 4ar 8ar 1 2 4a 5 tetramethyl 1 2 3 4 4a 7 8 8a octahydronaphthalen 1 yl 3 formylpent 2 enoic acid||bacteroides fragilis
+35,88,2e 5 1s 2r 4ar 8ar 1 2 4a 5 tetramethyl 1 2 3 4 4a 7 8 8a octahydronaphthalen 1 yl 3 formylpent 2 enoic acid||human immunodeficiency virus 1
+35,148,2e 5 1s 2r 4ar 8ar 1 2 4a 5 tetramethyl 1 2 3 4 4a 7 8 8a octahydronaphthalen 1 yl 3 formylpent 2 enoic acid||streptococcus mitis
+36,39,2e n 2 hydroxy 5 bromo benzilidene 3 4 5 trimethoxybenzohydrazide||candida parapsilosis
+36,51,2e n 2 hydroxy 5 bromo benzilidene 3 4 5 trimethoxybenzohydrazide||cryptococcus neoformans
+36,54,2e n 2 hydroxy 5 bromo benzilidene 3 4 5 trimethoxybenzohydrazide||dihydropteroate synthase type 1
+37,148,2e n 6 nitro 1 3 benzothiazol 2 yl 3 phenylprop 2 enamide||streptococcus mitis
+37,152,2e n 6 nitro 1 3 benzothiazol 2 yl 3 phenylprop 2 enamide||streptococcus pneumoniae
+38,150,2e n 3 1h imidazol 1 yl propyl 3 phenylprop 2 enamide||streptococcus oralis
+39,96,2e n 3 1h indol 3 yl propyl 3 phenylprop 2 enamide||kocuria rhizophila
+40,44,2 methyl 5 nitro 1h imidazol 1 yl methyl 2e 3 phenylprop 2 enoate||clostridium bacilli
+40,160,2 methyl 5 nitro 1h imidazol 1 yl methyl 2e 3 phenylprop 2 enoate||streptomyces rubiginosus
+42,114,2r 2 amino 3 2 phenylethanesulfinyl propanoic acid||porphyromonas gingivalis
+43,28,2r 2 amino 3 benzenesulfinyl propanoic acid||burkholderia cenocepacia
+43,136,2r 2 amino 3 benzenesulfinyl propanoic acid||staphylococcus capitis
+43,146,2r 2 amino 3 benzenesulfinyl propanoic acid||streptococcus epidermidis
+43,172,2r 2 amino 3 benzenesulfinyl propanoic acid||yersinia enterocolitica
+44,13,2r 2 amino 3 thiophene 2 sulfinyl propanoic acid||aquifex aeolicus
+45,90,2r 2 amino 3 4 chlorophenyl methanesulfinyl propanoic acid||human respiratory syncytial virus b
+45,140,2r 2 amino 3 4 chlorophenyl methanesulfinyl propanoic acid||staphylococcus epidermidis
+46,6,2r 2 amino 3 4 methylphenyl methanesulfinyl propanoic acid||actinobacillus actinomycetemcomitans
+46,60,2r 2 amino 3 4 methylphenyl methanesulfinyl propanoic acid||enterobacter cancerogenus
+46,96,2r 2 amino 3 4 methylphenyl methanesulfinyl propanoic acid||kocuria rhizophila
+46,139,2r 2 amino 3 4 methylphenyl methanesulfinyl propanoic acid||staphylococcus cohnii
+49,11,2r 2 amino 5 1 nitrocarbamimidamido pentanoic acid||aggregatibacter actinomycetemcomitans
+51,58,2r 3e 2 amino 4 phenyl 3 butenoic acid||enteric bacteria and other eubacteria
+52,104,2s 2 amino 3 1 3 thiazol 4 yl propanoic acid||morganella morganii
+52,114,2s 2 amino 3 1 3 thiazol 4 yl propanoic acid||porphyromonas gingivalis
+53,59,2s 2 amino 3 4 tert butylphenyl propanoic acid||enterobacter aerogenes
+54,65,2s 2 amino 3 tert butylsulfanyl propanoic acid||enterococcus faecium
+54,70,2s 2 amino 3 tert butylsulfanyl propanoic acid||firmicutes
+54,75,2s 2 amino 3 tert butylsulfanyl propanoic acid||haemophilus influenzae
+54,84,2s 2 amino 3 tert butylsulfanyl propanoic acid||human herpesvirus 3
+54,164,2s 2 amino 3 tert butylsulfanyl propanoic acid||trueperella pyogenes
+55,25,2s 2 amino 4 bromopent 4 enoic acid||bacteroides uniformis
+55,57,2s 2 amino 4 bromopent 4 enoic acid||eikenella corrodens
+55,65,2s 2 amino 4 bromopent 4 enoic acid||enterococcus faecium
+56,55,2s 3r 4s 5s 6r 3 2 1h indol 3 yl acetamido 6 acetoxymethyl tetrahydro 2h pyran 2 4 5 triyl triacetate||edwardsiella tarda
+57,74,2s 3r 4s 5s 6r 6 acetoxymethyl 3 2 4 trifluoromethyl phenyl acetamido tetrahydro 2h pyran 2 4 5 triyltriacetate||geobacillus kaustophilus
+58,109,2s 3r 4s 5s 6r 6 acetoxymethyl 3 2 4 bromophenyl acetamido tetrahydro 2h pyran 2 4 5 triyl triacetate||neisseria gonorrhoeae
+58,133,2s 3r 4s 5s 6r 6 acetoxymethyl 3 2 4 bromophenyl acetamido tetrahydro 2h pyran 2 4 5 triyl triacetate||shigella flexneri
+59,148,2s 3r 4s 5s 6r 6 acetoxymethyl 3 2 4 chlorophenyl acetamido tetrahydro 2h pyran 2 4 5 triyl triacetate||streptococcus mitis
+60,77,2s 3r 4s 5s 6r 6 acetoxymethyl 3 2 4 fluorophenyl acetamido tetrahydro 2h pyran 2 4 5 triyl triacetate||hafnia paralvei
+61,138,2s 3r 4s 5s 6r 6 acetoxymethyl 3 2 4 methoxyphenyl acetamido tetrahydro 2h pyran 2 4 5 triyl triacetate||staphylococcus chromogenes
+62,46,2s 3r 4s 5s 6r 6 acetoxymethyl 3 3 oxohexanamido tetrahydro 2h pyran 2 4 5 triyl triacetate||clostridium pasteurianum
+63,113,2s 3r 4s 5s 6r 6 acetoxymethyl 3 3 oxooctanamido tetrahydro 2h pyran 2 4 5 triyl triacetate||plasmodium falciparum
+64,18,2s 3r 4s 5s 6r 6 acetoxymethyl 3 butyramidotetrahydro 2h pyran 2 4 5 triyl triacetate||bacillus anthracis
+64,26,2s 3r 4s 5s 6r 6 acetoxymethyl 3 butyramidotetrahydro 2h pyran 2 4 5 triyl triacetate||bacteroides vulgatus
+64,33,2s 3r 4s 5s 6r 6 acetoxymethyl 3 butyramidotetrahydro 2h pyran 2 4 5 triyl triacetate||campylobacter jejuni
+64,52,2s 3r 4s 5s 6r 6 acetoxymethyl 3 butyramidotetrahydro 2h pyran 2 4 5 triyl triacetate||dengue virus type 2
+64,71,2s 3r 4s 5s 6r 6 acetoxymethyl 3 butyramidotetrahydro 2h pyran 2 4 5 triyl triacetate||francisella novicida
+64,90,2s 3r 4s 5s 6r 6 acetoxymethyl 3 butyramidotetrahydro 2h pyran 2 4 5 triyl triacetate||human respiratory syncytial virus b
+65,23,2s 3r 4s 5s 6r 6 acetoxymethyl 3 decanamidotetrahydro 2h pyran 2 4 5 triyl triacetate||bacteroides eggerthii
+65,28,2s 3r 4s 5s 6r 6 acetoxymethyl 3 decanamidotetrahydro 2h pyran 2 4 5 triyl triacetate||burkholderia cenocepacia
+65,36,2s 3r 4s 5s 6r 6 acetoxymethyl 3 decanamidotetrahydro 2h pyran 2 4 5 triyl triacetate||candida glabrata
+67,13,2s 3r 4s 5s 6r 6 acetoxymethyl 3 octanamidotetrahydro 2h pyran 2 4 5 triyl triacetate||aquifex aeolicus
+67,27,2s 3r 4s 5s 6r 6 acetoxymethyl 3 octanamidotetrahydro 2h pyran 2 4 5 triyl triacetate||baker s yeast
+67,87,2s 3r 4s 5s 6r 6 acetoxymethyl 3 octanamidotetrahydro 2h pyran 2 4 5 triyl triacetate||human immunodeficiency virus
+67,159,2s 3r 4s 5s 6r 6 acetoxymethyl 3 octanamidotetrahydro 2h pyran 2 4 5 triyl triacetate||streptomyces gordonii
+68,34,2z n hexyl 2 hydroxy 3 4 trifluoromethyl phenyl prop 2 enamide||candida albicans
+68,75,2z n hexyl 2 hydroxy 3 4 trifluoromethyl phenyl prop 2 enamide||haemophilus influenzae
+68,106,2z n hexyl 2 hydroxy 3 4 trifluoromethyl phenyl prop 2 enamide||mycobacterium leprae
+71,38,5e 5 decylidene 1 3 thiazolidine 2 4 dione||candida krusei
+71,50,5e 5 decylidene 1 3 thiazolidine 2 4 dione||cronobacter sakazakii
+72,49,5e 5 dodecylidene 1 3 thiazolidine 2 4 dione||corynebacterium ammoniagenes
+72,105,5e 5 dodecylidene 1 3 thiazolidine 2 4 dione||mycobacterium avium
+72,106,5e 5 dodecylidene 1 3 thiazolidine 2 4 dione||mycobacterium leprae
+72,121,5e 5 dodecylidene 1 3 thiazolidine 2 4 dione||pseudomonas chlororaphis
+73,42,5e 5 hexylidene 1 3 thiazolidine 2 4 dione||chromobacterium violaceum
+74,91,5e 5 octylidene 1 3 thiazolidine 2 4 dione||influenza a virus
+74,166,5e 5 octylidene 1 3 thiazolidine 2 4 dione||vibrio anguillarum
+75,83,5e 5 undecylidene 1 3 thiazolidine 2 4 dione||human herpesvirus 1
+75,106,5e 5 undecylidene 1 3 thiazolidine 2 4 dione||mycobacterium leprae
+77,19,5s 1 7 bis 4 hydroxyphenyl 5 o _ d apiofuranosyl 1 _ 6 _ d glucopyranosyloxyheptan 3 one||bacillus cereus
+78,106,5z 2 1 1 dichloro 2 phenylethyl 5 4 trifluoromethyl phenyl methylidene 1 3 oxazolidin 4 one||mycobacterium leprae
+78,132,5z 2 1 1 dichloro 2 phenylethyl 5 4 trifluoromethyl phenyl methylidene 1 3 oxazolidin 4 one||shewanella oneidensis
+79,71,5z 2 1 1 dichloro 3 3 dimethylbutyl 5 phenylmethylidene 1 3 oxazolidin 4 one||francisella novicida
+79,140,5z 2 1 1 dichloro 3 3 dimethylbutyl 5 phenylmethylidene 1 3 oxazolidin 4 one||staphylococcus epidermidis
+81,56,5z 2 1 1 dichloro 3 3 dimethylbutyl 5 4 trifluoromethyl phenyl methylidene 1 3 oxazolidin 4 one||eggerthella lenta
+81,73,5z 2 1 1 dichloro 3 3 dimethylbutyl 5 4 trifluoromethyl phenyl methylidene 1 3 oxazolidin 4 one||gardnerella vaginalis
+81,144,5z 2 1 1 dichloro 3 3 dimethylbutyl 5 4 trifluoromethyl phenyl methylidene 1 3 oxazolidin 4 one||staphylococcus saprophyticus
+82,67,5z 2 1 1 dichloro 7 methyloctyl 5 4 trifluoromethyl phenyl methylidene 1 3 oxazolidin 4 one||escherichia coli
+82,78,5z 2 1 1 dichloro 7 methyloctyl 5 4 trifluoromethyl phenyl methylidene 1 3 oxazolidin 4 one||halomonas pacifica
+83,106,5z 2 1 1 dichlorobut 3 yn 1 yl 5 4 trifluoromethyl phenyl methylidene 1 3 oxazolidin 4 one||mycobacterium leprae
+83,141,5z 2 1 1 dichlorobut 3 yn 1 yl 5 4 trifluoromethyl phenyl methylidene 1 3 oxazolidin 4 one||staphylococcus epidermis
+84,69,5z 2 1 1 dichloropropyl 5 4 trifluoromethyl phenyl methylidene 1 3 oxazolidin 4 one||eubacterium ramulus
+84,124,5z 2 1 1 dichloropropyl 5 4 trifluoromethyl phenyl methylidene 1 3 oxazolidin 4 one||pseudomonas libaniensis
+84,130,5z 2 1 1 dichloropropyl 5 4 trifluoromethyl phenyl methylidene 1 3 oxazolidin 4 one||serratia liquefaciens
+84,152,5z 2 1 1 dichloropropyl 5 4 trifluoromethyl phenyl methylidene 1 3 oxazolidin 4 one||streptococcus pneumoniae
+85,84,5z 2 2 2 dimethylpropyl 5 3 trifluoromethyl phenyl methylidene 1 3 oxazolidin 4 one||human herpesvirus 3
+86,62,5z 2 tert butyl 5 3 trifluoromethyl phenyl methylidene 1 3 oxazolidin 4 one||enterobacter ludwigi
+86,77,5z 2 tert butyl 5 3 trifluoromethyl phenyl methylidene 1 3 oxazolidin 4 one||hafnia paralvei
+86,99,5z 2 tert butyl 5 3 trifluoromethyl phenyl methylidene 1 3 oxazolidin 4 one||listeria monocytogenes
+86,115,5z 2 tert butyl 5 3 trifluoromethyl phenyl methylidene 1 3 oxazolidin 4 one||propionibacterium acnes
+87,37,5z 4 bromo 5 bromomethylene 3 butyl 2 5h furanone||candida guiliermondi
+87,164,5z 4 bromo 5 bromomethylene 3 butyl 2 5h furanone||trueperella pyogenes
+89,166,e 3 decen 2 one||vibrio anguillarum
+90,7,e chalcone||actinomyces oris
+90,57,e chalcone||eikenella corrodens
+90,162,e chalcone||thermus thermophilus
+91,160,furan 2 yl methyl 2e 3 phenylprop 2 enoate||streptomyces rubiginosus
+92,19,r 2 3 diaminopropanoic acid||bacillus cereus
+92,117,r 2 3 diaminopropanoic acid||proteus vulgaris
+93,101,r 2 amino 3 biphenyl 3 yl propionic acid||lysinibacillus sphaericus
+94,146,r 2 amino 3 cyclohexylpropanoic acid||streptococcus epidermidis
+95,14,r 2 amino 3 cyclopentylpropanoic acid||arthrobacter sp
+95,34,r 2 amino 3 cyclopentylpropanoic acid||candida albicans
+95,36,r 2 amino 3 cyclopentylpropanoic acid||candida glabrata
+95,150,r 2 amino 3 cyclopentylpropanoic acid||streptococcus oralis
+96,29,rw 2 nh2||burkholderia cepacia
+97,123,rw 3 nh2||pseudomonas japonica
+98,30,rw 4d||burkholderia multivorans
+98,135,rw 4d||staphylococcus aureus
+99,108,rw 4 nh2||mycobacterium tuberculosis
+100,51,z 3 bromomethylene isobenzofuran 1 3h one||cryptococcus neoformans
+100,64,z 3 bromomethylene isobenzofuran 1 3h one||enterococcus faecalis
+100,158,z 3 bromomethylene isobenzofuran 1 3h one||streptococcus sobrinus
+101,28,z 3 bromo 5 bromomethylene furan 2 5h one||burkholderia cenocepacia
+101,101,z 3 bromo 5 bromomethylene furan 2 5h one||lysinibacillus sphaericus
+101,112,z 3 bromo 5 bromomethylene furan 2 5h one||pichia anomala
+102,20,z 4 bromo 5 bromomethylene 3 1 bromobutyl 2 5h furanone||bacillus licheniformis
+104,64,z 4 bromo 5 bromomethylene 3 1 bromohexyl 2 5h furanone||enterococcus faecalis
+105,101,z 4 bromo 5 bromomethylene 3 butyl 2 5h furanone||lysinibacillus sphaericus
+105,132,z 4 bromo 5 bromomethylene 3 butyl 2 5h furanone||shewanella oneidensis
+105,155,z 4 bromo 5 bromomethylene 3 butyl 2 5h furanone||streptococcus salivarius
+106,104,z 4 bromo 5 bromomethylene 3 ethyl 2 5h furanone||morganella morganii
+107,15,z 4 bromo 5 bromomethylene 3 hexyl 2 5h furanone||aspergillus fumigatus
+107,113,z 4 bromo 5 bromomethylene 3 hexyl 2 5h furanone||plasmodium falciparum
+109,65,z 5 bromomethylene 3 hydroxymethyl thiophen 2 5h one||enterococcus faecium
+109,100,z 5 bromomethylene 3 hydroxymethyl thiophen 2 5h one||listeria monocytogenes serotype 4a
+109,125,z 5 bromomethylene 3 hydroxymethyl thiophen 2 5h one||pseudomonas putida
+110,72,z 5 chloromethylene furan 2 5h one||fusarium solani
+111,3,z 5 decylidenethiazolidine 2 4 dione||acinetobacter nosocomialis
+112,42,z 5 octylidenethiazolidine 2 4 dione||chromobacterium violaceum
+113,116,ethanesulfinyl sulfanyl ethane||proteus mirabilis
+115,133,1 2 chloroacetyl 5 methylindoline 2 3 dione||shigella flexneri
+116,123,1 2 chloroacetyl indoline 2 3 dione||pseudomonas japonica
+116,165,1 2 chloroacetyl indoline 2 3 dione||varicella zoster virus
+117,10,1 3 5 dinitrophenyl ethan 1 one||aeromonas sobria
+117,50,1 3 5 dinitrophenyl ethan 1 one||cronobacter sakazakii
+118,32,1 4 amino 2 hydroxyphenyl ethan 1 one||burkholderia thailandensis
+118,33,1 4 amino 2 hydroxyphenyl ethan 1 one||campylobacter jejuni
+119,88,1 4 chlorophenyl 3 m tolyurea||human immunodeficiency virus 1
+121,19,1 4 methoxyphenyl 3 m tolyurea||bacillus cereus
+121,98,1 4 methoxyphenyl 3 m tolyurea||listeria ivanovii
+121,151,1 4 methoxyphenyl 3 m tolyurea||streptococcus parasanguinis
+122,96,1 4 methoxyphenyl 3 p tolyurea||kocuria rhizophila
+122,102,1 4 methoxyphenyl 3 p tolyurea||marinobacter hydrocarbonoclasticus
+122,111,1 4 methoxyphenyl 3 p tolyurea||pantoea agglomerans
+123,45,1 6 aminopyridin 3 yl ethan 1 one||clostridium leptum
+123,48,1 6 aminopyridin 3 yl ethan 1 one||coagulase negative staphylococci
+123,50,1 6 aminopyridin 3 yl ethan 1 one||cronobacter sakazakii
+123,58,1 6 aminopyridin 3 yl ethan 1 one||enteric bacteria and other eubacteria
+124,0,1 pyrazin 2 yl ethan 1 one||achromobacter sp
+124,150,1 pyrazin 2 yl ethan 1 one||streptococcus oralis
+124,156,1 pyrazin 2 yl ethan 1 one||streptococcus sanguinis
+126,132,1 1 6 6 7 7 hexahydroxy 5 5 diisopropyl 3 3 dimethyl 2 2 binaphthalene 8 8 dicarbaldehyde||shewanella oneidensis
+128,40,1 3 bis 3 chloro 5 1 3 dichloropropane 2 yloxy 2 5h furanone 4 ylsulfonyl propane||candida spp
+128,138,1 3 bis 3 chloro 5 1 3 dichloropropane 2 yloxy 2 5h furanone 4 ylsulfonyl propane||staphylococcus chromogenes
+129,33,1 3 dimethyl 6 4 methylphenyl 5 3 4 methylphenyl 1 phenyl 1h pyrazol 4 yl 1h 2h 3h 4h 5h 6h pyrimido 4 5 d 1 3 diazine 2 4 dione||campylobacter jejuni
+131,50,1 3 dim tolyurea||cronobacter sakazakii
+131,83,1 3 dim tolyurea||human herpesvirus 1
+132,22,1 2 2 4 dichlorophenyl 5 3 4 5 trimethoxyphenyl 1 3 4 oxadiazol 3 2h yl ethanone||bacteroides
+132,101,1 2 2 4 dichlorophenyl 5 3 4 5 trimethoxyphenyl 1 3 4 oxadiazol 3 2h yl ethanone||lysinibacillus sphaericus
+132,139,1 2 2 4 dichlorophenyl 5 3 4 5 trimethoxyphenyl 1 3 4 oxadiazol 3 2h yl ethanone||staphylococcus cohnii
+132,157,1 2 2 4 dichlorophenyl 5 3 4 5 trimethoxyphenyl 1 3 4 oxadiazol 3 2h yl ethanone||streptococcus sanguis
+133,18,1 2 2 nitrophenyl 5 phenyl 1 3 4 oxadiazol 3 2h yl ethanone||bacillus anthracis
+133,113,1 2 2 nitrophenyl 5 phenyl 1 3 4 oxadiazol 3 2h yl ethanone||plasmodium falciparum
+134,21,1 2 3 5 dichlorophenyl 5 3 4 5 trimethoxyphenyl 1 3 4 oxadiazol 3 2h yl ethanone||bacillus subtilis
+134,136,1 2 3 5 dichlorophenyl 5 3 4 5 trimethoxyphenyl 1 3 4 oxadiazol 3 2h yl ethanone||staphylococcus capitis
+134,164,1 2 3 5 dichlorophenyl 5 3 4 5 trimethoxyphenyl 1 3 4 oxadiazol 3 2h yl ethanone||trueperella pyogenes
+137,88,1 2 e 2 4 chlorophenyl ethenyl 4 phenylquinolin 3 yl ethan 1 one||human immunodeficiency virus 1
+137,144,1 2 e 2 4 chlorophenyl ethenyl 4 phenylquinolin 3 yl ethan 1 one||staphylococcus saprophyticus
+138,30,1 2 e 2 4 hydroxy 3 methoxyphenyl ethenyl 4 phenylquinolin 3 yl ethan 1 one||burkholderia multivorans
+138,68,1 2 e 2 4 hydroxy 3 methoxyphenyl ethenyl 4 phenylquinolin 3 yl ethan 1 one||escherichia coli o6 h1 strain cft073 atcc 700928 upec
+139,44,1 2 e 2 4 methoxyphenyl ethenyl 4 phenylquinolin 3 yl ethan 1 one||clostridium bacilli
+139,45,1 2 e 2 4 methoxyphenyl ethenyl 4 phenylquinolin 3 yl ethan 1 one||clostridium leptum
+139,61,1 2 e 2 4 methoxyphenyl ethenyl 4 phenylquinolin 3 yl ethan 1 one||enterobacter cloacae
+139,69,1 2 e 2 4 methoxyphenyl ethenyl 4 phenylquinolin 3 yl ethan 1 one||eubacterium ramulus
+139,171,1 2 e 2 4 methoxyphenyl ethenyl 4 phenylquinolin 3 yl ethan 1 one||vibrio vulnificus
+140,42,1 2 e 2 3 5 bis trifluoromethyl phenyl ethenyl 4 phenylquinolin 3 yl ethan 1 one||chromobacterium violaceum
+142,43,1 6 nitro 4 phenyl 2 e 2 3 4 5 trimethoxyphenyl ethenyl quinolin 3 yl ethan 1 one||citrobacter freundii
+142,65,1 6 nitro 4 phenyl 2 e 2 3 4 5 trimethoxyphenyl ethenyl quinolin 3 yl ethan 1 one||enterococcus faecium
+143,40,1 6 nitro 4 phenyl 2 e 2 4 trifluoromethoxy phenyl ethenyl quinolin 3 yl ethan 1 one||candida spp
+144,14,1010cys||arthrobacter sp
+144,33,1010cys||campylobacter jejuni
+145,0,11 r hydroxy 12 20 en knightal||achromobacter sp
+145,62,11 r hydroxy 12 20 en knightal||enterobacter ludwigi
+145,66,11 r hydroxy 12 20 en knightal||enterococcus gallinarum
+145,116,11 r hydroxy 12 20 en knightal||proteus mirabilis
+146,0,11 r hydroxy 12 20 en knightol acetate||achromobacter sp
+146,12,11 r hydroxy 12 20 en knightol acetate||amycolatopsis orientalis
+146,24,11 r hydroxy 12 20 en knightol acetate||bacteroides fragilis
+146,102,11 r hydroxy 12 20 en knightol acetate||marinobacter hydrocarbonoclasticus
+147,166,12 hydroxy decyl beta maltose||vibrio anguillarum
+150,25,13 2 chloro 6 methylquinolin 3 yl 3 3 dimethyl 1h 2h 3h 4h 6h 11h 13h indazolo 1 2 b phthalazine 1 6 11 trione||bacteroides uniformis
+150,70,13 2 chloro 6 methylquinolin 3 yl 3 3 dimethyl 1h 2h 3h 4h 6h 11h 13h indazolo 1 2 b phthalazine 1 6 11 trione||firmicutes
+151,85,13 2 chloro 7 methoxyquinolin 3 yl 3 3 dimethyl 1h 2h 3h 4h 6h 11h 13h indazolo 1 2 b phthalazine 1 6 11 trione||human herpesvirus 4
+152,3,13 2 chloro 7 methylquinolin 3 yl 3 3 dimethyl 1h 2h 3h 4h 6h 11h 13h indazolo 1 2 b phthalazine 1 6 11 trione||acinetobacter nosocomialis
+152,6,13 2 chloro 7 methylquinolin 3 yl 3 3 dimethyl 1h 2h 3h 4h 6h 11h 13h indazolo 1 2 b phthalazine 1 6 11 trione||actinobacillus actinomycetemcomitans
+152,15,13 2 chloro 7 methylquinolin 3 yl 3 3 dimethyl 1h 2h 3h 4h 6h 11h 13h indazolo 1 2 b phthalazine 1 6 11 trione||aspergillus fumigatus
+152,73,13 2 chloro 7 methylquinolin 3 yl 3 3 dimethyl 1h 2h 3h 4h 6h 11h 13h indazolo 1 2 b phthalazine 1 6 11 trione||gardnerella vaginalis
+152,81,13 2 chloro 7 methylquinolin 3 yl 3 3 dimethyl 1h 2h 3h 4h 6h 11h 13h indazolo 1 2 b phthalazine 1 6 11 trione||hepatitis b virus f
+152,92,13 2 chloro 7 methylquinolin 3 yl 3 3 dimethyl 1h 2h 3h 4h 6h 11h 13h indazolo 1 2 b phthalazine 1 6 11 trione||influenza b virus
+154,97,13 2 chloroquinolin 3 yl 3 3 dimethyl 1h 2h 3h 4h 6h 11h 13h indazolo 1 2 b phthalazine 1 6 11 trione||lactobacillus fermenti
+154,109,13 2 chloroquinolin 3 yl 3 3 dimethyl 1h 2h 3h 4h 6h 11h 13h indazolo 1 2 b phthalazine 1 6 11 trione||neisseria gonorrhoeae
+155,19,13 7 methoxy 1 2 3 4 tetrazolo 1 5 a quinolin 4 yl 3 3 dimethyl 1h 2h 3h 4h 6h 11h 13h indazolo 1 2 b phthalazine 1 6 11 trione||bacillus cereus
+155,52,13 7 methoxy 1 2 3 4 tetrazolo 1 5 a quinolin 4 yl 3 3 dimethyl 1h 2h 3h 4h 6h 11h 13h indazolo 1 2 b phthalazine 1 6 11 trione||dengue virus type 2
+155,79,13 7 methoxy 1 2 3 4 tetrazolo 1 5 a quinolin 4 yl 3 3 dimethyl 1h 2h 3h 4h 6h 11h 13h indazolo 1 2 b phthalazine 1 6 11 trione||helicobacter pylori
+156,0,13 8 methoxy 1 2 3 4 tetrazolo 1 5 a quinolin 4 yl 3 3 dimethyl 1h 2h 3h 4h 6h 11h 13h indazolo 1 2 b phthalazine 1 6 11 trione||achromobacter sp
+156,51,13 8 methoxy 1 2 3 4 tetrazolo 1 5 a quinolin 4 yl 3 3 dimethyl 1h 2h 3h 4h 6h 11h 13h indazolo 1 2 b phthalazine 1 6 11 trione||cryptococcus neoformans
+156,145,13 8 methoxy 1 2 3 4 tetrazolo 1 5 a quinolin 4 yl 3 3 dimethyl 1h 2h 3h 4h 6h 11h 13h indazolo 1 2 b phthalazine 1 6 11 trione||stenotrophomonas maltophilia
+157,77,13 methyltetradecanoic acid||hafnia paralvei
+157,162,13 methyltetradecanoic acid||thermus thermophilus
+158,28,14 15 29 30 tetrahydro 5h 20h dibenzo h s bis 1 2 3 triazolo 5 1 c 5_ 1_ n 1 4 7 12 15 18 hexaazacyclodocosine 6 12 13 21 27 28 7h 22h hexaone||burkholderia cenocepacia
+159,85,14 alpha lipoyl andrographolide||human herpesvirus 4
+159,96,14 alpha lipoyl andrographolide||kocuria rhizophila
+159,114,14 alpha lipoyl andrographolide||porphyromonas gingivalis
+159,139,14 alpha lipoyl andrographolide||staphylococcus cohnii
+159,145,14 alpha lipoyl andrographolide||stenotrophomonas maltophilia
+160,29,14 dehydroxy 11 12 didehydroandrographolide 3 19 bis succinic acid potasium sodium salt||burkholderia cepacia
+160,64,14 dehydroxy 11 12 didehydroandrographolide 3 19 bis succinic acid potasium sodium salt||enterococcus faecalis
+160,75,14 dehydroxy 11 12 didehydroandrographolide 3 19 bis succinic acid potasium sodium salt||haemophilus influenzae
+160,89,14 dehydroxy 11 12 didehydroandrographolide 3 19 bis succinic acid potasium sodium salt||human parainfluenza virus type 2
+160,90,14 dehydroxy 11 12 didehydroandrographolide 3 19 bis succinic acid potasium sodium salt||human respiratory syncytial virus b
+160,103,14 dehydroxy 11 12 didehydroandrographolide 3 19 bis succinic acid potasium sodium salt||micrococcus luteus
+160,137,14 dehydroxy 11 12 didehydroandrographolide 3 19 bis succinic acid potasium sodium salt||staphylococcus caprae
+162,2,16p||acinetobacter baumannii
+162,101,16p||lysinibacillus sphaericus
+162,104,16p||morganella morganii
+163,134,16p ac||sphingomonas sp ibu 2
+164,120,17 deacetyl norgestimate||pseudomonas aeruginosa
+166,77,1 methanesulfonyl 4 methylbenzene||hafnia paralvei
+167,126,1 methyl 4 4 methylphenyl methyl disulfanyl methyl benzene||raoultella ornithinolytica
+167,168,1 methyl 4 4 methylphenyl methyl disulfanyl methyl benzene||vibrio cholerae
+169,62,2 3 4 dichlorophenyl sulfonyl 4 1h tetrazol 1 yl pyrimidine||enterobacter ludwigi
+171,111,2 2 2 azidoacetamido 5 fluorophenyl 2 oxo n prop 2 yn 1 yl acetamide||pantoea agglomerans
+172,170,2 2 2 azidoacetamido 5 methylphenyl 2 oxo n prop 2 yn 1 yl acetamide||vibrio parahaemolyticus
+173,24,2 2 2 azidoacetamido 5 nitrophenyl 2 oxo n prop 2 yn 1 yl acetamide||bacteroides fragilis
+174,33,2 2 2 azidoacetamido phenyl 2 oxo n prop 2 yn 1 yl acetamide||campylobacter jejuni
+174,52,2 2 2 azidoacetamido phenyl 2 oxo n prop 2 yn 1 yl acetamide||dengue virus type 2
+174,105,2 2 2 azidoacetamido phenyl 2 oxo n prop 2 yn 1 yl acetamide||mycobacterium avium
+174,114,2 2 2 azidoacetamido phenyl 2 oxo n prop 2 yn 1 yl acetamide||porphyromonas gingivalis
+174,133,2 2 2 azidoacetamido phenyl 2 oxo n prop 2 yn 1 yl acetamide||shigella flexneri
+175,24,2 2 2 chloroacetamido 5 fluorophenyl 2 oxo n prop 2 yn 1 yl acetamide||bacteroides fragilis
+175,37,2 2 2 chloroacetamido 5 fluorophenyl 2 oxo n prop 2 yn 1 yl acetamide||candida guiliermondi
+175,153,2 2 2 chloroacetamido 5 fluorophenyl 2 oxo n prop 2 yn 1 yl acetamide||streptococcus pneumoniae serotype 4
+176,32,2 2 2 chloroacetamido 5 methylphenyl 2 oxo n prop 2 yn 1 yl acetamide||burkholderia thailandensis
+176,34,2 2 2 chloroacetamido 5 methylphenyl 2 oxo n prop 2 yn 1 yl acetamide||candida albicans
+176,127,2 2 2 chloroacetamido 5 methylphenyl 2 oxo n prop 2 yn 1 yl acetamide||salmonella enterica
+176,144,2 2 2 chloroacetamido 5 methylphenyl 2 oxo n prop 2 yn 1 yl acetamide||staphylococcus saprophyticus
+177,142,2 2 2 chloroacetamido 5 nitrophenyl 2 oxo n prop 2 yn 1 yl acetamide||staphylococcus equorum
+178,78,2 2 2 chloroacetamido phenyl 2 oxo n prop 2 yn 1 yl acetamide||halomonas pacifica
+179,69,2 2 4 difluorophenyl 1 3 bis 1h 1 2 4 triazol 1 yl propan 2 yl 2e 3 phenylprop 2 enoate||eubacterium ramulus
+180,4,2 2 chloro 5 fluorophenyl 5 4 5 dibromo 1 methyl 1h pyrrol 2 yl 1 3 4 oxadiazole||acinetobacter oleiovorans
+180,152,2 2 chloro 5 fluorophenyl 5 4 5 dibromo 1 methyl 1h pyrrol 2 yl 1 3 4 oxadiazole||streptococcus pneumoniae
+180,159,2 2 chloro 5 fluorophenyl 5 4 5 dibromo 1 methyl 1h pyrrol 2 yl 1 3 4 oxadiazole||streptomyces gordonii
+181,71,2 2 thienylsulfonyl ethanethioamide||francisella novicida
+181,82,2 2 thienylsulfonyl ethanethioamide||hepatitis c virus
+183,37,2 4 5 dibromo 1 methyl 1h pyrrol 2 yl 5 2 4 dichlorophenyl 1 3 4 oxadiazole||candida guiliermondi
+183,38,2 4 5 dibromo 1 methyl 1h pyrrol 2 yl 5 2 4 dichlorophenyl 1 3 4 oxadiazole||candida krusei
+184,67,2 4 5 dibromo 1 methyl 1h pyrrol 2 yl 5 4 methoxyphenyl 1 3 4 oxadiazole||escherichia coli
+184,74,2 4 5 dibromo 1 methyl 1h pyrrol 2 yl 5 4 methoxyphenyl 1 3 4 oxadiazole||geobacillus kaustophilus
+185,22,2 4 5 dibromo 1 methyl 1h pyrrol 2yl 5 4 nitrophenyl 1 3 4 oxadiazole||bacteroides
+185,99,2 4 5 dibromo 1 methyl 1h pyrrol 2yl 5 4 nitrophenyl 1 3 4 oxadiazole||listeria monocytogenes
+185,141,2 4 5 dibromo 1 methyl 1h pyrrol 2yl 5 4 nitrophenyl 1 3 4 oxadiazole||staphylococcus epidermis
+186,7,2 4 5 dibromo 1 methyl 1h pyrrol 2 yl 5 ethylthio 1 3 4 oxadiazole||actinomyces oris
+186,37,2 4 5 dibromo 1 methyl 1h pyrrol 2 yl 5 ethylthio 1 3 4 oxadiazole||candida guiliermondi
+186,61,2 4 5 dibromo 1 methyl 1h pyrrol 2 yl 5 ethylthio 1 3 4 oxadiazole||enterobacter cloacae
+188,11,2 4 5 dibromo 1 methyl 1h pyrrol 2 yl 5 phenylthio 1 3 4 oxadiazole||aggregatibacter actinomycetemcomitans
+188,29,2 4 5 dibromo 1 methyl 1h pyrrol 2 yl 5 phenylthio 1 3 4 oxadiazole||burkholderia cepacia
+189,116,2 4 5 dibromo 1 methyl 1h pyrrol 2 yl 5 pyridin 4 yl 1 3 4 oxadiazole||proteus mirabilis
+189,124,2 4 5 dibromo 1 methyl 1h pyrrol 2 yl 5 pyridin 4 yl 1 3 4 oxadiazole||pseudomonas libaniensis
+190,4,2 4 5 dibromo 1 methyl 1h pyrrol 2 yl 5 phenyl 1 3 4 oxadiazole||acinetobacter oleiovorans
+191,16,2 4 5 dibromo 1 methyl 1h pyrrol 2 yl 5 styryl 1 3 4 oxadiazole||aspergillus niger
+192,69,2 4 bromophenyl n 2r 3r 4s 5s 6r 2 4 5 trihydroxy 6 hydroxymethyl tetrahydro 2h pyran 3 yl acetamide||eubacterium ramulus
+192,114,2 4 bromophenyl n 2r 3r 4s 5s 6r 2 4 5 trihydroxy 6 hydroxymethyl tetrahydro 2h pyran 3 yl acetamide||porphyromonas gingivalis
+193,106,2 4 chlorophenyl 5 4 5 dibromo 1 methyl 1h pyrrol 2 yl 1 3 4 oxadiazole||mycobacterium leprae
+194,45,2 4 chlorophenyl n 2r 3r 4s 5s 6r 2 4 5 trihydroxy 6 hydroxymethyl tetrahydro 2h pyran 3 yl acetamide||clostridium leptum
+194,134,2 4 chlorophenyl n 2r 3r 4s 5s 6r 2 4 5 trihydroxy 6 hydroxymethyl tetrahydro 2h pyran 3 yl acetamide||sphingomonas sp ibu 2
+195,65,2 4 fluorophenyl n 2r 3r 4s 5s 6r 2 4 5 trihydroxy 6 hydroxymethyl tetrahydro 2h pyran 3 yl acetamide||enterococcus faecium
+196,45,2 4 methoxyphenyl n 2r 3r 4s 5s 6r 2 4 5 trihydroxy 6 hydroxymethyl tetrahydro 2h pyran 3 yl acetamide||clostridium leptum
+196,82,2 4 methoxyphenyl n 2r 3r 4s 5s 6r 2 4 5 trihydroxy 6 hydroxymethyl tetrahydro 2h pyran 3 yl acetamide||hepatitis c virus
+196,149,2 4 methoxyphenyl n 2r 3r 4s 5s 6r 2 4 5 trihydroxy 6 hydroxymethyl tetrahydro 2h pyran 3 yl acetamide||streptococcus mutans
+196,153,2 4 methoxyphenyl n 2r 3r 4s 5s 6r 2 4 5 trihydroxy 6 hydroxymethyl tetrahydro 2h pyran 3 yl acetamide||streptococcus pneumoniae serotype 4
+197,8,2 4 methoxyphenyl n 3 2 4 methoxyphenyl ethyl imino 1 4 dihydro 2 quinox alinylidene ethanamine||actinoplanes missouriensis
+197,85,2 4 methoxyphenyl n 3 2 4 methoxyphenyl ethyl imino 1 4 dihydro 2 quinox alinylidene ethanamine||human herpesvirus 4
+197,128,2 4 methoxyphenyl n 3 2 4 methoxyphenyl ethyl imino 1 4 dihydro 2 quinox alinylidene ethanamine||salmonella typhi
+201,31,2 5h furanone||burkholderia pseudomallei
+201,135,2 5h furanone||staphylococcus aureus
+201,144,2 5h furanone||staphylococcus saprophyticus
+202,130,2 aminomethyl l phenylalanine||serratia liquefaciens
+203,109,2 hexylsulfonyl 4 1h 1 2 3 triazol 1 yl pyrimidine||neisseria gonorrhoeae
+204,16,2 trifluoromethyl d phenylalanine||aspergillus niger
+205,38,2 2 dipyridyl||candida krusei
+206,29,2 3 4 5 6 pentafluoro l phenylalanine||burkholderia cepacia
+207,139,2 3 dehydrosilybin||staphylococcus cohnii
+208,77,2 3 dihydroxybenzoic acid||hafnia paralvei
+208,172,2 3 dihydroxybenzoic acid||yersinia enterocolitica
+209,20,2 4 5 trifluorophenylalanine||bacillus licheniformis
+209,82,2 4 5 trifluorophenylalanine||hepatitis c virus
+209,122,2 4 5 trifluorophenylalanine||pseudomonas fluorescens
+209,156,2 4 5 trifluorophenylalanine||streptococcus sanguinis
+211,17,2 4 difluorophenylalanine||bacillus amyloliquefaciens
+212,76,2 4 dimethylphenylalanine||hafnia alvei
+212,162,2 4 dimethylphenylalanine||thermus thermophilus
+213,122,2 4 dinitro d phenylalanine||pseudomonas fluorescens
+214,60,2 5 bis 4 5 dibromo 1 methyl 1h pyrrol 2 yl 1 3 4 oxadiazole||enterobacter cancerogenus
+215,9,2 amino 3 2 nitrophenyl propanoic acid||aeromonas hydrophila
+215,126,2 amino 3 2 nitrophenyl propanoic acid||raoultella ornithinolytica
+215,166,2 amino 3 2 nitrophenyl propanoic acid||vibrio anguillarum
+217,154,2 amino 3 3 nitrophenyl propanoic acid||streptococcus pyogenes
+218,96,2 amino 3 4 methylbenzenesulfinyl propanoic acid||kocuria rhizophila
+218,117,2 amino 3 4 methylbenzenesulfinyl propanoic acid||proteus vulgaris
+218,161,2 amino 3 4 methylbenzenesulfinyl propanoic acid||streptomyces sp
+219,16,2 amino 3 prop 2 ene 1 sulfinyl propanoic acid||aspergillus niger
+219,54,2 amino 3 prop 2 ene 1 sulfinyl propanoic acid||dihydropteroate synthase type 1
+219,119,2 amino 3 prop 2 ene 1 sulfinyl propanoic acid||pseudoalteromonas sp
+219,166,2 amino 3 prop 2 ene 1 sulfinyl propanoic acid||vibrio anguillarum
+220,31,2 amino 3 propane 1 sulfinyl propanoic acid||burkholderia pseudomallei
+221,29,2 amino 4 chlorobenzoic acid||burkholderia cepacia
+221,67,2 amino 4 chlorobenzoic acid||escherichia coli
+221,140,2 amino 4 chlorobenzoic acid||staphylococcus epidermidis
+222,43,2 amino 5 methoxy 5 oxopentanoic acid||citrobacter freundii
+222,46,2 amino 5 methoxy 5 oxopentanoic acid||clostridium pasteurianum
+222,105,2 amino 5 methoxy 5 oxopentanoic acid||mycobacterium avium
+223,103,2 amino 6 chlorobenzoic acid||micrococcus luteus
+223,125,2 amino 6 chlorobenzoic acid||pseudomonas putida
+224,150,2 amino 6 fluorobenzoic acid||streptococcus oralis
+225,100,2 amino imidazole triazole conjugate||listeria monocytogenes serotype 4a
+226,53,2 benzyl 5 4 5 dibromo 1 methyl 1h pyrrol 2 yl 1 3 4 oxadiazole||desulfovibrio africanus
+228,81,2 bromodecanoic acid||hepatitis b virus f
+228,153,2 bromodecanoic acid||streptococcus pneumoniae serotype 4
+228,171,2 bromodecanoic acid||vibrio vulnificus
+229,58,2 bromohexanoic acid||enteric bacteria and other eubacteria
+229,172,2 bromohexanoic acid||yersinia enterocolitica
+230,43,2 bromooctanoic acid||citrobacter freundii
+231,58,2c 4||enteric bacteria and other eubacteria
+231,93,2c 4||klebsiella planticola
+233,32,2 chloro dl phenylalanine||burkholderia thailandensis
+233,36,2 chloro dl phenylalanine||candida glabrata
+233,100,2 chloro dl phenylalanine||listeria monocytogenes serotype 4a
+233,119,2 chloro dl phenylalanine||pseudoalteromonas sp
+234,6,2 cyano d phenylalanine||actinobacillus actinomycetemcomitans
+234,137,2 cyano d phenylalanine||staphylococcus caprae
+234,145,2 cyano d phenylalanine||stenotrophomonas maltophilia
+235,112,2 fluoro l phenylalanine||pichia anomala
+235,126,2 fluoro l phenylalanine||raoultella ornithinolytica
+236,37,2 geranyloxy 1 2 methylpropanoyl phloroglucinol||candida guiliermondi
+236,49,2 geranyloxy 1 2 methylpropanoyl phloroglucinol||corynebacterium ammoniagenes
+236,138,2 geranyloxy 1 2 methylpropanoyl phloroglucinol||staphylococcus chromogenes
+237,106,2 geranyloxy 4 6 dihydroxybenzophenone||mycobacterium leprae
+239,88,2 hydroxychalcone||human immunodeficiency virus 1
+239,129,2 hydroxychalcone||schistosoma
+239,154,2 hydroxychalcone||streptococcus pyogenes
+240,9,2 methoxy 4 propylphenol||aeromonas hydrophila
+240,119,2 methoxy 4 propylphenol||pseudoalteromonas sp
+240,139,2 methoxy 4 propylphenol||staphylococcus cohnii
+241,0,2 methoxy cinnamaldehyde||achromobacter sp
+241,151,2 methoxy cinnamaldehyde||streptococcus parasanguinis
+242,54,2 methoxy d phenylalanine||dihydropteroate synthase type 1
+242,164,2 methoxy d phenylalanine||trueperella pyogenes
+243,85,2 methoxyhydroquinone||human herpesvirus 4
+243,114,2 methoxyhydroquinone||porphyromonas gingivalis
+243,154,2 methoxyhydroquinone||streptococcus pyogenes
+244,57,2 nitro cinnamaldehyde||eikenella corrodens
+244,72,2 nitro cinnamaldehyde||fusarium solani
+244,132,2 nitro cinnamaldehyde||shewanella oneidensis
+244,146,2 nitro cinnamaldehyde||streptococcus epidermidis
+245,71,2 oxindole||francisella novicida
+245,110,2 oxindole||obesumbacterium proteus
+246,58,2 phenylethane 1 so thioperoxol||enteric bacteria and other eubacteria
+246,115,2 phenylethane 1 so thioperoxol||propionibacterium acnes
+246,147,2 phenylethane 1 so thioperoxol||streptococcus gordonii
+247,115,3 1 naphthyl d alanine||propionibacterium acnes
+247,146,3 1 naphthyl d alanine||streptococcus epidermidis
+247,155,3 1 naphthyl d alanine||streptococcus salivarius
+248,24,3 2 furyl d alanine||bacteroides fragilis
+248,109,3 2 furyl d alanine||neisseria gonorrhoeae
+248,149,3 2 furyl d alanine||streptococcus mutans
+249,123,3 2 furylmethyl 2 5 hydroxy 1h pyrazol 3 yl methyl sulfanyl 3 5 6 7 tetrahydro 4h cyclopenta 4 5 thieno 2 3 d pyrimidin 4 one||pseudomonas japonica
+250,52,3 2 naphthyl alanine||dengue virus type 2
+250,91,3 2 naphthyl alanine||influenza a virus
+251,21,3 2 naphthyl d alanine||bacillus subtilis
+251,71,3 2 naphthyl d alanine||francisella novicida
+251,165,3 2 naphthyl d alanine||varicella zoster virus
+252,35,3 2 pyridinyl alanine||candida dubliniensis
+253,91,3 2 thienyl alanine||influenza a virus
+253,115,3 2 thienyl alanine||propionibacterium acnes
+254,16,3 2 thienyl d alanine||aspergillus niger
+254,45,3 2 thienyl d alanine||clostridium leptum
+254,55,3 2 thienyl d alanine||edwardsiella tarda
+254,82,3 2 thienyl d alanine||hepatitis c virus
+255,36,3 3 fluorophenyl 5 3 ethoxy 4 hydroxybenzylidene 2 thioxothiazolidin 4 one||candida glabrata
+255,110,3 3 fluorophenyl 5 3 ethoxy 4 hydroxybenzylidene 2 thioxothiazolidin 4 one||obesumbacterium proteus
+256,24,3 3 pyridinyl alanine||bacteroides fragilis
+256,165,3 3 pyridinyl alanine||varicella zoster virus
+257,159,3 4 fluorophenyl 5 3 allyloxy 4 hydroxybenzylidene 2 thioxothiazolidin 4 one||streptomyces gordonii
+258,45,3 4 fluorophenyl 5 3 ethoxy 4 hydroxybenzylidene 2 thioxothiazolidin 4 one||clostridium leptum
+258,73,3 4 fluorophenyl 5 3 ethoxy 4 hydroxybenzylidene 2 thioxothiazolidin 4 one||gardnerella vaginalis
+259,88,3 4 pyridinyl alanine||human immunodeficiency virus 1
+259,167,3 4 pyridinyl alanine||vibrio campbellii
+260,137,3 aminomethyl d phenylalanine||staphylococcus caprae
+261,48,3 pyridin 3 yl 5 3 ethoxy 4 hydroxybenzylidene 2 thioxothiazolidin 4 one||coagulase negative staphylococci
+261,77,3 pyridin 3 yl 5 3 ethoxy 4 hydroxybenzylidene 2 thioxothiazolidin 4 one||hafnia paralvei
+263,6,3 3 dimethyl 13 1 2 3 4 tetrazolo 1 5 a quinolin 4 yl 2h 4h 13h indazolo 1 2 b phthalazine 1 6 11 trione||actinobacillus actinomycetemcomitans
+263,51,3 3 dimethyl 13 1 2 3 4 tetrazolo 1 5 a quinolin 4 yl 2h 4h 13h indazolo 1 2 b phthalazine 1 6 11 trione||cryptococcus neoformans
+265,19,3 3 dimethyl 13 8 methyl 1 2 3 4 tetrazolo 1 5 a quinolin 4 yl 1h 2h 3h 4h 6h 11h 13h indazolo 1 2 b phthalazine 1 6 11 trione||bacillus cereus
+265,126,3 3 dimethyl 13 8 methyl 1 2 3 4 tetrazolo 1 5 a quinolin 4 yl 1h 2h 3h 4h 6h 11h 13h indazolo 1 2 b phthalazine 1 6 11 trione||raoultella ornithinolytica
+266,57,3 3 dimethyl 13 9 methyl 1 2 3 4 tetrazolo 1 5 a quinolin 4 yl 1h 2h 3h 4h 6h 11h 13h indazolo 1 2 b phthalazine 1 6 11 trione||eikenella corrodens
+266,87,3 3 dimethyl 13 9 methyl 1 2 3 4 tetrazolo 1 5 a quinolin 4 yl 1h 2h 3h 4h 6h 11h 13h indazolo 1 2 b phthalazine 1 6 11 trione||human immunodeficiency virus
+267,4,3 3 diphenyl d alanine||acinetobacter oleiovorans
+269,34,3 4 dichloro 5 4 methylphenylsulfonyl 2 5h furanone||candida albicans
+269,39,3 4 dichloro 5 4 methylphenylsulfonyl 2 5h furanone||candida parapsilosis
+269,140,3 4 dichloro 5 4 methylphenylsulfonyl 2 5h furanone||staphylococcus epidermidis
+269,168,3 4 dichloro 5 4 methylphenylsulfonyl 2 5h furanone||vibrio cholerae
+270,18,3 4 dichloro cinnamaldehyde||bacillus anthracis
+272,72,3 4 dimethoxychalcone||fusarium solani
+272,92,3 4 dimethoxychalcone||influenza b virus
+272,100,3 4 dimethoxychalcone||listeria monocytogenes serotype 4a
+273,36,3 5 dibromotyrosined||candida glabrata
+274,46,3 5 difluoro dl phenylalanine||clostridium pasteurianum
+274,62,3 5 difluoro dl phenylalanine||enterobacter ludwigi
+275,43,3 5 diiodotyrosine||citrobacter freundii
+275,129,3 5 diiodotyrosine||schistosoma
+275,134,3 5 diiodotyrosine||sphingomonas sp ibu 2
+275,167,3 5 diiodotyrosine||vibrio campbellii
+276,51,3 5 dimethyl benzyl dodecyl beta maltoside||cryptococcus neoformans
+277,82,3 5 dimethylaniline||hepatitis c virus
+277,102,3 5 dimethylaniline||marinobacter hydrocarbonoclasticus
+277,149,3 5 dimethylaniline||streptococcus mutans
+278,70,3 prop 2 ene 1 sulfinyl sulfanyl prop 1 ene||firmicutes
+278,124,3 prop 2 ene 1 sulfinyl sulfanyl prop 1 ene||pseudomonas libaniensis
+280,126,3 2 1s 2r 4ar 8ar 1 2 4a 5 tetramethyl 1 2 3 4 4a 7 8 8a octahydronaphthalen 1 yl ethyl n 2 fluorophenyl 5 methylidene 2 5 dihydrofuran 2 amine||raoultella ornithinolytica
+280,170,3 2 1s 2r 4ar 8ar 1 2 4a 5 tetramethyl 1 2 3 4 4a 7 8 8a octahydronaphthalen 1 yl ethyl n 2 fluorophenyl 5 methylidene 2 5 dihydrofuran 2 amine||vibrio parahaemolyticus
+281,98,3 2 1s 2r 4ar 8ar 1 2 4a 5 tetramethyl 1 2 3 4 4a 7 8 8a octahydronaphthalen 1 yl ethyl n 3 fluorophenyl 5 methylidene 2 5 dihydrofuran 2 amine||listeria ivanovii
+283,9,3beta hydroxyolean 12 en 28 al 3 p coumarate||aeromonas hydrophila
+283,121,3beta hydroxyolean 12 en 28 al 3 p coumarate||pseudomonas chlororaphis
+283,139,3beta hydroxyolean 12 en 28 al 3 p coumarate||staphylococcus cohnii
+284,75,3 bromo 5 methoxy 4 4 methylphenylsulfanyl 2 5h furanone||haemophilus influenzae
+284,148,3 bromo 5 methoxy 4 4 methylphenylsulfanyl 2 5h furanone||streptococcus mitis
+284,162,3 bromo 5 methoxy 4 4 methylphenylsulfanyl 2 5h furanone||thermus thermophilus
+285,42,3 bromophenylalanine||chromobacterium violaceum
+285,81,3 bromophenylalanine||hepatitis b virus f
+286,12,3 carbamoylphenylalanine||amycolatopsis orientalis
+286,49,3 carbamoylphenylalanine||corynebacterium ammoniagenes
+286,76,3 carbamoylphenylalanine||hafnia alvei
+286,149,3 carbamoylphenylalanine||streptococcus mutans
+287,12,3 chloro 5 2 chloroethoxy 4 4 methylphenylsulfanyl 2 5h furanone||amycolatopsis orientalis
+287,22,3 chloro 5 2 chloroethoxy 4 4 methylphenylsulfanyl 2 5h furanone||bacteroides
+287,51,3 chloro 5 2 chloroethoxy 4 4 methylphenylsulfanyl 2 5h furanone||cryptococcus neoformans
+288,154,3 chloro 5 hydroxy 4 4 methylphenylsulfanyl 2 5h furanone||streptococcus pyogenes
+289,124,3 chloro 5 hydroxy 4 4 methylphenylsulfonyl 2 5h furanone||pseudomonas libaniensis
+290,69,3 chlorotyrosine||eubacterium ramulus
+291,96,3 fluoroaniline||kocuria rhizophila
+292,53,3 fluoro dl phenylalanine||desulfovibrio africanus
+292,156,3 fluoro dl phenylalanine||streptococcus sanguinis
+294,86,3 geranyl 1 2 methylpropanoyl phloroglucinol||human herpesvirus 5
+295,23,3 hexyl 4 bromo 5 methylene 2 5h furanone||bacteroides eggerthii
+295,41,3 hexyl 4 bromo 5 methylene 2 5h furanone||candida tropicalis
+296,5,3 hexyl 5 bromomethylene 2 5h furanone||acinetobacter sp
+297,15,3 hydroxychalcone||aspergillus fumigatus
+297,62,3 hydroxychalcone||enterobacter ludwigi
+298,88,3 hydroxyphenylalanine||human immunodeficiency virus 1
+299,51,3 hydroxytyrosine||cryptococcus neoformans
+299,105,3 hydroxytyrosine||mycobacterium avium
+300,16,3 indolylacetonitrile||aspergillus niger
+300,90,3 indolylacetonitrile||human respiratory syncytial virus b
+300,122,3 indolylacetonitrile||pseudomonas fluorescens
+301,51,3 iodotyrosine||cryptococcus neoformans
+302,13,3 methoxychalcone||aquifex aeolicus
+302,169,3 methoxychalcone||vibrio harveyi
+303,6,3 methoxy d phenylalanine||actinobacillus actinomycetemcomitans
+303,10,3 methoxy d phenylalanine||aeromonas sobria
+303,48,3 methoxy d phenylalanine||coagulase negative staphylococci
+303,65,3 methoxy d phenylalanine||enterococcus faecium
+305,50,3 nitro d tyrosine||cronobacter sakazakii
+305,146,3 nitro d tyrosine||streptococcus epidermidis
+306,125,3 nitrophenylalanine||pseudomonas putida
+307,91,3 oxo c6 hsl||influenza a virus
+307,139,3 oxo c6 hsl||staphylococcus cohnii
+308,121,3 oxo c8 hsl||pseudomonas chlororaphis
+309,3,3 tetra decanoyltetronic||acinetobacter nosocomialis
+310,23,3 tetradecanoylthiotetronic||bacteroides eggerthii
+311,115,4 alpha 5 alpha epoxy 10 alpha 14h 1 epi inuviscolide||propionibacterium acnes
+311,145,4 alpha 5 alpha epoxy 10 alpha 14h 1 epi inuviscolide||stenotrophomonas maltophilia
+313,57,4 2 methybutyryl 4h tomentosin||eikenella corrodens
+313,67,4 2 methybutyryl 4h tomentosin||escherichia coli
+314,4,4 5 4 5 dibromo 1 methyl 1h pyrrol 2 yl 1 3 4 oxadiazole 2 yl aniline||acinetobacter oleiovorans
+314,122,4 5 4 5 dibromo 1 methyl 1h pyrrol 2 yl 1 3 4 oxadiazole 2 yl aniline||pseudomonas fluorescens
+314,164,4 5 4 5 dibromo 1 methyl 1h pyrrol 2 yl 1 3 4 oxadiazole 2 yl aniline||trueperella pyogenes
+315,54,4 aminomethyl d phenylalanine||dihydropteroate synthase type 1
+315,140,4 aminomethyl d phenylalanine||staphylococcus epidermidis
+316,4,4 trifluoromethyl d phenylalanine||acinetobacter oleiovorans
+316,36,4 trifluoromethyl d phenylalanine||candida glabrata
+316,127,4 trifluoromethyl d phenylalanine||salmonella enterica
+317,18,4 5 dihydroxy 2 3 pentanedione||bacillus anthracis
+317,31,4 5 dihydroxy 2 3 pentanedione||burkholderia pseudomallei
+317,52,4 5 dihydroxy 2 3 pentanedione||dengue virus type 2
+318,145,4 acetamido d phenylalanine||stenotrophomonas maltophilia
+319,73,4 amino d phenylalanine||gardnerella vaginalis
+320,61,4 benzoylphenylalanine||enterobacter cloacae
+321,131,4 benzyl sulfonyl 5 hydroxy 3 chloro 2 5h furanone||serratia marcescens
+322,88,4 bromo 5 bromomethylene 3 1 2 propynyloxy butyl 2 5h furanone||human immunodeficiency virus 1
+322,99,4 bromo 5 bromomethylene 3 1 2 propynyloxy butyl 2 5h furanone||listeria monocytogenes
+322,120,4 bromo 5 bromomethylene 3 1 2 propynyloxy butyl 2 5h furanone||pseudomonas aeruginosa
+323,61,4 bromo 5 bromomethylene 3 1 2 2 2 azidoethoxy ethoxy ethoxy butyl 2 5h furanone||enterobacter cloacae
+323,147,4 bromo 5 bromomethylene 3 1 2 2 2 azidoethoxy ethoxy ethoxy butyl 2 5h furanone||streptococcus gordonii
+325,47,4 bromo 5 bromomethylene 3 1 bromobutyl 2 5h furanone||clostridium perfringens
+327,32,4 bromo 5 dibromomethylene 3 1 acetoxyoethyl 2 5h furanone||burkholderia thailandensis
+327,47,4 bromo 5 dibromomethylene 3 1 acetoxyoethyl 2 5h furanone||clostridium perfringens
+328,51,4 bromo 5 dibromomethylene 3 1 bromoethyl 2 5h furanone||cryptococcus neoformans
+328,57,4 bromo 5 dibromomethylene 3 1 bromoethyl 2 5h furanone||eikenella corrodens
+328,80,4 bromo 5 dibromomethylene 3 1 bromoethyl 2 5h furanone||hepatitis b virus d
+329,79,4 bromo 5 dibromomethylene 3 ethyl 2 5h furanone||helicobacter pylori
+329,106,4 bromo 5 dibromomethylene 3 ethyl 2 5h furanone||mycobacterium leprae
+329,137,4 bromo 5 dibromomethylene 3 ethyl 2 5h furanone||staphylococcus caprae
+329,155,4 bromo 5 dibromomethylene 3 ethyl 2 5h furanone||streptococcus salivarius
+330,57,4 bromoaniline||eikenella corrodens
+330,115,4 bromoaniline||propionibacterium acnes
+332,140,4 br phl||staphylococcus epidermidis
+333,163,4 chloro 2 fluoro dl phenylalanine||trichophyton mentagrophytes
+334,104,4 chloro 7 trifluoromethyl quinoline||morganella morganii
+334,110,4 chloro 7 trifluoromethyl quinoline||obesumbacterium proteus
+335,159,4 chloroaniline||streptomyces gordonii
+336,26,4 chlorochalcone||bacteroides vulgatus
+336,128,4 chlorochalcone||salmonella typhi
+337,35,4 chloroquinoline||candida dubliniensis
+337,141,4 chloroquinoline||staphylococcus epidermis
+339,12,4 dimethyl amino cinnamaldehyde||amycolatopsis orientalis
+339,20,4 dimethyl amino cinnamaldehyde||bacillus licheniformis
+339,65,4 dimethyl amino cinnamaldehyde||enterococcus faecium
+339,100,4 dimethyl amino cinnamaldehyde||listeria monocytogenes serotype 4a
+339,153,4 dimethyl amino cinnamaldehyde||streptococcus pneumoniae serotype 4
+340,50,4 ethylcatechol||cronobacter sakazakii
+340,133,4 ethylcatechol||shigella flexneri
+341,56,4 ethylguaiacol||eggerthella lenta
+342,14,4 fluoro s 4 5 dihydroxypentane 2 3 dione||arthrobacter sp
+343,16,4 fluoro 2 methyl d phenylalanine||aspergillus niger
+344,79,4 fluoro d phenylalanine||helicobacter pylori
+344,92,4 fluoro d phenylalanine||influenza b virus
+344,116,4 fluoro d phenylalanine||proteus mirabilis
+345,55,4 fluoroindole||edwardsiella tarda
+346,50,4h tomentosin||cronobacter sakazakii
+347,92,4 hydroxy benzoate||influenza b virus
+348,135,4 hydroxy coumarin||staphylococcus aureus
+348,168,4 hydroxy coumarin||vibrio cholerae
+349,80,4 hydroxy 2 5 dimethyl 3 2h furanone||hepatitis b virus d
+349,93,4 hydroxy 2 5 dimethyl 3 2h furanone||klebsiella planticola
+349,122,4 hydroxy 2 5 dimethyl 3 2h furanone||pseudomonas fluorescens
+350,101,4 hydroxychalcone||lysinibacillus sphaericus
+351,48,4 iodo d phenylalanine||coagulase negative staphylococci
+351,89,4 iodo d phenylalanine||human parainfluenza virus type 2
+351,98,4 iodo d phenylalanine||listeria ivanovii
+351,111,4 iodo d phenylalanine||pantoea agglomerans
+352,87,4 methanesulfonylaniline||human immunodeficiency virus
+352,126,4 methanesulfonylaniline||raoultella ornithinolytica
+352,144,4 methanesulfonylaniline||staphylococcus saprophyticus
+353,22,4 methoxycarbonylphenylboronic acid||bacteroides
+353,86,4 methoxycarbonylphenylboronic acid||human herpesvirus 5
+353,117,4 methoxycarbonylphenylboronic acid||proteus vulgaris
+353,152,4 methoxycarbonylphenylboronic acid||streptococcus pneumoniae
+354,140,4 methoxychalcone||staphylococcus epidermidis
+355,17,4 methoxy cinnamaldehyde||bacillus amyloliquefaciens
+355,59,4 methoxy cinnamaldehyde||enterobacter aerogenes
+356,39,4 methyl benzyl dodecyl beta maltoside||candida parapsilosis
+356,113,4 methyl benzyl dodecyl beta maltoside||plasmodium falciparum
+356,151,4 methyl benzyl dodecyl beta maltoside||streptococcus parasanguinis
+357,55,4 methylphenylalanine||edwardsiella tarda
+357,128,4 methylphenylalanine||salmonella typhi
+357,170,4 methylphenylalanine||vibrio parahaemolyticus
+358,150,4 nitro cinnamaldehyde||streptococcus oralis
+359,44,4 nitro d phenylalanine||clostridium bacilli
+359,93,4 nitro d phenylalanine||klebsiella planticola
+360,15,4 nitropyridine n oxide||aspergillus fumigatus
+360,102,4 nitropyridine n oxide||marinobacter hydrocarbonoclasticus
+360,109,4 nitropyridine n oxide||neisseria gonorrhoeae
+362,1,4 tertiary butyl benzyl decyl beta maltoside||achromobacter xylosoxidans
+363,172,4 tertiary butyl benzyl dodecyl beta maltoside||yersinia enterocolitica
+364,84,5 alpha epoxyalantolactone||human herpesvirus 3
+366,54,5 4 5 dibromo 1 methyl 1h pyrrol 2 yl 1 3 4 oxadiazole 2 thiol||dihydropteroate synthase type 1
+366,94,5 4 5 dibromo 1 methyl 1h pyrrol 2 yl 1 3 4 oxadiazole 2 thiol||klebsiella pneumoniae
+367,171,5 dibromomethylene 3 1 acetoxyethyl 2 5h furanone||vibrio vulnificus
+368,14,5 dibromomethylene 3 1 bromobutyl 2 5h furanone||arthrobacter sp
+368,172,5 dibromomethylene 3 1 bromobutyl 2 5h furanone||yersinia enterocolitica
+369,34,5 dibromomethylene 3 1 bromoethyl 2 5h furanone||candida albicans
+369,72,5 dibromomethylene 3 1 bromoethyl 2 5h furanone||fusarium solani
+369,148,5 dibromomethylene 3 1 bromoethyl 2 5h furanone||streptococcus mitis
+370,10,5 dibromomethylene 3 butyl 2 5h furanone||aeromonas sobria
+370,31,5 dibromomethylene 3 butyl 2 5h furanone||burkholderia pseudomallei
+370,54,5 dibromomethylene 3 butyl 2 5h furanone||dihydropteroate synthase type 1
+370,77,5 dibromomethylene 3 butyl 2 5h furanone||hafnia paralvei
+371,10,5 dibromomethylene 3 ethyl 2 5h furanone||aeromonas sobria
+371,106,5 dibromomethylene 3 ethyl 2 5h furanone||mycobacterium leprae
+372,100,5 dibromomethylene 3 hexyl 2 5h furanone||listeria monocytogenes serotype 4a
+372,108,5 dibromomethylene 3 hexyl 2 5h furanone||mycobacterium tuberculosis
+373,103,5 7 8 4 tetramethoxyflavone||micrococcus luteus
+373,108,5 7 8 4 tetramethoxyflavone||mycobacterium tuberculosis
+374,65,5 8 11 14 eicosatetraynoic acid||enterococcus faecium
+374,72,5 8 11 14 eicosatetraynoic acid||fusarium solani
+374,111,5 8 11 14 eicosatetraynoic acid||pantoea agglomerans
+375,34,5 bicyclic brominated furanones||candida albicans
+376,129,5 bromo 1 2 chloroacetyl indoline 2 3 dione||schistosoma
+377,21,5 bromoindole||bacillus subtilis
+377,107,5 bromoindole||mycobacterium smegmatis
+377,134,5 bromoindole||sphingomonas sp ibu 2
+378,105,5 bromomethylene 2 5h furanone||mycobacterium avium
+378,161,5 bromomethylene 2 5h furanone||streptomyces sp
+379,55,5 chloro 1 2 chloroacetyl indoline 2 3 dione||edwardsiella tarda
+380,14,5 chloroindole||arthrobacter sp
+380,68,5 chloroindole||escherichia coli o6 h1 strain cft073 atcc 700928 upec
+381,32,5 decyl 1 3 thiazolidine 2 4 dione||burkholderia thailandensis
+382,76,5 fluorocytosine||hafnia alvei
+382,80,5 fluorocytosine||hepatitis b virus d
+383,29,5 fluoroindole||burkholderia cepacia
+383,163,5 fluoroindole||trichophyton mentagrophytes
+384,34,5 fluorooxiindole||candida albicans
+385,28,5 fluorouracil||burkholderia cenocepacia
+386,78,5 hydroxy 4 4 methylphenyl sulfonyl 3 chloro 2 5h furanone||halomonas pacifica
+386,97,5 hydroxy 4 4 methylphenyl sulfonyl 3 chloro 2 5h furanone||lactobacillus fermenti
+386,146,5 hydroxy 4 4 methylphenyl sulfonyl 3 chloro 2 5h furanone||streptococcus epidermidis
+387,106,5 octyl 1 3 thiazolidine 2 4 dione||mycobacterium leprae
+387,109,5 octyl 1 3 thiazolidine 2 4 dione||neisseria gonorrhoeae
+388,97,6 4 chlorophenyl 1 3 dimethyl 5 3 4 methylphenyl 1 phenyl 1h pyrazol 4 yl 1h 2h 3h 4h 5h 6h pyrimido 4 5 d 1 3 diazine 2 4 dione||lactobacillus fermenti
+388,127,6 4 chlorophenyl 1 3 dimethyl 5 3 4 methylphenyl 1 phenyl 1h pyrazol 4 yl 1h 2h 3h 4h 5h 6h pyrimido 4 5 d 1 3 diazine 2 4 dione||salmonella enterica
+388,136,6 4 chlorophenyl 1 3 dimethyl 5 3 4 methylphenyl 1 phenyl 1h pyrazol 4 yl 1h 2h 3h 4h 5h 6h pyrimido 4 5 d 1 3 diazine 2 4 dione||staphylococcus capitis
+388,142,6 4 chlorophenyl 1 3 dimethyl 5 3 4 methylphenyl 1 phenyl 1h pyrazol 4 yl 1h 2h 3h 4h 5h 6h pyrimido 4 5 d 1 3 diazine 2 4 dione||staphylococcus equorum
+389,161,6 amino penicillinic acid||streptomyces sp
+390,60,6 aminoflavone||enterobacter cancerogenus
+390,132,6 aminoflavone||shewanella oneidensis
+390,164,6 aminoflavone||trueperella pyogenes
+390,165,6 aminoflavone||varicella zoster virus
+392,169,6 chloroindole||vibrio harveyi
+393,58,6 chlorooxindole||enteric bacteria and other eubacteria
+393,72,6 chlorooxindole||fusarium solani
+394,140,6 fluoroindole||staphylococcus epidermidis
+394,143,6 fluoroindole||staphylococcus haemolyticus
+395,75,6 gingerol||haemophilus influenzae
+396,66,6 hydroxyflavone||enterococcus gallinarum
+397,166,6 mo lf11 215||vibrio anguillarum
+397,167,6 mo lf11 215||vibrio campbellii
+398,73,6 mo lf11 227||gardnerella vaginalis
+398,74,6 mo lf11 227||geobacillus kaustophilus
+400,5,7 bicyclic brominated furanones||acinetobacter sp
+400,82,7 bicyclic brominated furanones||hepatitis c virus
+401,89,7 bromoindole||human parainfluenza virus type 2
+401,119,7 bromoindole||pseudoalteromonas sp
+401,126,7 bromoindole||raoultella ornithinolytica
+402,139,7 chloroindole||staphylococcus cohnii
+403,36,7 chloroquinolin 4 ol||candida glabrata
+404,69,7 fluoroindole||eubacterium ramulus
+406,24,7 formylindole||bacteroides fragilis
+406,135,7 formylindole||staphylococcus aureus
+406,147,7 formylindole||streptococcus gordonii
+411,96,7p ac||kocuria rhizophila
+411,160,7p ac||streptomyces rubiginosus
+412,54,8 fluoroquinoline||dihydropteroate synthase type 1
+412,72,8 fluoroquinoline||fusarium solani
+412,83,8 fluoroquinoline||human herpesvirus 1
+412,102,8 fluoroquinoline||marinobacter hydrocarbonoclasticus
+412,115,8 fluoroquinoline||propionibacterium acnes
+412,171,8 fluoroquinoline||vibrio vulnificus
+413,78,9 hydroxy 2 propyl 4h pyrido 1 2 a pyrimidin 4 one||halomonas pacifica
+414,87,a 3||human immunodeficiency virus
+414,139,a 3||staphylococcus cohnii
+414,160,a 3||streptomyces rubiginosus
+415,19,aap2||bacillus cereus
+416,12,abacavir||amycolatopsis orientalis
+416,22,abacavir||bacteroides
+416,32,abacavir||burkholderia thailandensis
+416,95,abacavir||klebsiella variicola
+417,93,aceroside viii||klebsiella planticola
+417,98,aceroside viii||listeria ivanovii
+417,108,aceroside viii||mycobacterium tuberculosis
+418,35,acetohydroxamic acid||candida dubliniensis
+418,60,acetohydroxamic acid||enterobacter cancerogenus
+418,62,acetohydroxamic acid||enterobacter ludwigi
+418,107,acetohydroxamic acid||mycobacterium smegmatis
+419,11,acetycholine||aggregatibacter actinomycetemcomitans
+420,12,aciclovir||amycolatopsis orientalis
+420,35,aciclovir||candida dubliniensis
+420,143,aciclovir||staphylococcus haemolyticus
+421,130,adamantane dodecyl beta maltoside||serratia liquefaciens
+422,21,adefovir dipivoxil||bacillus subtilis
+422,135,adefovir dipivoxil||staphylococcus aureus
+423,78,afp1||halomonas pacifica
+423,99,afp1||listeria monocytogenes
+425,57,albendazole||eikenella corrodens
+425,75,albendazole||haemophilus influenzae
+426,28,alexidine dihydrochloride||burkholderia cenocepacia
+427,100,allicin||listeria monocytogenes serotype 4a
+428,136,aloe vera gel||staphylococcus capitis
+429,65,aloe emodin||enterococcus faecium
+429,104,aloe emodin||morganella morganii
+429,137,aloe emodin||staphylococcus caprae
+429,171,aloe emodin||vibrio vulnificus
+430,15,alpha costic acid||aspergillus fumigatus
+430,19,alpha costic acid||bacillus cereus
+432,158,alpha humulene||streptococcus sobrinus
+433,63,alpha longipinene||enterobacteria phage t4
+434,30,alpha mangostin||burkholderia multivorans
+434,102,alpha mangostin||marinobacter hydrocarbonoclasticus
+435,71,alpha pinene||francisella novicida
+436,82,alpha tocopherol||hepatitis c virus
+436,83,alpha tocopherol||human herpesvirus 1
+437,53,amantadine||desulfovibrio africanus
+437,55,amantadine||edwardsiella tarda
+438,31,amikacin||burkholderia pseudomallei
+438,109,amikacin||neisseria gonorrhoeae
+438,120,amikacin||pseudomonas aeruginosa
+438,154,amikacin||streptococcus pyogenes
+438,170,amikacin||vibrio parahaemolyticus
+439,114,amikacin disulfate salt||porphyromonas gingivalis
+440,85,aminocyclopropane||human herpesvirus 4
+440,108,aminocyclopropane||mycobacterium tuberculosis
+441,45,aminosalicylic acid||clostridium leptum
+442,58,amlodipine||enteric bacteria and other eubacteria
+442,96,amlodipine||kocuria rhizophila
+443,50,amoxicillin||cronobacter sakazakii
+443,106,amoxicillin||mycobacterium leprae
+443,143,amoxicillin||staphylococcus haemolyticus
+444,2,amphotericin b||acinetobacter baumannii
+444,49,amphotericin b||corynebacterium ammoniagenes
+444,159,amphotericin b||streptomyces gordonii
+445,22,ampicillin||bacteroides
+447,122,anidulafungin||pseudomonas fluorescens
+448,6,aniline||actinobacillus actinomycetemcomitans
+448,30,aniline||burkholderia multivorans
+448,93,aniline||klebsiella planticola
+448,154,aniline||streptococcus pyogenes
+451,20,apigenin||bacillus licheniformis
+452,127,apramycin||salmonella enterica
+453,12,arbekacin||amycolatopsis orientalis
+453,23,arbekacin||bacteroides eggerthii
+454,30,asperdiol||burkholderia multivorans
+455,65,asperdiol acetate||enterococcus faecium
+456,10,aspirin||aeromonas sobria
+456,83,aspirin||human herpesvirus 1
+457,55,atazanavir||edwardsiella tarda
+457,106,atazanavir||mycobacterium leprae
+460,149,autoinducer 2||streptococcus mutans
+462,84,avibactam||human herpesvirus 3
+462,116,avibactam||proteus mirabilis
+462,141,avibactam||staphylococcus epidermis
+462,149,avibactam||streptococcus mutans
+462,158,avibactam||streptococcus sobrinus
+462,171,avibactam||vibrio vulnificus
+463,91,azidocillin||influenza a virus
+464,19,azithromycin||bacillus cereus
+464,37,azithromycin||candida guiliermondi
+465,12,azlocillin||amycolatopsis orientalis
+465,83,azlocillin||human herpesvirus 1
+466,35,aztreonam||candida dubliniensis
+466,145,aztreonam||stenotrophomonas maltophilia
+467,17,bac8c||bacillus amyloliquefaciens
+467,131,bac8c||serratia marcescens
+468,50,bacalin hydrate||cronobacter sakazakii
+470,59,bacitracin||enterobacter aerogenes
+470,129,bacitracin||schistosoma
+471,86,bactenecin||human herpesvirus 5
+472,12,baicalein||amycolatopsis orientalis
+472,71,baicalein||francisella novicida
+474,8,bedaquiline||actinoplanes missouriensis
+474,77,bedaquiline||hafnia paralvei
+474,144,bedaquiline||staphylococcus saprophyticus
+475,138,benzalacetone||staphylococcus chromogenes
+476,33,benzathine benzylpenicillin||campylobacter jejuni
+476,83,benzathine benzylpenicillin||human herpesvirus 1
+477,67,benzbromarone||escherichia coli
+477,153,benzbromarone||streptococcus pneumoniae serotype 4
+479,64,benzethonium chloride||enterococcus faecalis
+479,80,benzethonium chloride||hepatitis b virus d
+479,118,benzethonium chloride||providencia stuartii
+479,122,benzethonium chloride||pseudomonas fluorescens
+480,71,benzocaine||francisella novicida
+480,85,benzocaine||human herpesvirus 4
+482,40,benzoylperoxide||candida spp
+482,77,benzoylperoxide||hafnia paralvei
+482,153,benzoylperoxide||streptococcus pneumoniae serotype 4
+482,155,benzoylperoxide||streptococcus salivarius
+484,20,benzylpenicillin||bacillus licheniformis
+484,42,benzylpenicillin||chromobacterium violaceum
+484,59,benzylpenicillin||enterobacter aerogenes
+486,2,besifloxacin||acinetobacter baumannii
+486,24,besifloxacin||bacteroides fragilis
+486,71,besifloxacin||francisella novicida
+487,1,beta 6 20 g3k6||achromobacter xylosoxidans
+487,107,beta 6 20 g3k6||mycobacterium smegmatis
+487,146,beta 6 20 g3k6||streptococcus epidermidis
+488,159,beta caryophyllene||streptomyces gordonii
+489,28,beta defensin 1||burkholderia cenocepacia
+489,32,beta defensin 1||burkholderia thailandensis
+489,110,beta defensin 1||obesumbacterium proteus
+489,120,beta defensin 1||pseudomonas aeruginosa
+490,54,beta defensin 3||dihydropteroate synthase type 1
+490,107,beta defensin 3||mycobacterium smegmatis
+490,161,beta defensin 3||streptomyces sp
+492,44,beta sitosterol glucoside||clostridium bacilli
+492,138,beta sitosterol glucoside||staphylococcus chromogenes
+493,115,betulin||propionibacterium acnes
+493,132,betulin||shewanella oneidensis
+493,145,betulin||stenotrophomonas maltophilia
+493,159,betulin||streptomyces gordonii
+494,5,betulinic acid||acinetobacter sp
+494,75,betulinic acid||haemophilus influenzae
+494,150,betulinic acid||streptococcus oralis
+494,172,betulinic acid||yersinia enterocolitica
+495,45,bevirimat||clostridium leptum
+498,158,bis 4 methylphenyl methyl disulfide||streptococcus sobrinus
+499,100,bisedt rip||listeria monocytogenes serotype 4a
+500,20,bismuth oxide nanoparticle||bacillus licheniformis
+500,47,bismuth oxide nanoparticle||clostridium perfringens
+501,48,bis o acetyl 4 5 dihydroxy 2 3 pentanedione||coagulase negative staphylococci
+501,104,bis o acetyl 4 5 dihydroxy 2 3 pentanedione||morganella morganii
+501,135,bis o acetyl 4 5 dihydroxy 2 3 pentanedione||staphylococcus aureus
+502,75,bmap 18||haemophilus influenzae
+502,166,bmap 18||vibrio anguillarum
+503,4,bmap 27||acinetobacter oleiovorans
+503,107,bmap 27||mycobacterium smegmatis
+504,169,bmap 28||vibrio harveyi
+505,109,brecanavir||neisseria gonorrhoeae
+505,147,brecanavir||streptococcus gordonii
+508,35,bs 34||candida dubliniensis
+508,42,bs 34||chromobacterium violaceum
+508,47,bs 34||clostridium perfringens
+509,4,butane 1 4 diamine||acinetobacter oleiovorans
+509,11,butane 1 4 diamine||aggregatibacter actinomycetemcomitans
+509,25,butane 1 4 diamine||bacteroides uniformis
+509,45,butane 1 4 diamine||clostridium leptum
+509,93,butane 1 4 diamine||klebsiella planticola
+509,150,butane 1 4 diamine||streptococcus oralis
+510,149,butanol||streptococcus mutans
+511,27,butein||baker s yeast
+511,65,butein||enterococcus faecium
+511,83,butein||human herpesvirus 1
+511,88,butein||human immunodeficiency virus 1
+513,83,butoconazole||human herpesvirus 1
+515,11,butyl gallate||aggregatibacter actinomycetemcomitans
+516,136,c12hsl||staphylococcus capitis
+516,172,c12hsl||yersinia enterocolitica
+517,18,c16 33||bacillus anthracis
+517,104,c16 33||morganella morganii
+518,60,c16g2||enterobacter cancerogenus
+518,113,c16g2||plasmodium falciparum
+518,167,c16g2||vibrio campbellii
+519,72,c4 hsl||fusarium solani
+520,26,c6 hsl||bacteroides vulgatus
+520,74,c6 hsl||geobacillus kaustophilus
+520,86,c6 hsl||human herpesvirus 5
+520,129,c6 hsl||schistosoma
+520,150,c6 hsl||streptococcus oralis
+521,2,c8 hsl||acinetobacter baumannii
+522,93,cadmium ion||klebsiella planticola
+523,9,caffeic acid||aeromonas hydrophila
+523,46,caffeic acid||clostridium pasteurianum
+523,76,caffeic acid||hafnia alvei
+524,140,caffeine||staphylococcus epidermidis
+525,7,calanolide a||actinomyces oris
+525,13,calanolide a||aquifex aeolicus
+525,80,calanolide a||hepatitis b virus d
+525,149,calanolide a||streptococcus mutans
+526,15,calcium chloride||aspergillus fumigatus
+526,33,calcium chloride||campylobacter jejuni
+526,58,calcium chloride||enteric bacteria and other eubacteria
+527,86,cama||human herpesvirus 5
+527,147,cama||streptococcus gordonii
+528,131,camphene||serratia marcescens
+530,15,carabrol||aspergillus fumigatus
+530,22,carabrol||bacteroides
+530,90,carabrol||human respiratory syncytial virus b
+530,101,carabrol||lysinibacillus sphaericus
+531,36,carabrone||candida glabrata
+531,164,carabrone||trueperella pyogenes
+532,41,carbonyl cyanide m chlorophenylhydrazone||candida tropicalis
+532,84,carbonyl cyanide m chlorophenylhydrazone||human herpesvirus 3
+533,22,carboxymethyl chitosan||bacteroides
+534,22,carminic acid||bacteroides
+535,44,carnitine hydrochloride||clostridium bacilli
+536,54,carolacton||dihydropteroate synthase type 1
+536,136,carolacton||staphylococcus capitis
+537,89,carvacrol||human parainfluenza virus type 2
+538,160,caspofungin||streptomyces rubiginosus
+539,66,cat age rk1||enterococcus gallinarum
+539,106,cat age rk1||mycobacterium leprae
+540,113,cat age rk2||plasmodium falciparum
+541,11,catechin||aggregatibacter actinomycetemcomitans
+541,36,catechin||candida glabrata
+541,56,catechin||eggerthella lenta
+543,70,cathelicidin||firmicutes
+544,164,cecropin 1 7 melittin a 2 9 amide||trueperella pyogenes
+545,121,cecropin b||pseudomonas chlororaphis
+546,63,cefacetrile||enterobacteria phage t4
+547,84,cefaclor||human herpesvirus 3
+547,153,cefaclor||streptococcus pneumoniae serotype 4
+548,17,cefadroxil||bacillus amyloliquefaciens
+548,80,cefadroxil||hepatitis b virus d
+548,96,cefadroxil||kocuria rhizophila
+548,99,cefadroxil||listeria monocytogenes
+550,6,cefalotin||actinobacillus actinomycetemcomitans
+550,84,cefalotin||human herpesvirus 3
+552,34,cefapirin||candida albicans
+552,49,cefapirin||corynebacterium ammoniagenes
+552,58,cefapirin||enteric bacteria and other eubacteria
+553,33,cefazolin||campylobacter jejuni
+553,56,cefazolin||eggerthella lenta
+554,58,cefditoren||enteric bacteria and other eubacteria
+554,103,cefditoren||micrococcus luteus
+554,124,cefditoren||pseudomonas libaniensis
+556,48,cefixime||coagulase negative staphylococci
+556,72,cefixime||fusarium solani
+556,127,cefixime||salmonella enterica
+557,92,cefmenoxime||influenza b virus
+557,150,cefmenoxime||streptococcus oralis
+558,106,cefmetazole||mycobacterium leprae
+558,125,cefmetazole||pseudomonas putida
+559,11,cefonicid||aggregatibacter actinomycetemcomitans
+559,78,cefonicid||halomonas pacifica
+559,149,cefonicid||streptococcus mutans
+560,17,cefoperazone||bacillus amyloliquefaciens
+562,27,cefotaxime||baker s yeast
+562,125,cefotaxime||pseudomonas putida
+563,110,cefotetan||obesumbacterium proteus
+565,66,cefoxitin||enterococcus gallinarum
+566,18,cefpiramide||bacillus anthracis
+566,140,cefpiramide||staphylococcus epidermidis
+567,42,cefpodoxime||chromobacterium violaceum
+567,97,cefpodoxime||lactobacillus fermenti
+568,145,cefprozil||stenotrophomonas maltophilia
+569,38,ceftazidime||candida krusei
+569,81,ceftazidime||hepatitis b virus f
+569,127,ceftazidime||salmonella enterica
+570,63,ceftazidime hydrate||enterobacteria phage t4
+570,109,ceftazidime hydrate||neisseria gonorrhoeae
+572,118,ceftobiprole||providencia stuartii
+573,50,ceftriaxone||cronobacter sakazakii
+574,78,cefuroxime||halomonas pacifica
+574,80,cefuroxime||hepatitis b virus d
+574,110,cefuroxime||obesumbacterium proteus
+576,93,cephaloglycin||klebsiella planticola
+577,25,cerulenin||bacteroides uniformis
+577,105,cerulenin||mycobacterium avium
+577,147,cerulenin||streptococcus gordonii
+578,14,cgp 37157||arthrobacter sp
+579,47,ch dhvar5 ads||clostridium perfringens
+579,69,ch dhvar5 ads||eubacterium ramulus
+580,67,ch_gg_nt dhvar5||escherichia coli
+581,9,chelerythrine||aeromonas hydrophila
+581,51,chelerythrine||cryptococcus neoformans
+581,92,chelerythrine||influenza b virus
+581,149,chelerythrine||streptococcus mutans
+583,9,chloramphenicol||aeromonas hydrophila
+584,11,chlorhexidine||aggregatibacter actinomycetemcomitans
+584,106,chlorhexidine||mycobacterium leprae
+584,110,chlorhexidine||obesumbacterium proteus
+585,113,chlorhexidine acetate||plasmodium falciparum
+585,141,chlorhexidine acetate||staphylococcus epidermis
+586,160,chloroxine||streptomyces rubiginosus
+587,36,chlorpromazine||candida glabrata
+588,20,chromate||bacillus licheniformis
+588,31,chromate||burkholderia pseudomallei
+588,66,chromate||enterococcus gallinarum
+588,113,chromate||plasmodium falciparum
+588,130,chromate||serratia liquefaciens
+590,29,chrysophanol||burkholderia cepacia
+590,155,chrysophanol||streptococcus salivarius
+591,89,chrysophsin 1||human parainfluenza virus type 2
+591,100,chrysophsin 1||listeria monocytogenes serotype 4a
+592,9,ciclopirox ethanolamine||aeromonas hydrophila
+592,38,ciclopirox ethanolamine||candida krusei
+592,145,ciclopirox ethanolamine||stenotrophomonas maltophilia
+593,7,cidofovir||actinomyces oris
+595,72,cinnamic acid||fusarium solani
+595,98,cinnamic acid||listeria ivanovii
+596,28,cinnamon oil||burkholderia cenocepacia
+597,26,cinoxacin||bacteroides vulgatus
+598,77,ciprofloxacin||hafnia paralvei
+598,152,ciprofloxacin||streptococcus pneumoniae
+598,163,ciprofloxacin||trichophyton mentagrophytes
+599,32,ciprofloxacin lactate||burkholderia thailandensis
+599,65,ciprofloxacin lactate||enterococcus faecium
+601,119,cis 4 hydroxy l proline||pseudoalteromonas sp
+602,42,cis stillbene||chromobacterium violaceum
+602,88,cis stillbene||human immunodeficiency virus 1
+603,46,citral||clostridium pasteurianum
+604,26,citropin 1 1||bacteroides vulgatus
+604,76,citropin 1 1||hafnia alvei
+605,71,clarithromycin||francisella novicida
+605,75,clarithromycin||haemophilus influenzae
+605,147,clarithromycin||streptococcus gordonii
+605,161,clarithromycin||streptomyces sp
+606,90,clary sage||human respiratory syncytial virus b
+607,30,clary sage oil||burkholderia multivorans
+607,158,clary sage oil||streptococcus sobrinus
+608,143,clavulanate||staphylococcus haemolyticus
+609,25,clindamycin||bacteroides uniformis
+609,35,clindamycin||candida dubliniensis
+609,139,clindamycin||staphylococcus cohnii
+610,22,clioquinol||bacteroides
+610,122,clioquinol||pseudomonas fluorescens
+611,80,clofazimine||hepatitis b virus d
+611,124,clofazimine||pseudomonas libaniensis
+611,161,clofazimine||streptomyces sp
+612,145,clomocycline||stenotrophomonas maltophilia
+613,83,clotrimazole||human herpesvirus 1
+613,106,clotrimazole||mycobacterium leprae
+615,11,cloxacillin||aggregatibacter actinomycetemcomitans
+616,121,clozapine||pseudomonas chlororaphis
+616,125,clozapine||pseudomonas putida
+617,6,cobalt ion||actinobacillus actinomycetemcomitans
+617,56,cobalt ion||eggerthella lenta
+617,133,cobalt ion||shigella flexneri
+617,167,cobalt ion||vibrio campbellii
+618,21,coladonin||bacillus subtilis
+618,66,coladonin||enterococcus gallinarum
+618,118,coladonin||providencia stuartii
+618,124,coladonin||pseudomonas libaniensis
+618,160,coladonin||streptomyces rubiginosus
+619,105,colistin||mycobacterium avium
+619,124,colistin||pseudomonas libaniensis
+619,159,colistin||streptomyces gordonii
+620,25,colistin sodium methanesulfonate||bacteroides uniformis
+620,34,colistin sodium methanesulfonate||candida albicans
+620,49,colistin sodium methanesulfonate||corynebacterium ammoniagenes
+620,58,colistin sodium methanesulfonate||enteric bacteria and other eubacteria
+621,27,colostrum hexasaccharide||baker s yeast
+621,69,colostrum hexasaccharide||eubacterium ramulus
+621,158,colostrum hexasaccharide||streptococcus sobrinus
+622,127,competence stimulating peptide||salmonella enterica
+623,112,copper sulfate||pichia anomala
+623,160,copper sulfate||streptomyces rubiginosus
+625,3,coumarin||acinetobacter nosocomialis
+625,4,coumarin||acinetobacter oleiovorans
+625,68,coumarin||escherichia coli o6 h1 strain cft073 atcc 700928 upec
+626,1,coumarin 3 carboxylic acid||achromobacter xylosoxidans
+626,14,coumarin 3 carboxylic acid||arthrobacter sp
+626,81,coumarin 3 carboxylic acid||hepatitis b virus f
+626,118,coumarin 3 carboxylic acid||providencia stuartii
+626,128,coumarin 3 carboxylic acid||salmonella typhi
+627,40,cov gk7 nh2||candida spp
+629,48,cramp||coagulase negative staphylococci
+629,155,cramp||streptococcus salivarius
+630,157,crocin||streptococcus sanguis
+632,24,csp c16||bacteroides fragilis
+632,161,csp c16||streptomyces sp
+633,85,curcumin||human herpesvirus 4
+633,92,curcumin||influenza b virus
+634,106,cwr11||mycobacterium leprae
+634,172,cwr11||yersinia enterocolitica
+635,64,cyanidin||enterococcus faecalis
+635,72,cyanidin||fusarium solani
+635,119,cyanidin||pseudoalteromonas sp
+636,54,cyclacillin||dihydropteroate synthase type 1
+636,137,cyclacillin||staphylococcus caprae
+637,75,cyclo trp ser||haemophilus influenzae
+637,134,cyclo trp ser||sphingomonas sp ibu 2
+638,99,cyclobutanamine||listeria monocytogenes
+638,152,cyclobutanamine||streptococcus pneumoniae
+640,145,cycloserine||stenotrophomonas maltophilia
+641,35,cynarin||candida dubliniensis
+642,23,d l k6l9||bacteroides eggerthii
+642,78,d l k6l9||halomonas pacifica
+643,89,d l aspartate||human parainfluenza virus type 2
+643,111,d l aspartate||pantoea agglomerans
+644,31,d 2 aminoadipic acid||burkholderia pseudomallei
+644,95,d 2 aminoadipic acid||klebsiella variicola
+644,142,d 2 aminoadipic acid||staphylococcus equorum
+646,51,daclatasvir||cryptococcus neoformans
+647,33,daidzein||campylobacter jejuni
+647,129,daidzein||schistosoma
+648,75,d alanine||haemophilus influenzae
+648,100,d alanine||listeria monocytogenes serotype 4a
+649,76,dalbavancin||hafnia alvei
+649,95,dalbavancin||klebsiella variicola
+649,98,dalbavancin||listeria ivanovii
+649,129,dalbavancin||schistosoma
+651,8,danthron||actinoplanes missouriensis
+651,47,danthron||clostridium perfringens
+651,50,danthron||cronobacter sakazakii
+652,15,dapsone||aspergillus fumigatus
+652,56,dapsone||eggerthella lenta
+652,74,dapsone||geobacillus kaustophilus
+652,91,dapsone||influenza a virus
+652,134,dapsone||sphingomonas sp ibu 2
+653,89,daptomycin||human parainfluenza virus type 2
+654,39,darunavir||candida parapsilosis
+654,137,darunavir||staphylococcus caprae
+655,46,dasamp1||clostridium pasteurianum
+655,52,dasamp1||dengue virus type 2
+655,85,dasamp1||human herpesvirus 4
+655,99,dasamp1||listeria monocytogenes
+655,104,dasamp1||morganella morganii
+657,1,d aspartate||achromobacter xylosoxidans
+657,23,d aspartate||bacteroides eggerthii
+657,74,d aspartate||geobacillus kaustophilus
+657,90,d aspartate||human respiratory syncytial virus b
+658,4,d aspartic acid||acinetobacter oleiovorans
+658,34,d aspartic acid||candida albicans
+658,123,d aspartic acid||pseudomonas japonica
+658,155,d aspartic acid||streptococcus salivarius
+659,36,d citrulline||candida glabrata
+659,114,d citrulline||porphyromonas gingivalis
+659,145,d citrulline||stenotrophomonas maltophilia
+660,9,d cystine||aeromonas hydrophila
+660,89,d cystine||human parainfluenza virus type 2
+660,122,d cystine||pseudomonas fluorescens
+661,2,dd13||acinetobacter baumannii
+661,74,dd13||geobacillus kaustophilus
+661,102,dd13||marinobacter hydrocarbonoclasticus
+661,118,dd13||providencia stuartii
+661,143,dd13||staphylococcus haemolyticus
+662,28,decanediol||burkholderia cenocepacia
+662,56,decanediol||eggerthella lenta
+663,6,decyl beta maltoside||actinobacillus actinomycetemcomitans
+663,69,decyl beta maltoside||eubacterium ramulus
+666,14,demeclocycline||arthrobacter sp
+667,71,den sb056||francisella novicida
+668,40,den sb056 1||candida spp
+668,43,den sb056 1||citrobacter freundii
+670,40,desipramine||candida spp
+671,50,dezocine||cronobacter sakazakii
+672,28,df17 6k||burkholderia cenocepacia
+672,148,df17 6k||streptococcus mitis
+673,102,df21 10k||marinobacter hydrocarbonoclasticus
+673,144,df21 10k||staphylococcus saprophyticus
+673,149,df21 10k||streptococcus mutans
+674,14,d galactose cluster||arthrobacter sp
+674,40,d galactose cluster||candida spp
+675,153,d glutamine||streptococcus pneumoniae serotype 4
+676,36,d histidine||candida glabrata
+676,87,d histidine||human immunodeficiency virus
+676,147,d histidine||streptococcus gordonii
+677,7,diazepam||actinomyces oris
+677,96,diazepam||kocuria rhizophila
+678,8,dibenzyl disulphide||actinoplanes missouriensis
+678,19,dibenzyl disulphide||bacillus cereus
+678,123,dibenzyl disulphide||pseudomonas japonica
+678,172,dibenzyl disulphide||yersinia enterocolitica
+679,60,dibenzyl sulphide||enterobacter cancerogenus
+681,34,dicinnamyl||candida albicans
+682,18,diclofenac sodium||bacillus anthracis
+682,34,diclofenac sodium||candida albicans
+682,110,diclofenac sodium||obesumbacterium proteus
+683,61,dicloxacillin||enterobacter cloacae
+683,132,dicloxacillin||shewanella oneidensis
+684,70,dicyclohexylamine||firmicutes
+685,101,didanosine||lysinibacillus sphaericus
+687,1,dihydroxybenzofuran||achromobacter xylosoxidans
+688,22,dihydroxybenzoic acid 2 3 dhba||bacteroides
+688,40,dihydroxybenzoic acid 2 3 dhba||candida spp
+688,61,dihydroxybenzoic acid 2 3 dhba||enterobacter cloacae
+688,131,dihydroxybenzoic acid 2 3 dhba||serratia marcescens
+689,152,dihydroxybenzoic acid 2 4 dhba||streptococcus pneumoniae
+690,64,dihydroxybenzoic acid 3 4 dhba||enterococcus faecalis
+690,169,dihydroxybenzoic acid 3 4 dhba||vibrio harveyi
+691,22,di mb lf11 215||bacteroides
+692,3,di mb lf11 322||acinetobacter nosocomialis
+692,133,di mb lf11 322||shigella flexneri
+693,72,dimethyl sulfoxide||fusarium solani
+693,75,dimethyl sulfoxide||haemophilus influenzae
+694,6,diphenyl diselenide||actinobacillus actinomycetemcomitans
+694,38,diphenyl diselenide||candida krusei
+694,114,diphenyl diselenide||porphyromonas gingivalis
+694,131,diphenyl diselenide||serratia marcescens
+696,118,diphenyl methane||providencia stuartii
+696,126,diphenyl methane||raoultella ornithinolytica
+697,54,dirithromycin||dihydropteroate synthase type 1
+697,128,dirithromycin||salmonella typhi
+698,169,dispersinb ksl w wound gel||vibrio harveyi
+699,71,diterpene phytol||francisella novicida
+700,24,djenkolic acid||bacteroides fragilis
+701,89,djk5||human parainfluenza virus type 2
+701,137,djk5||staphylococcus caprae
+702,62,djk6||enterobacter ludwigi
+703,33,d leucine||campylobacter jejuni
+704,79,d ll 37||helicobacter pylori
+705,43,d methionine||citrobacter freundii
+706,84,dodecyl beta maltoside||human herpesvirus 3
+706,111,dodecyl beta maltoside||pantoea agglomerans
+707,53,dolutegravir||desulfovibrio africanus
+708,5,doripenem||acinetobacter sp
+708,26,doripenem||bacteroides vulgatus
+709,42,doxycycline||chromobacterium violaceum
+709,48,doxycycline||coagulase negative staphylococci
+710,84,d phenylalanine||human herpesvirus 3
+710,102,d phenylalanine||marinobacter hydrocarbonoclasticus
+710,164,d phenylalanine||trueperella pyogenes
+710,170,d phenylalanine||vibrio parahaemolyticus
+711,53,d proline||desulfovibrio africanus
+711,63,d proline||enterobacteria phage t4
+712,19,d tert leucine||bacillus cereus
+712,112,d tert leucine||pichia anomala
+712,122,d tert leucine||pseudomonas fluorescens
+712,165,d tert leucine||varicella zoster virus
+713,60,d tryptophan||enterobacter cancerogenus
+713,96,d tryptophan||kocuria rhizophila
+713,116,d tryptophan||proteus mirabilis
+713,158,d tryptophan||streptococcus sobrinus
+713,171,d tryptophan||vibrio vulnificus
+714,25,d tyrosine||bacteroides uniformis
+715,18,econazole||bacillus anthracis
+715,90,econazole||human respiratory syncytial virus b
+715,134,econazole||sphingomonas sp ibu 2
+716,47,econazole nitrate||clostridium perfringens
+717,47,efavirenz||clostridium perfringens
+717,71,efavirenz||francisella novicida
+718,45,elemental silver||clostridium leptum
+718,88,elemental silver||human immunodeficiency virus 1
+719,6,ellagic acid||actinobacillus actinomycetemcomitans
+719,32,ellagic acid||burkholderia thailandensis
+719,33,ellagic acid||campylobacter jejuni
+720,93,elliptophenone a||klebsiella planticola
+720,136,elliptophenone a||staphylococcus capitis
+721,47,emodin||clostridium perfringens
+721,50,emodin||cronobacter sakazakii
+721,98,emodin||listeria ivanovii
+723,26,enalapril||bacteroides vulgatus
+723,99,enalapril||listeria monocytogenes
+723,161,enalapril||streptomyces sp
+724,18,enfuvirtide||bacillus anthracis
+724,30,enfuvirtide||burkholderia multivorans
+724,115,enfuvirtide||propionibacterium acnes
+725,123,enoxacin||pseudomonas japonica
+726,5,ephedrine||acinetobacter sp
+726,12,ephedrine||amycolatopsis orientalis
+726,111,ephedrine||pantoea agglomerans
+727,35,epicatechin||candida dubliniensis
+727,98,epicatechin||listeria ivanovii
+728,153,epicatechin gallate||streptococcus pneumoniae serotype 4
+729,15,epicatechin 3 gallate||aspergillus fumigatus
+729,136,epicatechin 3 gallate||staphylococcus capitis
+729,170,epicatechin 3 gallate||vibrio parahaemolyticus
+730,63,epigallocatechin||enterobacteria phage t4
+730,118,epigallocatechin||providencia stuartii
+731,4,epigallocatechin gallate||acinetobacter oleiovorans
+732,39,epsilon polylysine||candida parapsilosis
+734,61,ertapenem||enterobacter cloacae
+734,152,ertapenem||streptococcus pneumoniae
+735,136,erythritol||staphylococcus capitis
+736,129,erythromycin||schistosoma
+736,140,erythromycin||staphylococcus epidermidis
+738,99,esculetin||listeria monocytogenes
+738,103,esculetin||micrococcus luteus
+738,104,esculetin||morganella morganii
+739,118,esculin||providencia stuartii
+739,164,esculin||trueperella pyogenes
+740,170,esculin hydrate||vibrio parahaemolyticus
+741,99,esomeprazole||listeria monocytogenes
+741,130,esomeprazole||serratia liquefaciens
+742,10,ethambutol||aeromonas sobria
+742,143,ethambutol||staphylococcus haemolyticus
+743,7,ethane 1 2 diamine||actinomyces oris
+744,143,ethyl acetate||staphylococcus haemolyticus
+744,172,ethyl acetate||yersinia enterocolitica
+745,6,ethyl gallate||actinobacillus actinomycetemcomitans
+745,38,ethyl gallate||candida krusei
+745,50,ethyl gallate||cronobacter sakazakii
+746,116,ethylene glycol tetraacetic acid||proteus mirabilis
+746,124,ethylene glycol tetraacetic acid||pseudomonas libaniensis
+747,2,ethylenediametetraacetic acid||acinetobacter baumannii
+747,4,ethylenediametetraacetic acid||acinetobacter oleiovorans
+747,94,ethylenediametetraacetic acid||klebsiella pneumoniae
+747,96,ethylenediametetraacetic acid||kocuria rhizophila
+747,126,ethylenediametetraacetic acid||raoultella ornithinolytica
+747,143,ethylenediametetraacetic acid||staphylococcus haemolyticus
+748,22,eucarobustol e||bacteroides
+748,63,eucarobustol e||enterobacteria phage t4
+748,83,eucarobustol e||human herpesvirus 1
+748,140,eucarobustol e||staphylococcus epidermidis
+750,20,evodiamine||bacillus licheniformis
+751,43,f2 5 12w||citrobacter freundii
+751,46,f2 5 12w||clostridium pasteurianum
+751,107,f2 5 12w||mycobacterium smegmatis
+751,121,f2 5 12w||pseudomonas chlororaphis
+751,169,f2 5 12w||vibrio harveyi
+752,13,farnesol||aquifex aeolicus
+752,52,farnesol||dengue virus type 2
+753,0,faropenem medoxomil||achromobacter sp
+753,39,faropenem medoxomil||candida parapsilosis
+754,87,fenclonine||human immunodeficiency virus
+755,99,ferric chloride||listeria monocytogenes
+755,143,ferric chloride||staphylococcus haemolyticus
+757,151,ferulic acid||streptococcus parasanguinis
+758,37,fk506||candida guiliermondi
+758,50,fk506||cronobacter sakazakii
+758,83,fk506||human herpesvirus 1
+759,159,flavone||streptomyces gordonii
+760,10,flavonoids 3||aeromonas sobria
+760,159,flavonoids 3||streptomyces gordonii
+761,21,flavonoids 7||bacillus subtilis
+761,80,flavonoids 7||hepatitis b virus d
+761,107,flavonoids 7||mycobacterium smegmatis
+762,92,fleroxacin||influenza b virus
+762,158,fleroxacin||streptococcus sobrinus
+763,108,floxacillin||mycobacterium tuberculosis
+763,171,floxacillin||vibrio vulnificus
+764,94,flucloxacillin||klebsiella pneumoniae
+764,100,flucloxacillin||listeria monocytogenes serotype 4a
+764,116,flucloxacillin||proteus mirabilis
+765,3,fluconazole||acinetobacter nosocomialis
+765,66,fluconazole||enterococcus gallinarum
+766,141,fluperlapine||staphylococcus epidermis
+767,26,fluspiriline||bacteroides vulgatus
+769,7,fosaphenytoin||actinomyces oris
+769,56,fosaphenytoin||eggerthella lenta
+770,37,fosfomycin||candida guiliermondi
+770,129,fosfomycin||schistosoma
+771,23,framycetin||bacteroides eggerthii
+771,125,framycetin||pseudomonas putida
+772,13,fraxin||aquifex aeolicus
+772,21,fraxin||bacillus subtilis
+772,63,fraxin||enterobacteria phage t4
+772,82,fraxin||hepatitis c virus
+772,138,fraxin||staphylococcus chromogenes
+772,165,fraxin||varicella zoster virus
+774,66,furanone||enterococcus gallinarum
+775,99,furanone 56||listeria monocytogenes
+776,40,furanone c 30||candida spp
+776,96,furanone c 30||kocuria rhizophila
+777,9,furanone f202||aeromonas hydrophila
+777,28,furanone f202||burkholderia cenocepacia
+777,154,furanone f202||streptococcus pyogenes
+778,11,furanone 2||aggregatibacter actinomycetemcomitans
+778,121,furanone 2||pseudomonas chlororaphis
+778,133,furanone 2||shigella flexneri
+779,25,furanone 3||bacteroides uniformis
+779,38,furanone 3||candida krusei
+779,107,furanone 3||mycobacterium smegmatis
+779,119,furanone 3||pseudoalteromonas sp
+780,80,furanone 5||hepatitis b virus d
+781,44,furanone 6||clostridium bacilli
+781,87,furanone 6||human immunodeficiency virus
+781,102,furanone 6||marinobacter hydrocarbonoclasticus
+781,143,furanone 6||staphylococcus haemolyticus
+782,66,furanone 8||enterococcus gallinarum
+782,95,furanone 8||klebsiella variicola
+782,119,furanone 8||pseudoalteromonas sp
+782,121,furanone 8||pseudomonas chlororaphis
+782,135,furanone 8||staphylococcus aureus
+783,94,furvina||klebsiella pneumoniae
+784,12,fusidic acid||amycolatopsis orientalis
+784,86,fusidic acid||human herpesvirus 5
+787,49,g10khc||corynebacterium ammoniagenes
+787,156,g10khc||streptococcus sanguinis
+788,104,g2||morganella morganii
+788,119,g2||pseudoalteromonas sp
+789,49,gallic acid||corynebacterium ammoniagenes
+789,73,gallic acid||gardnerella vaginalis
+789,74,gallic acid||geobacillus kaustophilus
+789,91,gallic acid||influenza a virus
+789,162,gallic acid||thermus thermophilus
+790,37,gallium cation||candida guiliermondi
+790,144,gallium cation||staphylococcus saprophyticus
+791,42,gallium nitrate||chromobacterium violaceum
+792,46,gallocatechin||clostridium pasteurianum
+792,50,gallocatechin||cronobacter sakazakii
+792,131,gallocatechin||serratia marcescens
+793,99,gallocatechin gallate||listeria monocytogenes
+794,107,ganciclovir||mycobacterium smegmatis
+795,61,garlic extract||enterobacter cloacae
+797,123,gemifloxacin||pseudomonas japonica
+797,124,gemifloxacin||pseudomonas libaniensis
+798,38,genistein||candida krusei
+798,43,genistein||citrobacter freundii
+799,12,gentamicin||amycolatopsis orientalis
+800,10,ginger oil||aeromonas sobria
+800,68,ginger oil||escherichia coli o6 h1 strain cft073 atcc 700928 upec
+800,169,ginger oil||vibrio harveyi
+801,42,gl13k||chromobacterium violaceum
+801,44,gl13k||clostridium bacilli
+801,113,gl13k||plasmodium falciparum
+802,48,glipizide||coagulase negative staphylococci
+802,69,glipizide||eubacterium ramulus
+802,93,glipizide||klebsiella planticola
+802,143,glipizide||staphylococcus haemolyticus
+802,168,glipizide||vibrio cholerae
+803,66,glucose||enterococcus gallinarum
+803,72,glucose||fusarium solani
+803,159,glucose||streptomyces gordonii
+804,48,glycinamide hydrochloride||coagulase negative staphylococci
+805,42,glycomonoterpenes g citral||chromobacterium violaceum
+805,145,glycomonoterpenes g citral||stenotrophomonas maltophilia
+807,10,gossypetin hexamethyl ether||aeromonas sobria
+807,12,gossypetin hexamethyl ether||amycolatopsis orientalis
+807,135,gossypetin hexamethyl ether||staphylococcus aureus
+808,109,grepafloxacin||neisseria gonorrhoeae
+808,161,grepafloxacin||streptomyces sp
+809,56,guaiacol||eggerthella lenta
+809,119,guaiacol||pseudoalteromonas sp
+811,131,gw 9662||serratia marcescens
+811,146,gw 9662||streptococcus epidermidis
+812,115,ha14 1||propionibacterium acnes
+812,123,ha14 1||pseudomonas japonica
+813,95,hamamelitannin||klebsiella variicola
+815,110,he12||obesumbacterium proteus
+815,130,he12||serratia liquefaciens
+815,166,he12||vibrio anguillarum
+816,42,he4||chromobacterium violaceum
+817,77,hepcidin 20||hafnia paralvei
+818,49,heptadecanoic acid||corynebacterium ammoniagenes
+819,55,heptamethoxyflavone||edwardsiella tarda
+820,18,hesperetin||bacillus anthracis
+820,136,hesperetin||staphylococcus capitis
+820,137,hesperetin||staphylococcus caprae
+820,165,hesperetin||varicella zoster virus
+821,58,hesperidin||enteric bacteria and other eubacteria
+822,17,hetacillin||bacillus amyloliquefaciens
+823,40,hexachlorophene||candida spp
+823,119,hexachlorophene||pseudoalteromonas sp
+824,22,hexameric peptide||bacteroides
+824,30,hexameric peptide||burkholderia multivorans
+824,40,hexameric peptide||candida spp
+825,33,hexyl gallate||campylobacter jejuni
+826,0,hinokitiol||achromobacter sp
+826,12,hinokitiol||amycolatopsis orientalis
+827,16,histatin 5||aspergillus niger
+827,20,histatin 5||bacillus licheniformis
+828,3,hlf1 11||acinetobacter nosocomialis
+828,67,hlf1 11||escherichia coli
+829,156,holothuroidin 1||streptococcus sanguinis
+830,110,holothuroidin 2||obesumbacterium proteus
+831,32,hsn5 12 mer||burkholderia thailandensis
+831,82,hsn5 12 mer||hepatitis c virus
+832,113,human beta defensin 3||plasmodium falciparum
+833,79,hydnocarpin d||helicobacter pylori
+835,9,hypericin||aeromonas hydrophila
+835,72,hypericin||fusarium solani
+835,81,hypericin||hepatitis b virus f
+835,145,hypericin||stenotrophomonas maltophilia
+836,4,hyperoside||acinetobacter oleiovorans
+837,44,ibuprofen||clostridium bacilli
+837,60,ibuprofen||enterobacter cancerogenus
+838,129,idoxuridine||schistosoma
+839,20,idr 1018||bacillus licheniformis
+839,97,idr 1018||lactobacillus fermenti
+840,40,ig 13||candida spp
+841,16,ig 19||aspergillus niger
+841,83,ig 19||human herpesvirus 1
+841,152,ig 19||streptococcus pneumoniae
+842,5,ig 25||acinetobacter sp
+842,70,ig 25||firmicutes
+843,87,imazalil||human immunodeficiency virus
+843,131,imazalil||serratia marcescens
+845,83,imipenem||human herpesvirus 1
+846,38,imperatorin||candida krusei
+846,97,imperatorin||lactobacillus fermenti
+847,64,indinavir||enterococcus faecalis
+849,102,indol ahl||marinobacter hydrocarbonoclasticus
+849,109,indol ahl||neisseria gonorrhoeae
+849,135,indol ahl||staphylococcus aureus
+851,136,indole 3 acetaldehyde||staphylococcus capitis
+852,77,indole 3 acetamide||hafnia paralvei
+852,88,indole 3 acetamide||human immunodeficiency virus 1
+852,112,indole 3 acetamide||pichia anomala
+853,12,indole 3 acetic acid||amycolatopsis orientalis
+854,52,indole 3 carboxyaldehyde||dengue virus type 2
+854,62,indole 3 carboxyaldehyde||enterobacter ludwigi
+854,63,indole 3 carboxyaldehyde||enterobacteria phage t4
+855,109,indole 7 carboxylic acid||neisseria gonorrhoeae
+856,2,indolicidin||acinetobacter baumannii
+856,85,indolicidin||human herpesvirus 4
+860,14,isobutanol||arthrobacter sp
+861,67,isoconazole||escherichia coli
+862,157,isoeugenol||streptococcus sanguis
+864,28,isoliquiritigenin||burkholderia cenocepacia
+864,61,isoliquiritigenin||enterobacter cloacae
+864,95,isoliquiritigenin||klebsiella variicola
+864,152,isoliquiritigenin||streptococcus pneumoniae
+864,162,isoliquiritigenin||thermus thermophilus
+865,85,isoniazid||human herpesvirus 4
+865,112,isoniazid||pichia anomala
+866,4,isopropanol||acinetobacter oleiovorans
+866,59,isopropanol||enterobacter aerogenes
+867,79,isoriccardin c||helicobacter pylori
+867,105,isoriccardin c||mycobacterium avium
+867,149,isoriccardin c||streptococcus mutans
+867,150,isoriccardin c||streptococcus oralis
+868,22,isosilybin a||bacteroides
+868,72,isosilybin a||fusarium solani
+868,109,isosilybin a||neisseria gonorrhoeae
+868,131,isosilybin a||serratia marcescens
+868,146,isosilybin a||streptococcus epidermidis
+869,131,isosinensetin||serratia marcescens
+870,141,isothiocyanate||staphylococcus epidermis
+870,167,isothiocyanate||vibrio campbellii
+872,47,ivalin||clostridium perfringens
+872,112,ivalin||pichia anomala
+873,158,josamycin||streptococcus sobrinus
+874,58,k4 s4||enteric bacteria and other eubacteria
+874,97,k4 s4||lactobacillus fermenti
+875,118,kabt amp||providencia stuartii
+875,134,kabt amp||sphingomonas sp ibu 2
+877,63,kanamycin||enterobacteria phage t4
+877,137,kanamycin||staphylococcus caprae
+878,33,kappa pyrosulfite||campylobacter jejuni
+878,46,kappa pyrosulfite||clostridium pasteurianum
+879,11,kaurenoic acid||aggregatibacter actinomycetemcomitans
+879,38,kaurenoic acid||candida krusei
+879,39,kaurenoic acid||candida parapsilosis
+879,76,kaurenoic acid||hafnia alvei
+879,84,kaurenoic acid||human herpesvirus 3
+880,17,kd 13||bacillus amyloliquefaciens
+880,22,kd 13||bacteroides
+881,68,ketoconazole||escherichia coli o6 h1 strain cft073 atcc 700928 upec
+882,38,knightine||candida krusei
+882,128,knightine||salmonella typhi
+884,21,ksl||bacillus subtilis
+884,104,ksl||morganella morganii
+884,159,ksl||streptomyces gordonii
+885,66,ksl w||enterococcus gallinarum
+887,26,l k6l9||bacteroides vulgatus
+887,42,l k6l9||chromobacterium violaceum
+887,56,l k6l9||eggerthella lenta
+888,170,l 2 bromophenylalanine||vibrio parahaemolyticus
+889,116,l 4 carbamoylphenylalanine||proteus mirabilis
+889,152,l 4 carbamoylphenylalanine||streptococcus pneumoniae
+890,172,l 744 832||yersinia enterocolitica
+891,2,lactoferricin b||acinetobacter baumannii
+891,92,lactoferricin b||influenza b virus
+892,54,lamivudine||dihydropteroate synthase type 1
+892,132,lamivudine||shewanella oneidensis
+893,32,lanthanum chloride||burkholderia thailandensis
+893,70,lanthanum chloride||firmicutes
+895,38,latamoxef||candida krusei
+895,98,latamoxef||listeria ivanovii
+895,151,latamoxef||streptococcus parasanguinis
+896,102,l canavanine||marinobacter hydrocarbonoclasticus
+896,140,l canavanine||staphylococcus epidermidis
+897,43,l carnosine||citrobacter freundii
+897,57,l carnosine||eikenella corrodens
+897,97,l carnosine||lactobacillus fermenti
+897,121,l carnosine||pseudomonas chlororaphis
+898,57,l cysteic acid||eikenella corrodens
+898,142,l cysteic acid||staphylococcus equorum
+900,153,lemon oil||streptococcus pneumoniae serotype 4
+900,169,lemon oil||vibrio harveyi
+901,46,levofloxacin||clostridium pasteurianum
+901,99,levofloxacin||listeria monocytogenes
+901,137,levofloxacin||staphylococcus caprae
+901,139,levofloxacin||staphylococcus cohnii
+904,169,lf11 322||vibrio harveyi
+905,55,lf11 324||edwardsiella tarda
+905,92,lf11 324||influenza b virus
+905,98,lf11 324||listeria ivanovii
+905,152,lf11 324||streptococcus pneumoniae
+906,101,lfampin||lysinibacillus sphaericus
+907,37,lfcin||candida guiliermondi
+907,47,lfcin||clostridium perfringens
+907,83,lfcin||human herpesvirus 1
+907,105,lfcin||mycobacterium avium
+907,159,lfcin||streptomyces gordonii
+908,68,l fucose cluster||escherichia coli o6 h1 strain cft073 atcc 700928 upec
+909,26,limonene||bacteroides vulgatus
+909,43,limonene||citrobacter freundii
+909,157,limonene||streptococcus sanguis
+910,158,linalool||streptococcus sobrinus
+911,148,linezolid||streptococcus mitis
+913,101,lin sb056 1||lysinibacillus sphaericus
+913,123,lin sb056 1||pseudomonas japonica
+913,143,lin sb056 1||staphylococcus haemolyticus
+915,106,listerine||mycobacterium leprae
+915,161,listerine||streptomyces sp
+916,61,l k6||enterobacter cloacae
+916,110,l k6||obesumbacterium proteus
+916,114,l k6||porphyromonas gingivalis
+918,3,ll13 37||acinetobacter nosocomialis
+918,59,ll13 37||enterobacter aerogenes
+918,146,ll13 37||streptococcus epidermidis
+919,100,ll 19||listeria monocytogenes serotype 4a
+919,111,ll 19||pantoea agglomerans
+919,141,ll 19||staphylococcus epidermis
+920,76,ll 25||hafnia alvei
+921,3,ll 31||acinetobacter nosocomialis
+922,76,ll 37||hafnia alvei
+923,21,ll7 37||bacillus subtilis
+923,72,ll7 37||fusarium solani
+924,107,lomefloxacin||mycobacterium smegmatis
+924,110,lomefloxacin||obesumbacterium proteus
+925,12,lopinavir||amycolatopsis orientalis
+925,32,lopinavir||burkholderia thailandensis
+925,43,lopinavir||citrobacter freundii
+925,130,lopinavir||serratia liquefaciens
+925,149,lopinavir||streptococcus mutans
+925,158,lopinavir||streptococcus sobrinus
+926,86,lorazepam||human herpesvirus 5
+926,160,lorazepam||streptomyces rubiginosus
+927,101,l ornithine hydrochloride||lysinibacillus sphaericus
+928,35,losartran||candida dubliniensis
+928,96,losartran||kocuria rhizophila
+928,100,losartran||listeria monocytogenes serotype 4a
+928,171,losartran||vibrio vulnificus
+929,13,l phenylalanine||aquifex aeolicus
+930,75,l phenylalanine d lysine||haemophilus influenzae
+931,106,l phenylalanine l lysine||mycobacterium leprae
+931,134,l phenylalanine l lysine||sphingomonas sp ibu 2
+934,44,l tyrosine||clostridium bacilli
+934,58,l tyrosine||enteric bacteria and other eubacteria
+936,62,lymecycline||enterobacter ludwigi
+936,110,lymecycline||obesumbacterium proteus
+936,141,lymecycline||staphylococcus epidermis
+937,61,lys a1||enterobacter cloacae
+937,95,lys a1||klebsiella variicola
+937,143,lys a1||staphylococcus haemolyticus
+938,22,lysozyme||bacteroides
+938,109,lysozyme||neisseria gonorrhoeae
+939,7,m8 33||actinomyces oris
+939,78,m8 33||halomonas pacifica
+939,124,m8 33||pseudomonas libaniensis
+940,2,m8g2||acinetobacter baumannii
+940,35,m8g2||candida dubliniensis
+940,76,m8g2||hafnia alvei
+940,93,m8g2||klebsiella planticola
+940,126,m8g2||raoultella ornithinolytica
+942,131,magainin i||serratia marcescens
+943,28,magainin ii||burkholderia cenocepacia
+943,103,magainin ii||micrococcus luteus
+945,90,mefloquine||human respiratory syncytial virus b
+945,119,mefloquine||pseudoalteromonas sp
+945,163,mefloquine||trichophyton mentagrophytes
+947,72,melittin b||fusarium solani
+948,64,menthol||enterococcus faecalis
+948,93,menthol||klebsiella planticola
+948,117,menthol||proteus vulgaris
+949,74,merimepodib||geobacillus kaustophilus
+952,93,meta toluidine||klebsiella planticola
+952,150,meta toluidine||streptococcus oralis
+953,76,methacycline||hafnia alvei
+954,100,methanesulfonylbenzene||listeria monocytogenes serotype 4a
+955,29,methanol||burkholderia cepacia
+955,60,methanol||enterobacter cancerogenus
+955,72,methanol||fusarium solani
+955,73,methanol||gardnerella vaginalis
+955,121,methanol||pseudomonas chlororaphis
+956,17,methyl benzethonium chloride||bacillus amyloliquefaciens
+957,54,methyl eugenol||dihydropteroate synthase type 1
+957,59,methyl eugenol||enterobacter aerogenes
+957,79,methyl eugenol||helicobacter pylori
+957,107,methyl eugenol||mycobacterium smegmatis
+957,161,methyl eugenol||streptomyces sp
+957,166,methyl eugenol||vibrio anguillarum
+958,96,methyl gallate||kocuria rhizophila
+960,34,methylthiopropylamine||candida albicans
+960,61,methylthiopropylamine||enterobacter cloacae
+960,132,methylthiopropylamine||shewanella oneidensis
+960,133,methylthiopropylamine||shigella flexneri
+961,21,meticillin||bacillus subtilis
+961,75,meticillin||haemophilus influenzae
+961,139,meticillin||staphylococcus cohnii
+962,24,metronidazole||bacteroides fragilis
+962,73,metronidazole||gardnerella vaginalis
+963,132,mezlocillin||shewanella oneidensis
+964,5,micafungin||acinetobacter sp
+964,129,micafungin||schistosoma
+964,145,micafungin||stenotrophomonas maltophilia
+965,62,miconazole||enterobacter ludwigi
+965,75,miconazole||haemophilus influenzae
+965,118,miconazole||providencia stuartii
+965,129,miconazole||schistosoma
+966,71,midazolam||francisella novicida
+966,115,midazolam||propionibacterium acnes
+967,126,minocycline||raoultella ornithinolytica
+967,132,minocycline||shewanella oneidensis
+968,1,mitomycin c||achromobacter xylosoxidans
+968,79,mitomycin c||helicobacter pylori
+969,37,monensin sodium salt||candida guiliermondi
+969,65,monensin sodium salt||enterococcus faecium
+971,65,muc7 12 mer d||enterococcus faecium
+971,94,muc7 12 mer d||klebsiella pneumoniae
+971,152,muc7 12 mer d||streptococcus pneumoniae
+972,33,muc7 12 mer l||campylobacter jejuni
+972,126,muc7 12 mer l||raoultella ornithinolytica
+972,161,muc7 12 mer l||streptomyces sp
+973,38,muc7 12 mer l4||candida krusei
+973,47,muc7 12 mer l4||clostridium perfringens
+973,61,muc7 12 mer l4||enterobacter cloacae
+973,105,muc7 12 mer l4||mycobacterium avium
+973,123,muc7 12 mer l4||pseudomonas japonica
+975,84,mucobromic acid||human herpesvirus 3
+975,88,mucobromic acid||human immunodeficiency virus 1
+976,31,mucochloric acid||burkholderia pseudomallei
+976,32,mucochloric acid||burkholderia thailandensis
+976,70,mucochloric acid||firmicutes
+976,99,mucochloric acid||listeria monocytogenes
+976,144,mucochloric acid||staphylococcus saprophyticus
+977,59,mustard oil||enterobacter aerogenes
+977,149,mustard oil||streptococcus mutans
+978,44,myricetin||clostridium bacilli
+978,140,myricetin||staphylococcus epidermidis
+979,13,myricitrin||aquifex aeolicus
+980,22,myristic acid||bacteroides
+980,58,myristic acid||enteric bacteria and other eubacteria
+981,57,myristoyl dl carnitine||eikenella corrodens
+981,154,myristoyl dl carnitine||streptococcus pyogenes
+982,23,myrrh oil||bacteroides eggerthii
+982,34,myrrh oil||candida albicans
+985,1,myxinidin2||achromobacter xylosoxidans
+985,7,myxinidin2||actinomyces oris
+985,55,myxinidin2||edwardsiella tarda
+985,132,myxinidin2||shewanella oneidensis
+985,141,myxinidin2||staphylococcus epidermis
+986,76,myxinidin3||hafnia alvei
+987,73,n 3 nitro 4 hydroxy benzylidene benzohydrazide||gardnerella vaginalis
+987,158,n 3 nitro 4 hydroxy benzylidene benzohydrazide||streptococcus sobrinus
+987,164,n 3 nitro 4 hydroxy benzylidene benzohydrazide||trueperella pyogenes
+988,122,n 4 trifluoromethyl benzylidene benzohydrazide||pseudomonas fluorescens
+988,157,n 4 trifluoromethyl benzylidene benzohydrazide||streptococcus sanguis
+989,83,n 5 bromo 2 hydroxy benzylidene benzohydrazide||human herpesvirus 1
+989,97,n 5 bromo 2 hydroxy benzylidene benzohydrazide||lactobacillus fermenti
+989,107,n 5 bromo 2 hydroxy benzylidene benzohydrazide||mycobacterium smegmatis
+989,172,n 5 bromo 2 hydroxy benzylidene benzohydrazide||yersinia enterocolitica
+990,74,n pyridin 3 yl methylene benzohydrazide||geobacillus kaustophilus
+990,88,n pyridin 3 yl methylene benzohydrazide||human immunodeficiency virus 1
+990,109,n pyridin 3 yl methylene benzohydrazide||neisseria gonorrhoeae
+991,133,n 3 chloro isoquinolin 4 yl methylene benzohydrazide||shigella flexneri
+992,102,n 3 2 thienylcarbonyl 4 bromo 1 5 dimethyl 1h pyrazole 3 carbohydrazide||marinobacter hydrocarbonoclasticus
+993,64,n 1e 4 ethoxy 3 8 oxo 1 5 6 8 tetrahydro 2h 1 5 methanopyrido 1 2 a 1 5 diazocin 3 4h yl methyl phenyl methylene 3 4 5 trihydroxybenzohydrazide||enterococcus faecalis
+993,85,n 1e 4 ethoxy 3 8 oxo 1 5 6 8 tetrahydro 2h 1 5 methanopyrido 1 2 a 1 5 diazocin 3 4h yl methyl phenyl methylene 3 4 5 trihydroxybenzohydrazide||human herpesvirus 4
+993,149,n 1e 4 ethoxy 3 8 oxo 1 5 6 8 tetrahydro 2h 1 5 methanopyrido 1 2 a 1 5 diazocin 3 4h yl methyl phenyl methylene 3 4 5 trihydroxybenzohydrazide||streptococcus mutans
+994,106,n 2r 3r 4s 5s 6r 2 4 5 trihydroxy 6 hydroxymethyl tetrahydro 2h pyran 3 yl butyramide||mycobacterium leprae
+995,35,n 2r 3r 4s 5s 6r 2 4 5 trihydroxy 6 hydroxymethyl tetrahydro 2h pyran 3 yl dodecanamide||candida dubliniensis
+995,85,n 2r 3r 4s 5s 6r 2 4 5 trihydroxy 6 hydroxymethyl tetrahydro 2h pyran 3 yl dodecanamide||human herpesvirus 4
+995,145,n 2r 3r 4s 5s 6r 2 4 5 trihydroxy 6 hydroxymethyl tetrahydro 2h pyran 3 yl dodecanamide||stenotrophomonas maltophilia
+995,172,n 2r 3r 4s 5s 6r 2 4 5 trihydroxy 6 hydroxymethyl tetrahydro 2h pyran 3 yl dodecanamide||yersinia enterocolitica
+996,51,n 2r 3r 4s 5s 6r 2 4 5 trihydroxy 6 hydroxymethyl tetrahydro 2h pyran 3 yl hexanamide||cryptococcus neoformans
+998,34,n 1 3 benzothiazol 2 yl butanamide||candida albicans
+999,88,n 1 3 thiazol 2 yl butanamide||human immunodeficiency virus 1
+1000,82,n 2 oxothiolan 3 yl butanamide||hepatitis c virus
+1001,36,n 2 pyridinyl butanamide||candida glabrata
+1001,148,n 2 pyridinyl butanamide||streptococcus mitis
+1003,104,n 4 5 dihydro 1 3 thiazol 2 yl butanamide||morganella morganii
+1004,59,n 4 bromobenzylidene benzohydrazide||enterobacter aerogenes
+1004,78,n 4 bromobenzylidene benzohydrazide||halomonas pacifica
+1004,84,n 4 bromobenzylidene benzohydrazide||human herpesvirus 3
+1004,125,n 4 bromobenzylidene benzohydrazide||pseudomonas putida
+1005,74,n 4 hydroxy 2 methylphenyl 3 oxododecanamide||geobacillus kaustophilus
+1005,77,n 4 hydroxy 2 methylphenyl 3 oxododecanamide||hafnia paralvei
+1006,49,n 4 hydroxyphenyl butanamide||corynebacterium ammoniagenes
+1006,126,n 4 hydroxyphenyl butanamide||raoultella ornithinolytica
+1007,1,n 4 morpholinyl butanamide||achromobacter xylosoxidans
+1008,6,n 4 pyridinyl butanamide||actinobacillus actinomycetemcomitans
+1008,65,n 4 pyridinyl butanamide||enterococcus faecium
+1009,10,n 5 methyl 1 2 oxazol 3 yl butanamide||aeromonas sobria
+1009,54,n 5 methyl 1 2 oxazol 3 yl butanamide||dihydropteroate synthase type 1
+1009,72,n 5 methyl 1 2 oxazol 3 yl butanamide||fusarium solani
+1011,63,n pyrrolidin 3 yl dodecanamide||enterobacteria phage t4
+1012,93,n 3 chloro isoquinolin 4 yl methylene benzohydrazide||klebsiella planticola
+1012,101,n 3 chloro isoquinolin 4 yl methylene benzohydrazide||lysinibacillus sphaericus
+1014,0,n1 7 chloroquinolin 4 yl dodecane 1 12 diamine||achromobacter sp
+1014,159,n1 7 chloroquinolin 4 yl dodecane 1 12 diamine||streptomyces gordonii
+1015,111,n1 7 chloroquinolin 4 yl ethane 1 2 diamine||pantoea agglomerans
+1016,30,n1 7 chloroquinolin 4 yl octane 1 8 diamine||burkholderia multivorans
+1016,58,n1 7 chloroquinolin 4 yl octane 1 8 diamine||enteric bacteria and other eubacteria
+1017,48,n1 7 trifluoromethyl quinolin 4 yl dodecane 1 12 diamine||coagulase negative staphylococci
+1018,13,n1 7 trifluoromethyl quinolin 4 yl ethane 1 2 diamine||aquifex aeolicus
+1018,37,n1 7 trifluoromethyl quinolin 4 yl ethane 1 2 diamine||candida guiliermondi
+1018,83,n1 7 trifluoromethyl quinolin 4 yl ethane 1 2 diamine||human herpesvirus 1
+1018,91,n1 7 trifluoromethyl quinolin 4 yl ethane 1 2 diamine||influenza a virus
+1019,165,n1 7 trifluoromethyl quinolin 4 yl octane 1 8 diamine||varicella zoster virus
+1020,39,na10||candida parapsilosis
+1020,119,na10||pseudoalteromonas sp
+1020,148,na10||streptococcus mitis
+1020,149,na10||streptococcus mutans
+1021,2,na12||acinetobacter baumannii
+1021,29,na12||burkholderia cepacia
+1021,127,na12||salmonella enterica
+1022,92,na8||influenza b virus
+1022,116,na8||proteus mirabilis
+1022,159,na8||streptomyces gordonii
+1024,23,na benzoate||bacteroides eggerthii
+1024,58,na benzoate||enteric bacteria and other eubacteria
+1024,136,na benzoate||staphylococcus capitis
+1024,151,na benzoate||streptococcus parasanguinis
+1025,35,na cath||candida dubliniensis
+1025,79,na cath||helicobacter pylori
+1027,26,n acetylcysteine||bacteroides vulgatus
+1027,36,n acetylcysteine||candida glabrata
+1028,38,nacl||candida krusei
+1029,38,nafcillin||candida krusei
+1030,114,na propionate||porphyromonas gingivalis
+1030,154,na propionate||streptococcus pyogenes
+1031,42,na pyrosulfite||chromobacterium violaceum
+1033,33,naringin||campylobacter jejuni
+1033,35,naringin||candida dubliniensis
+1034,3,n decanoyl cyclopentylamide||acinetobacter nosocomialis
+1034,34,n decanoyl cyclopentylamide||candida albicans
+1035,117,n decanoyl l homoserine benzyl ester||proteus vulgaris
+1037,114,neoeriocitrin||porphyromonas gingivalis
+1037,160,neoeriocitrin||streptomyces rubiginosus
+1038,51,neohesperidin||cryptococcus neoformans
+1038,85,neohesperidin||human herpesvirus 4
+1039,41,neomycin||candida tropicalis
+1039,100,neomycin||listeria monocytogenes serotype 4a
+1039,134,neomycin||sphingomonas sp ibu 2
+1040,130,nerolidol||serratia liquefaciens
+1041,81,n ethylacetanilide||hepatitis b virus f
+1041,112,n ethylacetanilide||pichia anomala
+1042,55,netilmicin||edwardsiella tarda
+1043,94,nevirapine||klebsiella pneumoniae
+1043,169,nevirapine||vibrio harveyi
+1044,65,n hexane||enterococcus faecium
+1044,102,n hexane||marinobacter hydrocarbonoclasticus
+1044,144,n hexane||staphylococcus saprophyticus
+1045,67,niacinamide||escherichia coli
+1045,72,niacinamide||fusarium solani
+1045,75,niacinamide||haemophilus influenzae
+1045,140,niacinamide||staphylococcus epidermidis
+1045,159,niacinamide||streptomyces gordonii
+1047,34,nimesulide||candida albicans
+1048,25,nisin||bacteroides uniformis
+1048,52,nisin||dengue virus type 2
+1051,145,nitrofural||stenotrophomonas maltophilia
+1053,78,n methyl d valine||halomonas pacifica
+1053,98,n methyl d valine||listeria ivanovii
+1054,135,n nonanoyl cyclopentylamide||staphylococcus aureus
+1056,135,nodakenetin||staphylococcus aureus
+1058,17,norfloxacin||bacillus amyloliquefaciens
+1058,49,norfloxacin||corynebacterium ammoniagenes
+1058,67,norfloxacin||escherichia coli
+1058,152,norfloxacin||streptococcus pneumoniae
+1058,162,norfloxacin||thermus thermophilus
+1059,21,norgestimate||bacillus subtilis
+1059,43,norgestimate||citrobacter freundii
+1059,57,norgestimate||eikenella corrodens
+1059,67,norgestimate||escherichia coli
+1059,113,norgestimate||plasmodium falciparum
+1059,132,norgestimate||shewanella oneidensis
+1060,24,norpinguisone||bacteroides fragilis
+1060,127,norpinguisone||salmonella enterica
+1061,8,norspermidine||actinoplanes missouriensis
+1061,83,norspermidine||human herpesvirus 1
+1061,172,norspermidine||yersinia enterocolitica
+1062,15,novobiocin||aspergillus fumigatus
+1062,79,novobiocin||helicobacter pylori
+1063,58,nrc 16||enteric bacteria and other eubacteria
+1063,65,nrc 16||enterococcus faecium
+1064,101,nystatin||lysinibacillus sphaericus
+1064,107,nystatin||mycobacterium smegmatis
+1065,99,o 2 6 dichlorobenzyl d tyrosine||listeria monocytogenes
+1065,159,o 2 6 dichlorobenzyl d tyrosine||streptomyces gordonii
+1066,75,octadecyl gallate||haemophilus influenzae
+1067,128,octameric peptide||salmonella typhi
+1068,127,octane 1 8 diamine||salmonella enterica
+1070,105,ofloxacin||mycobacterium avium
+1071,11,ohc10hl||aggregatibacter actinomycetemcomitans
+1071,61,ohc10hl||enterobacter cloacae
+1071,77,ohc10hl||hafnia paralvei
+1072,164,ohc8hl||trueperella pyogenes
+1073,43,oleanolic acid||citrobacter freundii
+1073,50,oleanolic acid||cronobacter sakazakii
+1073,65,oleanolic acid||enterococcus faecium
+1074,18,oleic acid||bacillus anthracis
+1074,105,oleic acid||mycobacterium avium
+1074,156,oleic acid||streptococcus sanguinis
+1075,65,o lf11 215||enterococcus faecium
+1075,78,o lf11 215||halomonas pacifica
+1076,26,o lf11 227||bacteroides vulgatus
+1076,59,o lf11 227||enterobacter aerogenes
+1077,144,olive oil||staphylococcus saprophyticus
+1077,172,olive oil||yersinia enterocolitica
+1078,9,olmesartran||aeromonas hydrophila
+1078,37,olmesartran||candida guiliermondi
+1079,86,o methyl d tyrosine||human herpesvirus 5
+1080,151,orange extract||streptococcus parasanguinis
+1081,123,oregano oil||pseudomonas japonica
+1081,164,oregano oil||trueperella pyogenes
+1082,2,oseltamivir||acinetobacter baumannii
+1082,144,oseltamivir||staphylococcus saprophyticus
+1083,73,osip108||gardnerella vaginalis
+1083,159,osip108||streptomyces gordonii
+1084,82,oxacillin||hepatitis c virus
+1084,155,oxacillin||streptococcus salivarius
+1085,25,oxantel||bacteroides uniformis
+1085,27,oxantel||baker s yeast
+1086,69,oxiconazole nitrate||eubacterium ramulus
+1086,82,oxiconazole nitrate||hepatitis c virus
+1086,113,oxiconazole nitrate||plasmodium falciparum
+1086,121,oxiconazole nitrate||pseudomonas chlororaphis
+1087,137,oxyresveratrol||staphylococcus caprae
+1089,33,p10||campylobacter jejuni
+1089,68,p10||escherichia coli o6 h1 strain cft073 atcc 700928 upec
+1089,156,p10||streptococcus sanguinis
+1089,160,p10||streptomyces rubiginosus
+1090,4,p15 csp||acinetobacter oleiovorans
+1090,101,p15 csp||lysinibacillus sphaericus
+1091,33,p60 4ac||campylobacter jejuni
+1091,82,p60 4ac||hepatitis c virus
+1092,122,palivizumab||pseudomonas fluorescens
+1092,141,palivizumab||staphylococcus epidermis
+1093,88,palmitic acid||human immunodeficiency virus 1
+1093,167,palmitic acid||vibrio campbellii
+1094,84,palmitoyl dl carnitine||human herpesvirus 3
+1094,148,palmitoyl dl carnitine||streptococcus mitis
+1096,18,pantaprazole||bacillus anthracis
+1096,75,pantaprazole||haemophilus influenzae
+1096,139,pantaprazole||staphylococcus cohnii
+1097,19,para anisidine||bacillus cereus
+1097,25,para anisidine||bacteroides uniformis
+1097,126,para anisidine||raoultella ornithinolytica
+1098,29,para benzoquinone||burkholderia cepacia
+1099,52,para ethoxyaniline||dengue virus type 2
+1100,91,para ethylaniline||influenza a virus
+1100,137,para ethylaniline||staphylococcus caprae
+1101,144,para toluidine||staphylococcus saprophyticus
+1101,160,para toluidine||streptomyces rubiginosus
+1102,8,paromomycin||actinoplanes missouriensis
+1102,20,paromomycin||bacillus licheniformis
+1103,121,patulin||pseudomonas chlororaphis
+1103,172,patulin||yersinia enterocolitica
+1104,8,p coumaric acid||actinoplanes missouriensis
+1105,106,pefloxacin||mycobacterium leprae
+1106,52,pelargonidin||dengue virus type 2
+1106,141,pelargonidin||staphylococcus epidermis
+1107,19,penciclovir||bacillus cereus
+1107,73,penciclovir||gardnerella vaginalis
+1107,148,penciclovir||streptococcus mitis
+1107,164,penciclovir||trueperella pyogenes
+1107,168,penciclovir||vibrio cholerae
+1108,1,penicillenol a1||achromobacter xylosoxidans
+1108,52,penicillenol a1||dengue virus type 2
+1108,116,penicillenol a1||proteus mirabilis
+1108,153,penicillenol a1||streptococcus pneumoniae serotype 4
+1109,25,penicillenol a2||bacteroides uniformis
+1109,60,penicillenol a2||enterobacter cancerogenus
+1110,9,penicillenol b1||aeromonas hydrophila
+1110,36,penicillenol b1||candida glabrata
+1110,53,penicillenol b1||desulfovibrio africanus
+1110,160,penicillenol b1||streptomyces rubiginosus
+1110,170,penicillenol b1||vibrio parahaemolyticus
+1111,40,penicillenol b2||candida spp
+1111,55,penicillenol b2||edwardsiella tarda
+1111,159,penicillenol b2||streptomyces gordonii
+1112,16,penicillenol c1||aspergillus niger
+1113,86,penicillenol c2||human herpesvirus 5
+1115,55,penicillin g||edwardsiella tarda
+1115,117,penicillin g||proteus vulgaris
+1115,160,penicillin g||streptomyces rubiginosus
+1116,41,pentagalloylglucose||candida tropicalis
+1116,126,pentagalloylglucose||raoultella ornithinolytica
+1116,162,pentagalloylglucose||thermus thermophilus
+1117,36,pentamethoxyflavone||candida glabrata
+1117,70,pentamethoxyflavone||firmicutes
+1117,94,pentamethoxyflavone||klebsiella pneumoniae
+1117,121,pentamethoxyflavone||pseudomonas chlororaphis
+1118,44,pentanol||clostridium bacilli
+1119,24,peppermint oil||bacteroides fragilis
+1119,83,peppermint oil||human herpesvirus 1
+1119,151,peppermint oil||streptococcus parasanguinis
+1120,66,peptide 1||enterococcus gallinarum
+1120,163,peptide 1||trichophyton mentagrophytes
+1121,71,peptide 1037||francisella novicida
+1121,146,peptide 1037||streptococcus epidermidis
+1122,78,pg 1||halomonas pacifica
+1122,103,pg 1||micrococcus luteus
+1123,3,phenanthrene||acinetobacter nosocomialis
+1123,96,phenanthrene||kocuria rhizophila
+1123,169,phenanthrene||vibrio harveyi
+1125,53,phenol 2 4 bis 1 1 dimethylethyl||desulfovibrio africanus
+1126,34,phenoxymethylpenicillin||candida albicans
+1127,134,phenyl arginine b naphthylamide||sphingomonas sp ibu 2
+1128,27,phenytoin||baker s yeast
+1128,130,phenytoin||serratia liquefaciens
+1129,119,phloretin||pseudoalteromonas sp
+1129,132,phloretin||shewanella oneidensis
+1130,151,phloridzin||streptococcus parasanguinis
+1131,48,phosphate||coagulase negative staphylococci
+1131,158,phosphate||streptococcus sobrinus
+1132,143,phosphorylserine||staphylococcus haemolyticus
+1133,19,phylloseptin 1||bacillus cereus
+1133,37,phylloseptin 1||candida guiliermondi
+1133,95,phylloseptin 1||klebsiella variicola
+1133,168,phylloseptin 1||vibrio cholerae
+1134,80,phys gl13k||hepatitis b virus d
+1134,142,phys gl13k||staphylococcus equorum
+1135,146,picolinic acid||streptococcus epidermidis
+1136,30,pine needle oil||burkholderia multivorans
+1136,33,pine needle oil||campylobacter jejuni
+1136,103,pine needle oil||micrococcus luteus
+1137,31,pinguisenol||burkholderia pseudomallei
+1137,50,pinguisenol||cronobacter sakazakii
+1137,51,pinguisenol||cryptococcus neoformans
+1137,96,pinguisenol||kocuria rhizophila
+1137,153,pinguisenol||streptococcus pneumoniae serotype 4
+1139,45,piperacillin tazobactam||clostridium leptum
+1139,102,piperacillin tazobactam||marinobacter hydrocarbonoclasticus
+1139,109,piperacillin tazobactam||neisseria gonorrhoeae
+1140,64,pivampicillin||enterococcus faecalis
+1140,90,pivampicillin||human respiratory syncytial virus b
+1140,117,pivampicillin||proteus vulgaris
+1140,172,pivampicillin||yersinia enterocolitica
+1141,37,pivmecillinam||candida guiliermondi
+1141,51,pivmecillinam||cryptococcus neoformans
+1141,87,pivmecillinam||human immunodeficiency virus
+1142,93,platyphylloside||klebsiella planticola
+1143,87,pleurocidin||human immunodeficiency virus
+1143,92,pleurocidin||influenza b virus
+1143,99,pleurocidin||listeria monocytogenes
+1144,63,plf||enterobacteria phage t4
+1145,1,p nitrophenyl glycerol||achromobacter xylosoxidans
+1145,133,p nitrophenyl glycerol||shigella flexneri
+1147,24,polymyxin b||bacteroides fragilis
+1147,49,polymyxin b||corynebacterium ammoniagenes
+1147,165,polymyxin b||varicella zoster virus
+1148,5,polysorbate 80||acinetobacter sp
+1148,19,polysorbate 80||bacillus cereus
+1148,22,polysorbate 80||bacteroides
+1148,125,polysorbate 80||pseudomonas putida
+1149,1,posaconazole||achromobacter xylosoxidans
+1149,48,posaconazole||coagulase negative staphylococci
+1149,53,posaconazole||desulfovibrio africanus
+1149,58,posaconazole||enteric bacteria and other eubacteria
+1149,83,posaconazole||human herpesvirus 1
+1150,23,povidone iodine||bacteroides eggerthii
+1151,34,praziquantel||candida albicans
+1151,36,praziquantel||candida glabrata
+1151,67,praziquantel||escherichia coli
+1152,5,pro gly||acinetobacter sp
+1152,33,pro gly||campylobacter jejuni
+1152,166,pro gly||vibrio anguillarum
+1153,58,prolificin a||enteric bacteria and other eubacteria
+1153,65,prolificin a||enterococcus faecium
+1153,111,prolificin a||pantoea agglomerans
+1153,127,prolificin a||salmonella enterica
+1155,78,propanol||halomonas pacifica
+1155,156,propanol||streptococcus sanguinis
+1156,125,propyl gallate||pseudomonas putida
+1157,2,protamine sulphate||acinetobacter baumannii
+1157,36,protamine sulphate||candida glabrata
+1157,98,protamine sulphate||listeria ivanovii
+1157,102,protamine sulphate||marinobacter hydrocarbonoclasticus
+1158,3,protocatechuic acid||acinetobacter nosocomialis
+1158,39,protocatechuic acid||candida parapsilosis
+1159,108,pseudomonas quinolone signal||mycobacterium tuberculosis
+1161,151,ptp 7||streptococcus parasanguinis
+1162,26,pyrazinamide||bacteroides vulgatus
+1162,79,pyrazinamide||helicobacter pylori
+1164,53,pyrimidinedione||desulfovibrio africanus
+1164,115,pyrimidinedione||propionibacterium acnes
+1164,120,pyrimidinedione||pseudomonas aeruginosa
+1165,16,pyrogallol||aspergillus niger
+1165,157,pyrogallol||streptococcus sanguis
+1166,27,pyrvinium pamoate||baker s yeast
+1166,54,pyrvinium pamoate||dihydropteroate synthase type 1
+1166,115,pyrvinium pamoate||propionibacterium acnes
+1166,116,pyrvinium pamoate||proteus mirabilis
+1166,147,pyrvinium pamoate||streptococcus gordonii
+1167,78,quercetin||halomonas pacifica
+1167,135,quercetin||staphylococcus aureus
+1167,148,quercetin||streptococcus mitis
+1169,102,quercetin 3 o glucuronide||marinobacter hydrocarbonoclasticus
+1169,110,quercetin 3 o glucuronide||obesumbacterium proteus
+1170,65,quinine||enterococcus faecium
+1170,119,quinine||pseudoalteromonas sp
+1170,146,quinine||streptococcus epidermidis
+1171,50,quinizarin||cronobacter sakazakii
+1171,118,quinizarin||providencia stuartii
+1171,138,quinizarin||staphylococcus chromogenes
+1173,71,quinupristin||francisella novicida
+1173,84,quinupristin||human herpesvirus 3
+1173,168,quinupristin||vibrio cholerae
+1174,62,quinupristin dalfopristin||enterobacter ludwigi
+1174,141,quinupristin dalfopristin||staphylococcus epidermis
+1175,39,raltegravir||candida parapsilosis
+1175,89,raltegravir||human parainfluenza virus type 2
+1175,95,raltegravir||klebsiella variicola
+1175,106,raltegravir||mycobacterium leprae
+1175,155,raltegravir||streptococcus salivarius
+1175,171,raltegravir||vibrio vulnificus
+1176,165,raspberry kas 434||varicella zoster virus
+1177,13,reserpine||aquifex aeolicus
+1177,18,reserpine||bacillus anthracis
+1177,20,reserpine||bacillus licheniformis
+1177,105,reserpine||mycobacterium avium
+1178,16,resorcinol||aspergillus niger
+1178,77,resorcinol||hafnia paralvei
+1179,0,resveratrol||achromobacter sp
+1179,12,resveratrol||amycolatopsis orientalis
+1179,57,resveratrol||eikenella corrodens
+1179,77,resveratrol||hafnia paralvei
+1180,32,r fv i16||burkholderia thailandensis
+1180,51,r fv i16||cryptococcus neoformans
+1180,125,r fv i16||pseudomonas putida
+1181,102,rhein||marinobacter hydrocarbonoclasticus
+1181,130,rhein||serratia liquefaciens
+1183,130,ri 19||serratia liquefaciens
+1184,61,ribavirin||enterobacter cloacae
+1184,141,ribavirin||staphylococcus epidermis
+1186,111,rifalazil||pantoea agglomerans
+1187,11,rifampicin||aggregatibacter actinomycetemcomitans
+1187,100,rifampicin||listeria monocytogenes serotype 4a
+1188,61,rifapentine||enterobacter cloacae
+1190,33,rimantadine||campylobacter jejuni
+1191,114,ritonavir||porphyromonas gingivalis
+1191,115,ritonavir||propionibacterium acnes
+1193,16,rk 25||aspergillus niger
+1193,52,rk 25||dengue virus type 2
+1194,44,rk 31||clostridium bacilli
+1195,14,rnaiii inhibiting peptide||arthrobacter sp
+1195,23,rnaiii inhibiting peptide||bacteroides eggerthii
+1195,68,rnaiii inhibiting peptide||escherichia coli o6 h1 strain cft073 atcc 700928 upec
+1195,84,rnaiii inhibiting peptide||human herpesvirus 3
+1195,143,rnaiii inhibiting peptide||staphylococcus haemolyticus
+1196,36,rosmarinic acid||candida glabrata
+1196,94,rosmarinic acid||klebsiella pneumoniae
+1196,104,rosmarinic acid||morganella morganii
+1196,127,rosmarinic acid||salmonella enterica
+1198,92,rt2||influenza b virus
+1201,127,rufloxacin||salmonella enterica
+1201,157,rufloxacin||streptococcus sanguis
+1202,81,rutaecarpine||hepatitis b virus f
+1202,86,rutaecarpine||human herpesvirus 5
+1202,160,rutaecarpine||streptomyces rubiginosus
+1203,43,rutin||citrobacter freundii
+1203,160,rutin||streptomyces rubiginosus
+1204,36,s 2 aminoethyl l cysteine hydrochloride||candida glabrata
+1204,89,s 2 aminoethyl l cysteine hydrochloride||human parainfluenza virus type 2
+1204,140,s 2 aminoethyl l cysteine hydrochloride||staphylococcus epidermidis
+1205,171,s 2 thiazoyl l cysteine||vibrio vulnificus
+1207,113,s 4 tolyl l cysteine||plasmodium falciparum
+1209,1,sage oil||achromobacter xylosoxidans
+1209,159,sage oil||streptomyces gordonii
+1209,168,sage oil||vibrio cholerae
+1210,7,salicylic acid||actinomyces oris
+1210,18,salicylic acid||bacillus anthracis
+1210,28,salicylic acid||burkholderia cenocepacia
+1212,45,saquinavir||clostridium leptum
+1212,91,saquinavir||influenza a virus
+1212,135,saquinavir||staphylococcus aureus
+1213,121,s carboxylmethyl l cysteine||pseudomonas chlororaphis
+1215,13,scrambled ll 37||aquifex aeolicus
+1215,74,scrambled ll 37||geobacillus kaustophilus
+1216,23,seg6d||bacteroides eggerthii
+1216,86,seg6d||human herpesvirus 5
+1218,153,sennidin a||streptococcus pneumoniae serotype 4
+1219,108,sertaconazole nitrate||mycobacterium tuberculosis
+1219,165,sertaconazole nitrate||varicella zoster virus
+1221,25,shikonin||bacteroides uniformis
+1222,77,siamycin i||hafnia paralvei
+1223,51,silver dihydrogen citrate||cryptococcus neoformans
+1224,144,silver ion||staphylococcus saprophyticus
+1224,164,silver ion||trueperella pyogenes
+1225,17,silver nanoparticles||bacillus amyloliquefaciens
+1226,111,silver nanowires||pantoea agglomerans
+1227,113,silver nitrate||plasmodium falciparum
+1227,153,silver nitrate||streptococcus pneumoniae serotype 4
+1228,49,silver sulfadiazine||corynebacterium ammoniagenes
+1228,79,silver sulfadiazine||helicobacter pylori
+1228,125,silver sulfadiazine||pseudomonas putida
+1229,97,silver sulphate||lactobacillus fermenti
+1229,163,silver sulphate||trichophyton mentagrophytes
+1230,52,silybin||dengue virus type 2
+1230,115,silybin||propionibacterium acnes
+1230,165,silybin||varicella zoster virus
+1231,54,simeprevir||dihydropteroate synthase type 1
+1231,81,simeprevir||hepatitis b virus f
+1231,166,simeprevir||vibrio anguillarum
+1232,47,sinapic acid||clostridium perfringens
+1232,164,sinapic acid||trueperella pyogenes
+1233,24,sinefungin||bacteroides fragilis
+1233,68,sinefungin||escherichia coli o6 h1 strain cft073 atcc 700928 upec
+1233,94,sinefungin||klebsiella pneumoniae
+1234,0,sinensetin||achromobacter sp
+1234,69,sinensetin||eubacterium ramulus
+1234,120,sinensetin||pseudomonas aeruginosa
+1235,123,sm6 l1 2c||pseudomonas japonica
+1236,27,sm6 l2 b33||baker s yeast
+1236,97,sm6 l2 b33||lactobacillus fermenti
+1236,166,sm6 l2 b33||vibrio anguillarum
+1237,42,sm6 l3 2c||chromobacterium violaceum
+1237,144,sm6 l3 2c||staphylococcus saprophyticus
+1237,148,sm6 l3 2c||streptococcus mitis
+1239,2,s methyl l cysteine||acinetobacter baumannii
+1239,5,s methyl l cysteine||acinetobacter sp
+1239,129,s methyl l cysteine||schistosoma
+1241,1,sodium chloride||achromobacter xylosoxidans
+1241,4,sodium chloride||acinetobacter oleiovorans
+1241,25,sodium chloride||bacteroides uniformis
+1242,25,sodium sulfate||bacteroides uniformis
+1242,31,sodium sulfate||burkholderia pseudomallei
+1243,56,sorbitol||eggerthella lenta
+1246,47,sp1||clostridium perfringens
+1246,112,sp1||pichia anomala
+1247,86,spermine||human herpesvirus 5
+1247,98,spermine||listeria ivanovii
+1247,101,spermine||lysinibacillus sphaericus
+1248,59,s phenyl l cysteine||enterobacter aerogenes
+1249,146,s phenyl l cysteine sulfoxide||streptococcus epidermidis
+1249,172,s phenyl l cysteine sulfoxide||yersinia enterocolitica
+1250,111,s propyl l cysteine||pantoea agglomerans
+1250,140,s propyl l cysteine||staphylococcus epidermidis
+1251,94,sq109||klebsiella pneumoniae
+1252,56,ssp a4k a11k||eggerthella lenta
+1252,74,ssp a4k a11k||geobacillus kaustophilus
+1252,82,ssp a4k a11k||hepatitis c virus
+1254,40,stearic acid||candida spp
+1255,45,stilbene||clostridium leptum
+1255,75,stilbene||haemophilus influenzae
+1255,102,stilbene||marinobacter hydrocarbonoclasticus
+1255,138,stilbene||staphylococcus chromogenes
+1256,8,streptomycin||actinoplanes missouriensis
+1256,14,streptomycin||arthrobacter sp
+1256,30,streptomycin||burkholderia multivorans
+1256,96,streptomycin||kocuria rhizophila
+1256,99,streptomycin||listeria monocytogenes
+1257,34,streptorubin b||candida albicans
+1257,74,streptorubin b||geobacillus kaustophilus
+1258,8,subtilosin||actinoplanes missouriensis
+1258,143,subtilosin||staphylococcus haemolyticus
+1258,164,subtilosin||trueperella pyogenes
+1259,46,sucrose||clostridium pasteurianum
+1262,37,sulfacetamide||candida guiliermondi
+1262,121,sulfacetamide||pseudomonas chlororaphis
+1263,71,sulfacytine||francisella novicida
+1263,160,sulfacytine||streptomyces rubiginosus
+1264,92,sulfadiazine||influenza b virus
+1264,93,sulfadiazine||klebsiella planticola
+1264,133,sulfadiazine||shigella flexneri
+1265,62,sulfadoxine||enterobacter ludwigi
+1266,31,sulfalene||burkholderia pseudomallei
+1266,59,sulfalene||enterobacter aerogenes
+1266,106,sulfalene||mycobacterium leprae
+1267,65,sulfamerazine||enterococcus faecium
+1268,1,sulfamethazine||achromobacter xylosoxidans
+1268,64,sulfamethazine||enterococcus faecalis
+1268,105,sulfamethazine||mycobacterium avium
+1269,70,sulfamethizole||firmicutes
+1270,38,sulfamethoxazole||candida krusei
+1271,13,sulfamoxole||aquifex aeolicus
+1271,40,sulfamoxole||candida spp
+1271,51,sulfamoxole||cryptococcus neoformans
+1271,78,sulfamoxole||halomonas pacifica
+1271,95,sulfamoxole||klebsiella variicola
+1272,20,sulfanilamide||bacillus licheniformis
+1272,57,sulfanilamide||eikenella corrodens
+1272,70,sulfanilamide||firmicutes
+1272,142,sulfanilamide||staphylococcus equorum
+1273,84,sulfaphenazole||human herpesvirus 3
+1274,5,sulfathiazole||acinetobacter sp
+1275,104,sulfisoxazole||morganella morganii
+1276,33,syringic acid||campylobacter jejuni
+1276,97,syringic acid||lactobacillus fermenti
+1276,137,syringic acid||staphylococcus caprae
+1276,142,syringic acid||staphylococcus equorum
+1277,170,tachyplesin iii||vibrio parahaemolyticus
+1278,110,tangeretin||obesumbacterium proteus
+1278,161,tangeretin||streptomyces sp
+1279,28,tangerine oil||burkholderia cenocepacia
+1279,65,tangerine oil||enterococcus faecium
+1279,109,tangerine oil||neisseria gonorrhoeae
+1280,3,tannic acid||acinetobacter nosocomialis
+1280,52,tannic acid||dengue virus type 2
+1280,87,tannic acid||human immunodeficiency virus
+1280,155,tannic acid||streptococcus salivarius
+1281,168,taurine||vibrio cholerae
+1282,3,tazobactam||acinetobacter nosocomialis
+1282,96,tazobactam||kocuria rhizophila
+1282,113,tazobactam||plasmodium falciparum
+1283,3,tea tree oil||acinetobacter nosocomialis
+1283,83,tea tree oil||human herpesvirus 1
+1283,110,tea tree oil||obesumbacterium proteus
+1283,148,tea tree oil||streptococcus mitis
+1284,54,teichoplanin||dihydropteroate synthase type 1
+1284,132,teichoplanin||shewanella oneidensis
+1285,32,telaprevir||burkholderia thailandensis
+1285,40,telaprevir||candida spp
+1285,52,telaprevir||dengue virus type 2
+1285,93,telaprevir||klebsiella planticola
+1286,17,telekin||bacillus amyloliquefaciens
+1287,124,telithromycin||pseudomonas libaniensis
+1287,141,telithromycin||staphylococcus epidermis
+1288,11,tellurite||aggregatibacter actinomycetemcomitans
+1288,16,tellurite||aspergillus niger
+1289,32,tenofovir||burkholderia thailandensis
+1289,170,tenofovir||vibrio parahaemolyticus
+1290,38,terconazole||candida krusei
+1291,88,terpinene 4 ol||human immunodeficiency virus 1
+1291,145,terpinene 4 ol||stenotrophomonas maltophilia
+1291,167,terpinene 4 ol||vibrio campbellii
+1292,30,tert butanol||burkholderia multivorans
+1292,83,tert butanol||human herpesvirus 1
+1292,153,tert butanol||streptococcus pneumoniae serotype 4
+1293,95,tet 20||klebsiella variicola
+1293,109,tet 20||neisseria gonorrhoeae
+1295,8,tet 26||actinoplanes missouriensis
+1295,122,tet 26||pseudomonas fluorescens
+1296,155,tetracycline||streptococcus salivarius
+1298,91,tetrazol 1 yl||influenza a virus
+1300,11,thimerosal||aggregatibacter actinomycetemcomitans
+1300,54,thimerosal||dihydropteroate synthase type 1
+1300,62,thimerosal||enterobacter ludwigi
+1300,129,thimerosal||schistosoma
+1300,130,thimerosal||serratia liquefaciens
+1300,158,thimerosal||streptococcus sobrinus
+1302,148,thonzonium bromide||streptococcus mitis
+1304,119,ticarcillin||pseudoalteromonas sp
+1304,165,ticarcillin||varicella zoster virus
+1306,97,tiliroside||lactobacillus fermenti
+1306,140,tiliroside||staphylococcus epidermidis
+1307,53,timolol||desulfovibrio africanus
+1307,57,timolol||eikenella corrodens
+1307,164,timolol||trueperella pyogenes
+1308,17,tioconazole||bacillus amyloliquefaciens
+1309,11,tipranavir||aggregatibacter actinomycetemcomitans
+1309,143,tipranavir||staphylococcus haemolyticus
+1310,17,titanium dioxide||bacillus amyloliquefaciens
+1310,82,titanium dioxide||hepatitis c virus
+1310,93,titanium dioxide||klebsiella planticola
+1310,114,titanium dioxide||porphyromonas gingivalis
+1310,129,titanium dioxide||schistosoma
+1311,142,tmb 8||staphylococcus equorum
+1312,84,tmc 151s c||human herpesvirus 3
+1313,68,tobramycin||escherichia coli o6 h1 strain cft073 atcc 700928 upec
+1313,102,tobramycin||marinobacter hydrocarbonoclasticus
+1313,159,tobramycin||streptomyces gordonii
+1314,59,tobramycin bismuth ethanedithiol||enterobacter aerogenes
+1314,128,tobramycin bismuth ethanedithiol||salmonella typhi
+1314,161,tobramycin bismuth ethanedithiol||streptomyces sp
+1315,153,tomentosin||streptococcus pneumoniae serotype 4
+1316,95,toremifene||klebsiella variicola
+1317,4,trans 2 dodecenoic acid||acinetobacter oleiovorans
+1317,126,trans 2 dodecenoic acid||raoultella ornithinolytica
+1318,137,trans 2 nonenal||staphylococcus caprae
+1319,27,trans 2 pentenal||baker s yeast
+1319,141,trans 2 pentenal||staphylococcus epidermis
+1321,77,trans stillbene||hafnia paralvei
+1321,123,trans stillbene||pseudomonas japonica
+1321,160,trans stillbene||streptomyces rubiginosus
+1322,12,tricaine||amycolatopsis orientalis
+1322,14,tricaine||arthrobacter sp
+1322,27,tricaine||baker s yeast
+1322,47,tricaine||clostridium perfringens
+1322,122,tricaine||pseudomonas fluorescens
+1323,61,triclosan||enterobacter cloacae
+1324,29,triethyl 2 10 15 20 24 26 29 31 33 34 nonakis 3 triethylphosphaniumyl propoxy hexacyclo 21 2 2 2 2 2 2 pentatriaconta 1 25 3 35 4 6 34 8 10 13 15 18 20 23 26 28 30 32 pentadecaen 4 yl oxy ethyl phosphanium decabromide||burkholderia cepacia
+1324,41,triethyl 2 10 15 20 24 26 29 31 33 34 nonakis 3 triethylphosphaniumyl propoxy hexacyclo 21 2 2 2 2 2 2 pentatriaconta 1 25 3 35 4 6 34 8 10 13 15 18 20 23 26 28 30 32 pentadecaen 4 yl oxy ethyl phosphanium decabromide||candida tropicalis
+1324,45,triethyl 2 10 15 20 24 26 29 31 33 34 nonakis 3 triethylphosphaniumyl propoxy hexacyclo 21 2 2 2 2 2 2 pentatriaconta 1 25 3 35 4 6 34 8 10 13 15 18 20 23 26 28 30 32 pentadecaen 4 yl oxy ethyl phosphanium decabromide||clostridium leptum
+1324,126,triethyl 2 10 15 20 24 26 29 31 33 34 nonakis 3 triethylphosphaniumyl propoxy hexacyclo 21 2 2 2 2 2 2 pentatriaconta 1 25 3 35 4 6 34 8 10 13 15 18 20 23 26 28 30 32 pentadecaen 4 yl oxy ethyl phosphanium decabromide||raoultella ornithinolytica
+1325,11,triethyl 3 33 2 triethylazaniumyl ethoxy 10 15 20 25 27 29 31 34 octakis 3 triethylazaniumyl propoxy hexacyclo 21 2 2 2 2 2 2 pentatriaconta 1 25 3 5 8 10 13 15 18 20 23 26 28 30 32 34 pentadecaen 4 yl oxy propyl azanium decabromide||aggregatibacter actinomycetemcomitans
+1325,13,triethyl 3 33 2 triethylazaniumyl ethoxy 10 15 20 25 27 29 31 34 octakis 3 triethylazaniumyl propoxy hexacyclo 21 2 2 2 2 2 2 pentatriaconta 1 25 3 5 8 10 13 15 18 20 23 26 28 30 32 34 pentadecaen 4 yl oxy propyl azanium decabromide||aquifex aeolicus
+1325,55,triethyl 3 33 2 triethylazaniumyl ethoxy 10 15 20 25 27 29 31 34 octakis 3 triethylazaniumyl propoxy hexacyclo 21 2 2 2 2 2 2 pentatriaconta 1 25 3 5 8 10 13 15 18 20 23 26 28 30 32 34 pentadecaen 4 yl oxy propyl azanium decabromide||edwardsiella tarda
+1325,86,triethyl 3 33 2 triethylazaniumyl ethoxy 10 15 20 25 27 29 31 34 octakis 3 triethylazaniumyl propoxy hexacyclo 21 2 2 2 2 2 2 pentatriaconta 1 25 3 5 8 10 13 15 18 20 23 26 28 30 32 34 pentadecaen 4 yl oxy propyl azanium decabromide||human herpesvirus 5
+1325,107,triethyl 3 33 2 triethylazaniumyl ethoxy 10 15 20 25 27 29 31 34 octakis 3 triethylazaniumyl propoxy hexacyclo 21 2 2 2 2 2 2 pentatriaconta 1 25 3 5 8 10 13 15 18 20 23 26 28 30 32 34 pentadecaen 4 yl oxy propyl azanium decabromide||mycobacterium smegmatis
+1326,83,trimethoprim sulfamethoxazole||human herpesvirus 1
+1327,146,trimethoxyflavone||streptococcus epidermidis
+1327,151,trimethoxyflavone||streptococcus parasanguinis
+1329,7,trimethyl 3 4 3 trimethylphosphaniumyl propoxy phenoxy propyl phosphanium dibromide||actinomyces oris
+1329,171,trimethyl 3 4 3 trimethylphosphaniumyl propoxy phenoxy propyl phosphanium dibromide||vibrio vulnificus
+1330,47,trimethyl 2 10 15 20 24 26 29 31 33 34 nonakis 3 trimethylphosphaniumyl propoxy hexacyclo 21 2 2 2 2 2 2 pentatriaconta 1 25 3 35 4 6 34 8 10 13 15 18 20 23 26 28 30 32 pentadecaen 4 yl oxy ethyl phosphanium decabromide||clostridium perfringens
+1330,74,trimethyl 2 10 15 20 24 26 29 31 33 34 nonakis 3 trimethylphosphaniumyl propoxy hexacyclo 21 2 2 2 2 2 2 pentatriaconta 1 25 3 35 4 6 34 8 10 13 15 18 20 23 26 28 30 32 pentadecaen 4 yl oxy ethyl phosphanium decabromide||geobacillus kaustophilus
+1331,24,trimethyl 3 33 2 trimethylazaniumyl ethoxy 10 15 20 25 27 29 31 34 octakis 3 trimethylazaniumyl propoxy hexacyclo 21 2 2 2 2 2 2 pentatriaconta 1 25 3 5 8 10 13 15 18 20 23 26 28 30 32 34 pentadecaen 4 yl oxy propyl azanium decabromide||bacteroides fragilis
+1331,52,trimethyl 3 33 2 trimethylazaniumyl ethoxy 10 15 20 25 27 29 31 34 octakis 3 trimethylazaniumyl propoxy hexacyclo 21 2 2 2 2 2 2 pentatriaconta 1 25 3 5 8 10 13 15 18 20 23 26 28 30 32 34 pentadecaen 4 yl oxy propyl azanium decabromide||dengue virus type 2
+1331,145,trimethyl 3 33 2 trimethylazaniumyl ethoxy 10 15 20 25 27 29 31 34 octakis 3 trimethylazaniumyl propoxy hexacyclo 21 2 2 2 2 2 2 pentatriaconta 1 25 3 5 8 10 13 15 18 20 23 26 28 30 32 34 pentadecaen 4 yl oxy propyl azanium decabromide||stenotrophomonas maltophilia
+1333,17,tyrosol||bacillus amyloliquefaciens
+1333,20,tyrosol||bacillus licheniformis
+1333,107,tyrosol||mycobacterium smegmatis
+1334,60,tyrphostin 9||enterobacter cancerogenus
+1335,5,tyrphostin ag1478||acinetobacter sp
+1335,24,tyrphostin ag1478||bacteroides fragilis
+1335,144,tyrphostin ag1478||staphylococcus saprophyticus
+1336,18,tzd c8||bacillus anthracis
+1336,23,tzd c8||bacteroides eggerthii
+1337,6,umbelliferone||actinobacillus actinomycetemcomitans
+1337,140,umbelliferone||staphylococcus epidermidis
+1337,156,umbelliferone||streptococcus sanguinis
+1338,48,undecanoic acid||coagulase negative staphylococci
+1341,42,ursolic acid||chromobacterium violaceum
+1341,149,ursolic acid||streptococcus mutans
+1341,170,ursolic acid||vibrio parahaemolyticus
+1342,46,usnic acid||clostridium pasteurianum
+1342,73,usnic acid||gardnerella vaginalis
+1345,128,vanillin||salmonella typhi
+1346,6,vanillylacetone||actinobacillus actinomycetemcomitans
+1346,101,vanillylacetone||lysinibacillus sphaericus
+1346,123,vanillylacetone||pseudomonas japonica
+1346,144,vanillylacetone||staphylococcus saprophyticus
+1348,13,vidarabine||aquifex aeolicus
+1348,17,vidarabine||bacillus amyloliquefaciens
+1349,79,viomycin||helicobacter pylori
+1349,143,viomycin||staphylococcus haemolyticus
+1350,104,virginiamycin m1||morganella morganii
+1351,92,virstatin||influenza b virus
+1351,140,virstatin||staphylococcus epidermidis
+1352,20,vitamin c||bacillus licheniformis
+1353,40,vitamin e||candida spp
+1354,68,vitexin||escherichia coli o6 h1 strain cft073 atcc 700928 upec
+1355,109,voriconazole||neisseria gonorrhoeae
+1355,132,voriconazole||shewanella oneidensis
+1355,150,voriconazole||streptococcus oralis
+1355,159,voriconazole||streptomyces gordonii
+1355,168,voriconazole||vibrio cholerae
+1356,153,vs2||streptococcus pneumoniae serotype 4
+1358,9,w 7 hydrochloride||aeromonas hydrophila
+1358,120,w 7 hydrochloride||pseudomonas aeruginosa
+1358,170,w 7 hydrochloride||vibrio parahaemolyticus
+1359,22,wheat bran||bacteroides
+1359,109,wheat bran||neisseria gonorrhoeae
+1359,154,wheat bran||streptococcus pyogenes
+1360,20,yc 1 compound||bacillus licheniformis
+1361,58,yohimbine hydrochloride||enteric bacteria and other eubacteria
+1362,40,zalcitabine||candida spp
+1362,143,zalcitabine||staphylococcus haemolyticus
+1362,150,zalcitabine||streptococcus oralis
+1363,43,zanamivir||citrobacter freundii
+1363,120,zanamivir||pseudomonas aeruginosa
+1363,134,zanamivir||sphingomonas sp ibu 2
+1364,39,zeaxanthin||candida parapsilosis
+1365,167,zidovudine||vibrio campbellii
+1366,58,zinc||enteric bacteria and other eubacteria
+1367,18,zinc dichloride||bacillus anthracis
+1367,28,zinc dichloride||burkholderia cenocepacia
+1367,104,zinc dichloride||morganella morganii
+1367,159,zinc dichloride||streptomyces gordonii
+1368,52,zinc nitrate||dengue virus type 2
+1369,141,zinc oxide||staphylococcus epidermis
+1370,49,zinc sulfate||corynebacterium ammoniagenes
+1371,38,zno nanoparticles||candida krusei
+1372,114,zotepine||porphyromonas gingivalis

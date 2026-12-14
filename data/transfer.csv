@@ -1,0 +1,1501 @@
+drug_idx0,microbe_idx0,drug_name,microbe_name,drug_seen_in_mdad,microbe_seen_in_mdad,category,label
+1477,56,Protin,Escherichia coli,False,True,unseen_drug,1
+635,105,Cell-free supernatant of Pseudomonas fluorescens,Shewanella baltica,False,False,both_unseen,1
+1460,93,Polyphenols of honey,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1427,125,Phytochemical of Carex scabrifolia,Streptococcus pyogenes,False,True,unseen_drug,0
+1225,44,Methanolic extract of Cuminum cyminum,Cronobacter sakazakii,False,True,unseen_drug,1
+249,107,"2-{[5-hydroxy-1,7-bis(4-hydroxyphenyl)heptan-3-yl]oxy}-6-(hydroxymethyl)oxane-3,4,5-triol",Staphylococcus aureus,False,True,unseen_drug,0
+1073,56,Juniper,Escherichia coli,False,True,unseen_drug,1
+742,16,Culture supernatant of Bacillus licheniformis sp. SP1,Bacillus pumilus,False,False,both_unseen,1
+1197,19,MBP-QQ protein (QQ-8),Bacillus subtilis,False,True,unseen_drug,1
+153,136,12C6 Antibody,Vibrio harveyi,False,True,unseen_drug,0
+1376,53,Palmarosa oil,Enterococcus faecium,False,True,unseen_drug,0
+1462,113,Pompia essential oils,Staphylococcus epidermis,False,True,unseen_drug,0
+1150,72,Lemongrass oil,Listeria ivanovii,False,True,unseen_drug,0
+431,45,Aerial part extract of Aciotis rubricaulis (Mart. ex DC.) Triana,Cryptococcus neoformans,False,True,unseen_drug,0
+1194,19,MBP-QQ protein (QQ-5),Bacillus subtilis,False,True,unseen_drug,1
+512,93,Bark extract of Swietenia mahogani (L.) Jacq.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+466,54,Angelica root oil,Enterococcus gallinarum,False,True,unseen_drug,0
+442,25,AHL lactonase,Burkholderia dolosa,False,False,both_unseen,1
+700,125,Coral bacterial extract of Vibrio natriegens,Streptococcus pyogenes,False,True,unseen_drug,1
+1131,93,Leaf extract of Mangifera indica,Pseudomonas aeruginosa,False,True,unseen_drug,1
+700,119,Coral bacterial extract of Vibrio natriegens,Streptococcus gordonii,False,True,unseen_drug,0
+442,104,AHL lactonase,Serratia plymuthica,False,False,both_unseen,1
+1480,93,Pseudoalteromonas marina T96,Pseudomonas aeruginosa,False,True,unseen_drug,1
+754,93,Culture supernatant of Ferrimonas balearica S8-05,Pseudomonas aeruginosa,False,True,unseen_drug,1
+474,9,Aqueous extract of Salvadora persica,Aeromonas sobria,False,True,unseen_drug,0
+861,86,Double antibiotic paste gels,Porphyromonas gingivalis,False,True,unseen_drug,1
+901,68,Ethyl acetate fraction of Himatanthus drasticus,Klebsiella pneumoniae,False,True,unseen_drug,1
+1222,35,Methanolic extract of chestnut honey,Candida guiliermondi,False,True,unseen_drug,0
+589,44,Cananga oil,Cronobacter sakazakii,False,True,unseen_drug,0
+1142,100,Leaf extract of Simarouba glauca DC.,Salmonella enterica,False,True,unseen_drug,0
+1216,50,Methanol extract of Haliclona megastoma,Enterobacter cancerogenus,False,True,unseen_drug,0
+589,110,Cananga oil,Staphylococcus chromogenes,False,True,unseen_drug,0
+781,107,Cypress oil,Staphylococcus aureus,False,True,unseen_drug,1
+1436,56,Phytochemical of Platycarya strobilacea,Escherichia coli,False,True,unseen_drug,1
+1105,81,Laccase,Mycobacterium avium,False,True,unseen_drug,0
+1030,23,Human paraoxonases (hPON2),Burkholderia cenocepacia,False,True,unseen_drug,0
+427,121,Acetone extract of Salvadora persica,Streptococcus mutans,False,True,unseen_drug,1
+911,31,Extract of Lentinula edodes,Campylobacter jejuni,False,True,unseen_drug,0
+936,2,Fraction (F1) of Glycyrrhiza glabra,Acinetobacter baumannii,False,True,unseen_drug,1
+732,126,Culture supernatant of Actinomycetes 86,Streptococcus salivarius,False,True,unseen_drug,0
+1112,93,Leaf extract of Aphanamixis polystachya (Wall.) R. Parker,Pseudomonas aeruginosa,False,True,unseen_drug,1
+462,88,Amomum tsaoko,Propionibacterium acnes,False,True,unseen_drug,0
+910,121,Extract of Hypsizygus marmoreus,Streptococcus mutans,False,True,unseen_drug,1
+424,51,Acacia Honey,Enterobacter ludwigi,False,True,unseen_drug,0
+630,122,Cell extract of Bifidobacterium longum ATCC 15707,Streptococcus oralis,False,True,unseen_drug,0
+1586,75,Sponge extract of Pione vastifica,Microbacterium laevaniformans,False,False,both_unseen,0
+581,138,C8:HLB16,Vibrio vulnificus,False,True,unseen_drug,0
+966,122,GalAxG4,Streptococcus oralis,False,True,unseen_drug,0
+1494,98,Putisolvin I,Pseudomonas putida,False,True,unseen_drug,1
+1437,52,Phytochemical of Punica granatum,Enterococcus faecalis,False,True,unseen_drug,0
+1141,93,Leaf extract of Simarouba amara Aubl.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+814,93,Defensin,Pseudomonas aeruginosa,False,True,unseen_drug,1
+920,97,Fermented cloudberry,Pseudomonas libaniensis,False,True,unseen_drug,1
+700,37,Coral bacterial extract of Vibrio natriegens,Candida parapsilosis,False,True,unseen_drug,0
+1136,93,Leaf extract of Piper reticulatum L.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1188,107,Mandarin oil,Staphylococcus aureus,False,True,unseen_drug,1
+580,56,C8:1G,Escherichia coli,False,True,unseen_drug,1
+1594,93,Stem extract of Guarea grandifolia DC.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+460,93,"Aminopropyl-functionalized silica gel [(5-oxo-2,5-dihydrofuran-3-yl)methyl acetate",Pseudomonas aeruginosa,False,True,unseen_drug,1
+560,4,Bulb extract of Eleutherine americana Merr.,Acinetobacter nosocomialis,False,True,unseen_drug,0
+1140,93,Leaf extract of Ruptiliocarpon caracolito L.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1119,124,Leaf extract of Chukrasia tabularis A.Juss.,Streptococcus pneumoniae,False,True,unseen_drug,0
+676,41,Clove leaf oil,Citrobacter freundii,False,True,unseen_drug,0
+499,93,Bark extract of Cedrela salvadorensis Standl.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1135,36,Leaf extract of Piper pseudolindenii C. DC.,Candida krusei,False,True,unseen_drug,0
+1554,131,Seg5D,Streptomyces gordonii,False,True,unseen_drug,0
+1078,73,kappa-casein macropeptide,Listeria monocytogenes,False,True,unseen_drug,1
+1417,56,Phytochemical,Escherichia coli,False,True,unseen_drug,1
+736,50,Culture supernatant of Actinomycetes A745,Enterobacter cancerogenus,False,True,unseen_drug,0
+1192,93,MBP-QQ protein (QQ-3),Pseudomonas aeruginosa,False,True,unseen_drug,1
+1037,107,Hyicin 4244,Staphylococcus aureus,False,True,unseen_drug,1
+1109,125,Lactonase SsoPox,Streptococcus pyogenes,False,True,unseen_drug,0
+1596,93,Stem extract of Miconia pittieri Cogn.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1045,121,IgY anti S. mutans ComD,Streptococcus mutans,False,True,unseen_drug,1
+1432,85,Phytochemical of Lythrum salicaria,Pichia anomala,False,True,unseen_drug,0
+1074,107,Juniper berry oil,Staphylococcus aureus,False,True,unseen_drug,1
+840,32,Dichloromethane fraction of Equisetum hyemale,Candida albicans,False,True,unseen_drug,1
+1228,42,Methanolic extract of Opuntia fucus-indica,Coagulase- negative staphylococci,False,True,unseen_drug,0
+1470,121,Proleathe,Streptococcus mutans,False,True,unseen_drug,1
+1523,24,Rosewood oil,Burkholderia cepacia,False,True,unseen_drug,0
+743,56,Culture supernatant of Bacillus licheniformis sp. SP10,Escherichia coli,False,True,unseen_drug,1
+442,30,AHL lactonase,Burkholderia vietnamiensis,False,False,both_unseen,1
+1463,81,PON1,Mycobacterium avium,False,True,unseen_drug,0
+676,107,Clove leaf oil,Staphylococcus aureus,False,True,unseen_drug,1
+1417,27,Phytochemical,Burkholderia pseudomallei,False,True,unseen_drug,0
+1463,93,PON1,Pseudomonas aeruginosa,False,True,unseen_drug,1
+967,93,GalAxPSG3,Pseudomonas aeruginosa,False,True,unseen_drug,1
+996,47,Grapefruit essential oils,Eikenella corrodens,False,True,unseen_drug,0
+442,18,AHL lactonase,Bacillus spp.,False,False,both_unseen,1
+1246,122,Modified triple antibiotic paste gels,Streptococcus oralis,False,True,unseen_drug,0
+943,93,Fruit extract of Trichilia martiana C. DC.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+587,93,CAMA,Pseudomonas aeruginosa,True,True,seen_seen,1
+699,125,Coral bacterial extract of Halomonas salaria,Streptococcus pyogenes,False,True,unseen_drug,1
+678,102,Clover Honey,Serratia liquefaciens,False,True,unseen_drug,0
+1484,93,Pseudomonas alcaligenes Le4-4,Pseudomonas aeruginosa,False,True,unseen_drug,1
+514,96,Bark extract of Trichilia martiana C. DC.,Pseudomonas japonica,False,True,unseen_drug,0
+386,47,5-butylthio- DADMe-ImmucillinAs,Eikenella corrodens,False,True,unseen_drug,0
+1190,19,MBP-QQ protein (QQ-12),Bacillus subtilis,False,True,unseen_drug,1
+634,93,Cell-free lysate of endophytic bacteria Enterobacter asburiae PT39,Pseudomonas aeruginosa,False,True,unseen_drug,1
+512,68,Bark extract of Swietenia mahogani (L.) Jacq.,Klebsiella pneumoniae,False,True,unseen_drug,0
+1232,38,Methanolic extract of Syzygium aromaticum,Candida spp.,False,True,unseen_drug,0
+1467,93,PqsD inhibitor 1,Pseudomonas aeruginosa,False,True,unseen_drug,1
+996,110,Grapefruit essential oils,Staphylococcus chromogenes,False,True,unseen_drug,0
+887,32,Ethanol extract of Artemisia princeps,Candida albicans,False,True,unseen_drug,0
+1124,70,Leaf extract of Guarea bullata Radlk.,Kocuria rhizophila,False,True,unseen_drug,0
+1119,24,Leaf extract of Chukrasia tabularis A.Juss.,Burkholderia cepacia,False,True,unseen_drug,0
+1224,53,Methanolic extract of Coriandrum sativum,Enterococcus faecium,False,True,unseen_drug,0
+1197,56,MBP-QQ protein (QQ-8),Escherichia coli,False,True,unseen_drug,1
+442,137,AHL lactonase,Vibrio parahaemolyticus,False,True,unseen_drug,1
+627,56,Cell extract of Bifidobacterium catenulatum ATCC 27539,Escherichia coli,False,True,unseen_drug,1
+541,56,Biosurfactant S9BS,Escherichia coli,False,True,unseen_drug,1
+1434,36,Phytochemical of Morus bombycis,Candida krusei,False,True,unseen_drug,0
+1467,75,PqsD inhibitor 1,Microbacterium laevaniformans,False,False,both_unseen,0
+1698,68,Wood extract of Swietenia macrophylla King,Klebsiella pneumoniae,False,True,unseen_drug,0
+971,93,GalBxG2,Pseudomonas aeruginosa,False,True,unseen_drug,1
+508,127,Bark extract of Guarea pyriformis T. D. Penn.,Streptococcus sanguinis,False,True,unseen_drug,0
+500,35,Bark extract of Cedrela tonduzii C. DC.,Candida guiliermondi,False,True,unseen_drug,0
+1699,68,Wood extract of Swietenia mahogani (L.) Jacq.,Klebsiella pneumoniae,False,True,unseen_drug,0
+1595,135,Stem extract of Leandra melanodesma (Naudin) Cogn.,Vibrio cholerae,False,True,unseen_drug,0
+892,112,Ethanol extract of whole plant,Staphylococcus epidermidis,False,True,unseen_drug,1
+899,34,Ethyl acetate extract of Piper betle,Candida glabrata,False,True,unseen_drug,0
+1025,44,Horse liver esterase,Cronobacter sakazakii,False,True,unseen_drug,0
+756,32,Culture supernatant of Halobacillus trueperi S6-16,Candida albicans,False,True,unseen_drug,0
+1685,68,Water extract of leaves,Klebsiella pneumoniae,False,True,unseen_drug,0
+894,93,Ethanolic extract of Burdock leaf,Pseudomonas aeruginosa,False,True,unseen_drug,1
+988,93,Global iron-responsive regulatory gene missense mutant furC6Tc,Pseudomonas aeruginosa,False,True,unseen_drug,0
+508,114,Bark extract of Guarea pyriformis T. D. Penn.,Staphylococcus equorum,False,True,unseen_drug,0
+817,93,Delftia sp. Le2-5,Pseudomonas aeruginosa,False,True,unseen_drug,1
+581,93,C8:HLB16,Pseudomonas aeruginosa,False,True,unseen_drug,1
+970,93,GalBG1,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1150,107,Lemongrass oil,Staphylococcus aureus,False,True,unseen_drug,1
+1105,77,Laccase,Micrococcus luteus,False,True,unseen_drug,0
+1397,93,Penicillin V acylases,Pseudomonas aeruginosa,False,True,unseen_drug,1
+725,97,Culture fluid of Pseudomonas aeruginosa delta lasR delta rhlR,Pseudomonas libaniensis,False,True,unseen_drug,0
+1141,39,Leaf extract of Simarouba amara Aubl.,Candida tropicalis,False,True,unseen_drug,0
+1495,98,Putisolvin II,Pseudomonas putida,False,True,unseen_drug,1
+628,6,Cell extract of Bifidobacterium infantis ATCC 15697,Acinetobacter sp.,False,True,unseen_drug,0
+1234,139,Methanolic extract of Trigonella foenum-graceum (seed),Yersinia enterocolitica,False,True,unseen_drug,0
+1713,93,Zinc nanostructures,Pseudomonas aeruginosa,False,True,unseen_drug,1
+983,107,Geranium oil,Staphylococcus aureus,False,True,unseen_drug,1
+1145,84,Leaf extract of Trichilia martiana C. DC.,Pantoea agglomerans,False,True,unseen_drug,0
+1119,93,Leaf extract of Chukrasia tabularis A.Juss.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+825,27,Dextranase,Burkholderia pseudomallei,False,True,unseen_drug,0
+442,22,AHL lactonase,Burkholderia anthina,False,False,both_unseen,1
+1194,31,MBP-QQ protein (QQ-5),Campylobacter jejuni,False,True,unseen_drug,0
+1246,86,Modified triple antibiotic paste gels,Porphyromonas gingivalis,False,True,unseen_drug,1
+911,129,Extract of Lentinula edodes,Streptococcus sobrinus,False,True,unseen_drug,1
+717,125,Culture extract of Micrococcus luteus,Streptococcus pyogenes,False,True,unseen_drug,1
+1385,107,Parsley seed oil,Staphylococcus aureus,False,True,unseen_drug,1
+499,13,Bark extract of Cedrela salvadorensis Standl.,Aspergillus fumigatus,False,True,unseen_drug,0
+570,121,C12:HLB16,Streptococcus mutans,False,True,unseen_drug,1
+501,116,Bark extract of Chukrasia tabularis A.Juss.,Staphylococcus saprophyticus,False,True,unseen_drug,0
+1112,42,Leaf extract of Aphanamixis polystachya (Wall.) R. Parker,Coagulase- negative staphylococci,False,True,unseen_drug,0
+188,3,2-(2-(2-Azidoacetamido)-5-nitrophenyl)-2-oxo-N-(prop-2-yn-1-yl)acetamide,Acinetobacter guillouiae,True,False,unseen_microbe,0
+582,107,Cade oil,Staphylococcus aureus,False,True,unseen_drug,1
+767,62,Culture supernatant of Streptomyces lanatus,Haemophilus influenzae,False,True,unseen_drug,0
+696,125,Coral bacterial extract of Bacillus horikoshii,Streptococcus pyogenes,False,True,unseen_drug,1
+1216,37,Methanol extract of Haliclona megastoma,Candida parapsilosis,False,True,unseen_drug,0
+828,32,Dhvar 4-PDMS,Candida albicans,False,True,unseen_drug,1
+1386,107,Patchouli oil,Staphylococcus aureus,False,True,unseen_drug,1
+762,107,Culture supernatant of Streptomyces akiyoshiensis HBUM174525,Staphylococcus aureus,False,True,unseen_drug,1
+1197,95,MBP-QQ protein (QQ-8),Pseudomonas fluorescens,False,True,unseen_drug,0
+767,0,Culture supernatant of Streptomyces lanatus,Achromobacter sp.,False,True,unseen_drug,0
+1219,15,Methanol extracts Thymus vulgaris,Bacillus cereus,False,True,unseen_drug,1
+474,121,Aqueous extract of Salvadora persica,Streptococcus mutans,False,True,unseen_drug,1
+1129,83,Leaf extract of Guarea pyriformis T. D. Penn.,Obesumbacterium proteus,False,True,unseen_drug,0
+489,39,Bacteriocin,Candida tropicalis,False,True,unseen_drug,1
+1008,92,Hemicellulase,Pseudoalteromonas sp.,False,True,unseen_drug,0
+1555,130,Seg5L,Streptococcus suis,False,False,both_unseen,0
+712,44,Crude extract of Equisetum hyemale,Cronobacter sakazakii,False,True,unseen_drug,0
+1494,85,Putisolvin I,Pichia anomala,False,True,unseen_drug,0
+573,59,C14:HLB16,Fusarium solani,False,True,unseen_drug,0
+894,40,Ethanolic extract of Burdock leaf,Chromobacterium violaceum,False,True,unseen_drug,0
+490,93,Bacteriophage,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1690,85,Whole Phytochemical of Peperomia vinasiana C. DC.,Pichia anomala,False,True,unseen_drug,0
+513,75,Bark extract of Tamarix aphylla L.,Microbacterium laevaniformans,False,False,both_unseen,1
+1188,96,Mandarin oil,Pseudomonas japonica,False,True,unseen_drug,0
+1232,94,Methanolic extract of Syzygium aromaticum,Pseudomonas chlororaphis,False,True,unseen_drug,0
+997,105,Green tea polyphenols,Shewanella baltica,False,False,both_unseen,1
+1192,19,MBP-QQ protein (QQ-3),Bacillus subtilis,False,True,unseen_drug,1
+623,44,Celery seed oil,Cronobacter sakazakii,False,True,unseen_drug,0
+684,89,Coli-proteus bacteriophage,Proteus mirabilis,False,True,unseen_drug,1
+509,93,Bark extract of Ruptiliocarpon caracolito L.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1213,62,Methanol extract of actinomycetes strain NIO 10090,Haemophilus influenzae,False,True,unseen_drug,0
+715,125,Culture extract of Actinobacterium sp,Streptococcus pyogenes,False,True,unseen_drug,1
+1167,43,Litsea oil,Corynebacterium ammoniagenes,False,True,unseen_drug,0
+529,42,Bergamot oil,Coagulase- negative staphylococci,False,True,unseen_drug,0
+899,46,Ethyl acetate extract of Piper betle,Edwardsiella tarda,False,True,unseen_drug,0
+691,93,Coprisin,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1045,4,IgY anti S. mutans ComD,Acinetobacter nosocomialis,False,True,unseen_drug,0
+828,120,Dhvar 4-PDMS,Streptococcus mitis,False,True,unseen_drug,0
+152,112,12A1 Antibody,Staphylococcus epidermidis,False,True,unseen_drug,1
+1017,68,Hexane extract of Hyptis suaveolens,Klebsiella pneumoniae,False,True,unseen_drug,1
+218,112,2-amino-3-(2-nitrophenyl)propanoic acid,Staphylococcus epidermidis,True,True,seen_seen,0
+554,98,Brominated furanone,Pseudomonas putida,False,True,unseen_drug,0
+553,50,BpiB09,Enterobacter cancerogenus,False,True,unseen_drug,0
+1190,56,MBP-QQ protein (QQ-12),Escherichia coli,False,True,unseen_drug,1
+472,112,Aqueous acetone-soluble fracton of NDM,Staphylococcus epidermidis,False,True,unseen_drug,1
+745,107,Culture supernatant of Bacillus licheniformis sp. SP3,Staphylococcus aureus,False,True,unseen_drug,0
+1211,95,Methanol extract of actinomycetes strain NIO 10058,Pseudomonas fluorescens,False,True,unseen_drug,0
+437,101,Aerial part extract of Ossaea brenesii Standl.,Salmonella Typhi,False,True,unseen_drug,0
+642,113,Chloramphenical,Staphylococcus epidermis,False,True,unseen_drug,0
+529,52,Bergamot oil,Enterococcus faecalis,False,True,unseen_drug,0
+822,39,Dental filling material (V47188-2),Candida tropicalis,False,True,unseen_drug,0
+1131,54,Leaf extract of Mangifera indica,Enterococcus gallinarum,False,True,unseen_drug,0
+572,107,C14:10G,Staphylococcus aureus,False,True,unseen_drug,1
+1553,89,sdLi crude extract,Proteus mirabilis,False,True,unseen_drug,1
+1035,107,Hydrocellular foam,Staphylococcus aureus,False,True,unseen_drug,1
+1536,69,S-benzyl-L-cysteines sulfoxide,Klebsiella variicola,False,True,unseen_drug,0
+941,93,Fruit extract of Ruptiliocarpon caracolito L.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+891,112,Ethanol extract of leaves,Staphylococcus epidermidis,False,True,unseen_drug,1
+509,29,Bark extract of Ruptiliocarpon caracolito L.,Burkholderia thailandensis,False,True,unseen_drug,0
+569,56,C12:1G,Escherichia coli,False,True,unseen_drug,1
+771,107,Culture supernatant of Streptomyces turgidiscabies HBUM174876,Staphylococcus aureus,False,True,unseen_drug,1
+581,30,C8:HLB16,Burkholderia vietnamiensis,False,False,both_unseen,0
+1423,93,Phytochemical of Carex dimorpholepis,Pseudomonas aeruginosa,False,True,unseen_drug,1
+435,62,Aerial part extract of Monochaetum floribundum Naudin,Haemophilus influenzae,False,True,unseen_drug,0
+1364,108,Origanum oil,Staphylococcus capitis,False,True,unseen_drug,0
+1386,33,Patchouli oil,Candida dubliniensis,False,True,unseen_drug,0
+728,77,Culture fluid of Pseudomonas aeruginosa delta pqsA::tet,Micrococcus luteus,False,True,unseen_drug,0
+742,95,Culture supernatant of Bacillus licheniformis sp. SP1,Pseudomonas fluorescens,False,True,unseen_drug,1
+1469,107,ProAnthocyanidin A2-phosphatidylCholine,Staphylococcus aureus,False,True,unseen_drug,1
+1356,103,Oil of Syzygium aromaticum,Serratia marcescens,False,True,unseen_drug,0
+1490,19,Pseudomonas sp. Le3-4,Bacillus subtilis,False,True,unseen_drug,0
+1596,134,Stem extract of Miconia pittieri Cogn.,Vibrio campbellii,False,True,unseen_drug,0
+1442,72,Pimento berry oil,Listeria ivanovii,False,True,unseen_drug,0
+889,29,Ethanol extract of flower,Burkholderia thailandensis,False,True,unseen_drug,0
+861,70,Double antibiotic paste gels,Kocuria rhizophila,False,True,unseen_drug,0
+749,59,Culture supernatant of Bacillus licheniformis sp. SP7,Fusarium solani,False,True,unseen_drug,0
+1017,56,Hexane extract of Hyptis suaveolens,Escherichia coli,False,True,unseen_drug,1
+742,106,Culture supernatant of Bacillus licheniformis sp. SP1,Shigella sonneii,False,False,both_unseen,1
+489,110,Bacteriocin,Staphylococcus chromogenes,False,True,unseen_drug,0
+1594,92,Stem extract of Guarea grandifolia DC.,Pseudoalteromonas sp.,False,True,unseen_drug,0
+981,107,Gentamycin Sulphate,Staphylococcus aureus,False,True,unseen_drug,1
+691,107,Coprisin,Staphylococcus aureus,False,True,unseen_drug,1
+513,3,Bark extract of Tamarix aphylla L.,Acinetobacter guillouiae,False,False,both_unseen,1
+823,118,Dental filling material (V47188-3),Streptococcus epidermidis,False,True,unseen_drug,0
+1421,93,Phytochemical of Carex arenicola,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1224,44,Methanolic extract of Coriandrum sativum,Cronobacter sakazakii,False,True,unseen_drug,1
+508,93,Bark extract of Guarea pyriformis T. D. Penn.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+740,93,Culture supernatant of Bacillus cereus SS-04,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1427,93,Phytochemical of Carex scabrifolia,Pseudomonas aeruginosa,False,True,unseen_drug,1
+599,107,Carrot seed oil,Staphylococcus aureus,False,True,unseen_drug,1
+164,2,14-A5 cell-free culture supernatant extract,Acinetobacter baumannii,False,True,unseen_drug,1
+941,88,Fruit extract of Ruptiliocarpon caracolito L.,Propionibacterium acnes,False,True,unseen_drug,0
+729,11,Culture fluid of Pseudomonas aeruginosa delta rhlI,Agrobacterium tumefaciens,False,False,both_unseen,1
+1458,48,Polyfloral Honey,Enterobacter aerogenes,False,True,unseen_drug,0
+1196,56,MBP-QQ protein (QQ-7),Escherichia coli,False,True,unseen_drug,1
+1553,93,sdLi crude extract,Pseudomonas aeruginosa,False,True,unseen_drug,0
+1215,103,Methanol extract of Clathria atrasanguinea,Serratia marcescens,False,True,unseen_drug,1
+1031,93,Human paraoxonases (hPON3),Pseudomonas aeruginosa,False,True,unseen_drug,1
+642,19,Chloramphenical,Bacillus subtilis,False,True,unseen_drug,1
+1195,19,MBP-QQ protein (QQ-6),Bacillus subtilis,False,True,unseen_drug,1
+1235,40,Methanolic extract of Zingiber officinale,Chromobacterium violaceum,False,True,unseen_drug,0
+654,107,Ch_AHA_Ct-Dhvar5,Staphylococcus aureus,False,True,unseen_drug,1
+1018,68,Hexane fraction of Himatanthus drasticus,Klebsiella pneumoniae,False,True,unseen_drug,1
+701,12,Coral bacterial extract of Vibrio parahaemolyticus,Alcaligenes faecalis,False,False,both_unseen,0
+1684,107,Water extract of green stem,Staphylococcus aureus,False,True,unseen_drug,0
+1672,12,Vetiver Haiti oil,Alcaligenes faecalis,False,False,both_unseen,0
+718,33,Culture extract of Paenibacillus strain 139SI,Candida dubliniensis,False,True,unseen_drug,0
+971,84,GalBxG2,Pantoea agglomerans,False,True,unseen_drug,0
+711,80,Crude culture filtrate of Staphylococcus epidermidis,Morganella morganii,False,True,unseen_drug,0
+1130,74,Leaf extract of Leandra melanodesma (Naudin) Cogn.,Marinobacter hydrocarbonoclasticus,False,True,unseen_drug,0
+569,136,C12:1G,Vibrio harveyi,False,True,unseen_drug,0
+1192,107,MBP-QQ protein (QQ-3),Staphylococcus aureus,False,True,unseen_drug,1
+1596,116,Stem extract of Miconia pittieri Cogn.,Staphylococcus saprophyticus,False,True,unseen_drug,0
+473,139,Aqueous extract of chestnut honey,Yersinia enterocolitica,False,True,unseen_drug,1
+1221,103,Methanolic extract of Capparis spinosa fruit,Serratia marcescens,False,True,unseen_drug,1
+823,134,Dental filling material (V47188-3),Vibrio campbellii,False,True,unseen_drug,0
+920,93,Fermented cloudberry,Pseudomonas aeruginosa,False,True,unseen_drug,1
+675,97,Cloudberry KAS 444/3,Pseudomonas libaniensis,False,True,unseen_drug,1
+1442,107,Pimento berry oil,Staphylococcus aureus,False,True,unseen_drug,1
+893,124,Ethanol extracts of Thymus vulgaris,Streptococcus pneumoniae,False,True,unseen_drug,1
+502,22,Bark extract of Cupania glabra Sw.,Burkholderia anthina,False,False,both_unseen,0
+1325,136,Neroli oil,Vibrio harveyi,False,True,unseen_drug,0
+1193,56,MBP-QQ protein (QQ-4),Escherichia coli,False,True,unseen_drug,1
+694,93,Coral associated bacteria extract,Pseudomonas aeruginosa,False,True,unseen_drug,1
+797,107,D-methionine:D-phenylalanine:D-proline,Staphylococcus aureus,False,True,unseen_drug,1
+1073,33,Juniper,Candida dubliniensis,False,True,unseen_drug,0
+505,93,Bark extract of Guarea grandifolia DC.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1335,112,Nondialyzable material,Staphylococcus epidermidis,False,True,unseen_drug,1
+561,134,Burdock leaf (Arctium lappa ),Vibrio campbellii,False,True,unseen_drug,0
+433,85,Aerial part extract of Clidemia dentata D. Don,Pichia anomala,False,True,unseen_drug,0
+762,66,Culture supernatant of Streptomyces akiyoshiensis HBUM174525,Klebsiella oxytoca,False,False,both_unseen,0
+966,93,GalAxG4,Pseudomonas aeruginosa,False,True,unseen_drug,1
+575,121,C16:HLB18,Streptococcus mutans,False,True,unseen_drug,1
+1587,19,Sponge extract of Sarcotragus sp,Bacillus subtilis,False,True,unseen_drug,1
+942,5,Fruit extract of Terminalia chebula Retz,Acinetobacter oleiovorans,False,True,unseen_drug,0
+1420,56,Phytochemical of Caragana sinica,Escherichia coli,False,True,unseen_drug,1
+1609,86,Tagette oil,Porphyromonas gingivalis,False,True,unseen_drug,0
+1207,39,Metallic silver,Candida tropicalis,False,True,unseen_drug,0
+1115,135,Leaf extract of Carapa guianensis Aubl.,Vibrio cholerae,False,True,unseen_drug,0
+1558,89,Selenium nanoparticles,Proteus mirabilis,False,True,unseen_drug,0
+1223,44,Methanolic extract of Cinnamomum verum,Cronobacter sakazakii,False,True,unseen_drug,1
+1248,32,MomL,Candida albicans,False,True,unseen_drug,0
+486,123,Bacillus sp. QSI-1,Streptococcus parasanguinis,False,True,unseen_drug,0
+624,56,Cell extract of Bifidobacterium adolescentis ATCC 15706,Escherichia coli,False,True,unseen_drug,1
+932,112,Fluorofamide,Staphylococcus epidermidis,False,True,unseen_drug,0
+575,56,C16:HLB18,Escherichia coli,False,True,unseen_drug,1
+1696,93,Wood extract of Cupania glabra Sw.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+723,125,Culture extract of Streptomyces rochei,Streptococcus pyogenes,False,True,unseen_drug,1
+1683,91,Water extract of flower,Providencia stuartii,False,True,unseen_drug,0
+1073,15,Juniper,Bacillus cereus,False,True,unseen_drug,1
+775,107,Curcumin-Silver nanoparticles,Staphylococcus aureus,False,True,unseen_drug,1
+1218,119,Methanol extracts of burdock roots,Streptococcus gordonii,False,True,unseen_drug,0
+1495,94,Putisolvin II,Pseudomonas chlororaphis,False,True,unseen_drug,0
+626,98,Cell extract of Bifidobacterium breve ATCC 15700,Pseudomonas putida,False,True,unseen_drug,0
+1448,125,Platinum(4+),Streptococcus pyogenes,False,True,unseen_drug,0
+733,102,Culture supernatant of Actinomycetes A66,Serratia liquefaciens,False,True,unseen_drug,0
+1698,96,Wood extract of Swietenia macrophylla King,Pseudomonas japonica,False,True,unseen_drug,0
+1137,138,Leaf extract of Piper urostachyum Hemsley,Vibrio vulnificus,False,True,unseen_drug,0
+1189,95,Marjoram,Pseudomonas fluorescens,False,True,unseen_drug,0
+1219,91,Methanol extracts Thymus vulgaris,Providencia stuartii,False,True,unseen_drug,0
+1435,97,Phytochemical of Oenothera laciniata,Pseudomonas libaniensis,False,True,unseen_drug,0
+249,93,"2-{[5-hydroxy-1,7-bis(4-hydroxyphenyl)heptan-3-yl]oxy}-6-(hydroxymethyl)oxane-3,4,5-triol",Pseudomonas aeruginosa,False,True,unseen_drug,1
+1265,107,Myrtle oil,Staphylococcus aureus,False,True,unseen_drug,1
+1420,4,Phytochemical of Caragana sinica,Acinetobacter nosocomialis,False,True,unseen_drug,0
+1327,10,Niaouli oil,Aggregatibacter actinomycetemcomitans,False,True,unseen_drug,0
+772,87,Culture supernatent of Lactobacillus brevis CD2,Prevotella melaninogenica,False,False,both_unseen,1
+810,82,DCM extract of Parinari curatellifolia,Mycobacterium smegmatis,False,True,unseen_drug,1
+742,6,Culture supernatant of Bacillus licheniformis sp. SP1,Acinetobacter sp.,False,True,unseen_drug,1
+1343,107,NZ2114,Staphylococcus aureus,False,True,unseen_drug,1
+1483,93,Pseudomonas aeruginosa phage M4,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1713,40,Zinc nanostructures,Chromobacterium violaceum,False,True,unseen_drug,1
+1193,107,MBP-QQ protein (QQ-4),Staphylococcus aureus,False,True,unseen_drug,1
+1074,81,Juniper berry oil,Mycobacterium avium,False,True,unseen_drug,0
+1196,107,MBP-QQ protein (QQ-7),Staphylococcus aureus,False,True,unseen_drug,1
+1693,52,Wood extract of Cedrela odorata L.,Enterococcus faecalis,False,True,unseen_drug,0
+1219,56,Methanol extracts Thymus vulgaris,Escherichia coli,False,True,unseen_drug,1
+1181,9,Lysozyme associates liposomal gentamicin,Aeromonas sobria,False,True,unseen_drug,0
+1453,32,Poly-DL-lysine PDMS,Candida albicans,False,True,unseen_drug,1
+1231,120,Methanolic extract of Salvadora persica,Streptococcus mitis,False,True,unseen_drug,0
+1115,40,Leaf extract of Carapa guianensis Aubl.,Chromobacterium violaceum,False,True,unseen_drug,0
+1327,63,Niaouli oil,Hafnia alvei,False,True,unseen_drug,0
+1604,107,Sucrose caprate,Staphylococcus aureus,False,True,unseen_drug,1
+1108,2,Lactonase enzyme of Geobacillus kaustophilus,Acinetobacter baumannii,False,True,unseen_drug,1
+1430,61,Phytochemical of Juglans mandshurica,Gardnerella vaginalis,False,True,unseen_drug,0
+553,52,BpiB09,Enterococcus faecalis,False,True,unseen_drug,0
+1210,82,Methanol extract of Parinari curatellifolia,Mycobacterium smegmatis,False,True,unseen_drug,1
+1219,124,Methanol extracts Thymus vulgaris,Streptococcus pneumoniae,False,True,unseen_drug,1
+748,56,Culture supernatant of Bacillus licheniformis sp. SP6,Escherichia coli,False,True,unseen_drug,1
+898,53,Ethyl acetate extract of Parinari curatellifolia,Enterococcus faecium,False,True,unseen_drug,0
+968,93,GalAxPSG4,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1713,63,Zinc nanostructures,Hafnia alvei,False,True,unseen_drug,0
+688,79,Competence Stimulating Peptide,Mixed Culture of bacteria and fungus,True,False,unseen_microbe,1
+1198,107,MBP-QQ protein (QQ-9),Staphylococcus aureus,False,True,unseen_drug,1
+1454,32,Poly-L-arginine PDMS,Candida albicans,False,True,unseen_drug,1
+887,134,Ethanol extract of Artemisia princeps,Vibrio campbellii,False,True,unseen_drug,0
+1689,93,Whole Phytochemical of Peperomia hernandifolia (Vahl) A. Dietr.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+153,7,12C6 Antibody,Actinomyces oris,False,True,unseen_drug,0
+462,93,Amomum tsaoko,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1376,137,Palmarosa oil,Vibrio parahaemolyticus,False,True,unseen_drug,0
+912,129,Extract of Oldenlandia diffusa,Streptococcus sobrinus,False,True,unseen_drug,0
+504,138,Bark extract of Guarea glabra Vahl.,Vibrio vulnificus,False,True,unseen_drug,0
+908,100,Extracellular DNA,Salmonella enterica,False,True,unseen_drug,1
+964,46,GalAxG2,Edwardsiella tarda,False,True,unseen_drug,0
+859,126,Dorema oil,Streptococcus salivarius,False,True,unseen_drug,0
+640,23,Chestnut honey,Burkholderia cenocepacia,False,True,unseen_drug,0
+1157,93,LFchimera,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1429,56,Phytochemical of Euphorbia jolkini,Escherichia coli,False,True,unseen_drug,1
+693,53,Coral associated bacteria 41,Enterococcus faecium,False,True,unseen_drug,0
+1404,107,Petitgrain oil,Staphylococcus aureus,False,True,unseen_drug,1
+553,47,BpiB09,Eikenella corrodens,False,True,unseen_drug,0
+667,36,Citronella oil java,Candida krusei,False,True,unseen_drug,0
+1630,54,Thyme red oil,Enterococcus gallinarum,False,True,unseen_drug,0
+1007,107,Helichrysum oil,Staphylococcus aureus,False,True,unseen_drug,1
+886,107,Ethanol etract of Sanguisorba officinalis L.,Staphylococcus aureus,False,True,unseen_drug,1
+1692,62,Wood extract of Carapa guianensis Aubl.,Haemophilus influenzae,False,True,unseen_drug,0
+774,93,Curcumin nanoparticles,Pseudomonas aeruginosa,False,True,unseen_drug,1
+510,116,Bark extract of Simarouba glauca DC.,Staphylococcus saprophyticus,False,True,unseen_drug,0
+153,112,12C6 Antibody,Staphylococcus epidermidis,False,True,unseen_drug,1
+1215,2,Methanol extract of Clathria atrasanguinea,Acinetobacter baumannii,False,True,unseen_drug,0
+966,32,GalAxG4,Candida albicans,False,True,unseen_drug,0
+932,89,Fluorofamide,Proteus mirabilis,False,True,unseen_drug,1
+1433,35,Phytochemical of Mallotus japonica,Candida guiliermondi,False,True,unseen_drug,0
+1462,67,Pompia essential oils,Klebsiella planticola,False,True,unseen_drug,0
+746,56,Culture supernatant of Bacillus licheniformis sp. SP4,Escherichia coli,False,True,unseen_drug,1
+980,107,Gentamicin,Staphylococcus aureus,True,True,seen_seen,1
+816,136,Delftia sp. Le2-4,Vibrio harveyi,False,True,unseen_drug,0
+1462,32,Pompia essential oils,Candida albicans,False,True,unseen_drug,1
+884,107,Essential oil,Staphylococcus aureus,False,True,unseen_drug,1
+1221,104,Methanolic extract of Capparis spinosa fruit,Serratia plymuthica,False,False,both_unseen,0
+1458,49,Polyfloral Honey,Enterobacter agglomerans,False,False,both_unseen,0
+1211,93,Methanol extract of actinomycetes strain NIO 10058,Pseudomonas aeruginosa,False,True,unseen_drug,1
+755,93,Culture supernatant of Halobacillus trueperi S6-09,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1150,70,Lemongrass oil,Kocuria rhizophila,False,True,unseen_drug,0
+1134,93,Leaf extract of Piper decurrens C. DC.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+720,57,Culture extract of Pseudomonas fluorescens FF48,Flavobacterium psychrophilum,False,False,both_unseen,1
+774,107,Curcumin nanoparticles,Staphylococcus aureus,False,True,unseen_drug,1
+981,60,Gentamycin Sulphate,Fusobacterium nucleatum,False,False,both_unseen,0
+1585,19,Sponge extract of Diacarnus erythraenus,Bacillus subtilis,False,True,unseen_drug,1
+1008,73,Hemicellulase,Listeria monocytogenes,False,True,unseen_drug,0
+1595,93,Stem extract of Leandra melanodesma (Naudin) Cogn.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+537,107,Betadine,Staphylococcus aureus,False,True,unseen_drug,1
+549,93,bLF,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1686,109,Water extract of whole plant,Staphylococcus caprae,False,True,unseen_drug,0
+1609,62,Tagette oil,Haemophilus influenzae,False,True,unseen_drug,0
+1247,93,molecular imprinted polymer,Pseudomonas aeruginosa,False,True,unseen_drug,1
+943,3,Fruit extract of Trichilia martiana C. DC.,Acinetobacter guillouiae,False,False,both_unseen,0
+1431,56,Phytochemical of Largerstroemia indica,Escherichia coli,False,True,unseen_drug,1
+1135,6,Leaf extract of Piper pseudolindenii C. DC.,Acinetobacter sp.,False,True,unseen_drug,0
+1587,123,Sponge extract of Sarcotragus sp,Streptococcus parasanguinis,False,True,unseen_drug,0
+1181,65,Lysozyme associates liposomal gentamicin,Halomonas pacifica,False,True,unseen_drug,0
+1123,26,Leaf extract of Cupania glabra Sw.,Burkholderia multivorans,False,True,unseen_drug,0
+756,19,Culture supernatant of Halobacillus trueperi S6-16,Bacillus subtilis,False,True,unseen_drug,0
+1196,19,MBP-QQ protein (QQ-7),Bacillus subtilis,False,True,unseen_drug,1
+767,107,Culture supernatant of Streptomyces lanatus,Staphylococcus aureus,False,True,unseen_drug,1
+1419,0,Phytochemical of Bletilla striata,Achromobacter sp.,False,True,unseen_drug,0
+587,27,CAMA,Burkholderia pseudomallei,True,True,seen_seen,1
+1691,93,Wood extract of Azadirachta indica A.Juss.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1224,135,Methanolic extract of Coriandrum sativum,Vibrio cholerae,False,True,unseen_drug,0
+631,56,Cell extract of Bifidobacterium longum DSM 20097,Escherichia coli,False,True,unseen_drug,1
+693,113,Coral associated bacteria 41,Staphylococcus epidermis,False,True,unseen_drug,0
+1198,93,MBP-QQ protein (QQ-9),Pseudomonas aeruginosa,False,True,unseen_drug,1
+1702,26,Wood extract of Trichilia pleeana (A. Juss.) C.DC.,Burkholderia multivorans,False,True,unseen_drug,0
+1684,112,Water extract of green stem,Staphylococcus epidermidis,False,True,unseen_drug,1
+681,98,Coagulase-negative staphylococcus phage 456,Pseudomonas putida,False,True,unseen_drug,0
+716,93,Culture extract of Bacillus sp. SS4,Pseudomonas aeruginosa,False,True,unseen_drug,1
+580,121,C8:1G,Streptococcus mutans,False,True,unseen_drug,1
+1518,61,Rifampin,Gardnerella vaginalis,False,True,unseen_drug,0
+770,107,Culture supernatant of Streptomyces sp. HB096,Staphylococcus aureus,False,True,unseen_drug,1
+1485,93,Pseudomonas fluorescens NFMI-T,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1701,93,Wood extract of Trichilia glabra L.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1232,91,Methanolic extract of Syzygium aromaticum,Providencia stuartii,False,True,unseen_drug,0
+1198,34,MBP-QQ protein (QQ-9),Candida glabrata,False,True,unseen_drug,0
+1356,93,Oil of Syzygium aromaticum,Pseudomonas aeruginosa,False,True,unseen_drug,1
+495,93,Bark extract of Cabralea canjerana (Vell.) Mart.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1037,116,Hyicin 4244,Staphylococcus saprophyticus,False,True,unseen_drug,1
+1456,32,Poly-L-lysine PDMS,Candida albicans,False,True,unseen_drug,1
+513,16,Bark extract of Tamarix aphylla L.,Bacillus pumilus,False,False,both_unseen,1
+519,54,Benzalkonium chloride,Enterococcus gallinarum,False,True,unseen_drug,0
+937,129,Frankincense oil,Streptococcus sobrinus,False,True,unseen_drug,0
+1125,93,Leaf extract of Guarea glabra Vahl.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1681,93,Water extract of Agaricus blazei,Pseudomonas aeruginosa,False,True,unseen_drug,1
+490,56,Bacteriophage,Escherichia coli,False,True,unseen_drug,1
+1018,29,Hexane fraction of Himatanthus drasticus,Burkholderia thailandensis,False,True,unseen_drug,0
+1115,93,Leaf extract of Carapa guianensis Aubl.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1025,93,Horse liver esterase,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1598,131,Stem extract of Trichilia pittieri C. DC.,Streptomyces gordonii,False,True,unseen_drug,0
+1604,56,Sucrose caprate,Escherichia coli,False,True,unseen_drug,1
+1682,0,Water extract of brown stem,Achromobacter sp.,False,True,unseen_drug,0
+1357,107,Oils saturated with ozone,Staphylococcus aureus,False,True,unseen_drug,1
+1227,44,Methanolic extract of Myristica fragrans,Cronobacter sakazakii,False,True,unseen_drug,1
+821,121,Dental filling material (V47188-1),Streptococcus mutans,False,True,unseen_drug,1
+834,11,Dialysis membrane cassettes (7000 Da),Agrobacterium tumefaciens,False,False,both_unseen,1
+1197,118,MBP-QQ protein (QQ-8),Streptococcus epidermidis,False,True,unseen_drug,0
+1200,92,Melissa oil,Pseudoalteromonas sp.,False,True,unseen_drug,0
+513,12,Bark extract of Tamarix aphylla L.,Alcaligenes faecalis,False,False,both_unseen,1
+823,117,Dental filling material (V47188-3),Stenotrophomonas maltophilia,False,True,unseen_drug,0
+1215,92,Methanol extract of Clathria atrasanguinea,Pseudoalteromonas sp.,False,True,unseen_drug,0
+510,93,Bark extract of Simarouba glauca DC.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1196,93,MBP-QQ protein (QQ-7),Pseudomonas aeruginosa,False,True,unseen_drug,1
+1435,56,Phytochemical of Oenothera laciniata,Escherichia coli,False,True,unseen_drug,1
+1593,93,Stem extract of Guarea bullata Radlk.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+646,121,Chloroform extract of Salvadora persica,Streptococcus mutans,False,True,unseen_drug,1
+809,107,Davana oil,Staphylococcus aureus,False,True,unseen_drug,1
+1207,107,Metallic silver,Staphylococcus aureus,False,True,unseen_drug,1
+1423,115,Phytochemical of Carex dimorpholepis,Staphylococcus haemolyticus,False,True,unseen_drug,0
+759,93,Culture supernatant of Marinobacter hydrocarbonoclasticus S6-02,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1228,56,Methanolic extract of Opuntia fucus-indica,Escherichia coli,False,True,unseen_drug,1
+1129,129,Leaf extract of Guarea pyriformis T. D. Penn.,Streptococcus sobrinus,False,True,unseen_drug,0
+814,113,Defensin,Staphylococcus epidermis,False,True,unseen_drug,0
+709,101,Crataeva nurvala silver nanoparticles,Salmonella Typhi,False,True,unseen_drug,0
+1432,56,Phytochemical of Lythrum salicaria,Escherichia coli,False,True,unseen_drug,1
+1423,56,Phytochemical of Carex dimorpholepis,Escherichia coli,False,True,unseen_drug,1
+1124,5,Leaf extract of Guarea bullata Radlk.,Acinetobacter oleiovorans,False,True,unseen_drug,0
+572,56,C14:10G,Escherichia coli,False,True,unseen_drug,1
+1592,16,Stem extract of Acacia arabica,Bacillus pumilus,False,False,both_unseen,1
+729,105,Culture fluid of Pseudomonas aeruginosa delta rhlI,Shewanella baltica,False,False,both_unseen,0
+473,55,Aqueous extract of chestnut honey,Erwinia carotovora,False,False,both_unseen,1
+753,47,Culture supernatant of Bacillus pumilus S6-15,Eikenella corrodens,False,True,unseen_drug,0
+917,93,F5,Pseudomonas aeruginosa,False,True,unseen_drug,1
+900,93,Ethyl acetate fraction of Equisetum hyemale,Pseudomonas aeruginosa,False,True,unseen_drug,1
+816,93,Delftia sp. Le2-4,Pseudomonas aeruginosa,False,True,unseen_drug,1
+996,44,Grapefruit essential oils,Cronobacter sakazakii,False,True,unseen_drug,0
+996,132,Grapefruit essential oils,Trueperella pyogenes,False,True,unseen_drug,0
+564,118,Butanolic extract of Himatanthus drasticus,Streptococcus epidermidis,False,True,unseen_drug,0
+431,77,Aerial part extract of Aciotis rubricaulis (Mart. ex DC.) Triana,Micrococcus luteus,False,True,unseen_drug,0
+1420,17,Phytochemical of Caragana sinica,Bacillus safensis,False,False,both_unseen,0
+1455,89,Poly-L-histidine PDMS,Proteus mirabilis,False,True,unseen_drug,0
+446,93,Alginate and CMC fibres,Pseudomonas aeruginosa,False,True,unseen_drug,0
+774,52,Curcumin nanoparticles,Enterococcus faecalis,False,True,unseen_drug,0
+1586,19,Sponge extract of Pione vastifica,Bacillus subtilis,False,True,unseen_drug,1
+829,117,Dhvar 5-PDMS,Stenotrophomonas maltophilia,False,True,unseen_drug,0
+741,93,Culture supernatant of Bacillus indicus S6-01,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1682,112,Water extract of brown stem,Staphylococcus epidermidis,False,True,unseen_drug,1
+742,83,Culture supernatant of Bacillus licheniformis sp. SP1,Obesumbacterium proteus,False,True,unseen_drug,0
+1470,56,Proleathe,Escherichia coli,False,True,unseen_drug,1
+1435,71,Phytochemical of Oenothera laciniata,Lactobacillus fermenti,False,True,unseen_drug,0
+1491,139,Pseudomonas sp. Li4-2,Yersinia enterocolitica,False,True,unseen_drug,0
+675,70,Cloudberry KAS 444/3,Kocuria rhizophila,False,True,unseen_drug,0
+545,93,Bismuth ethanedithiol,Pseudomonas aeruginosa,False,True,unseen_drug,1
+513,116,Bark extract of Tamarix aphylla L.,Staphylococcus saprophyticus,False,True,unseen_drug,1
+913,55,Extract of Pholiota nameko,Erwinia carotovora,False,False,both_unseen,0
+1590,59,Star anise,Fusarium solani,False,True,unseen_drug,0
+1194,93,MBP-QQ protein (QQ-5),Pseudomonas aeruginosa,False,True,unseen_drug,1
+570,72,C12:HLB16,Listeria ivanovii,False,True,unseen_drug,0
+470,107,Anti-Recombinant sortase A,Staphylococcus aureus,False,True,unseen_drug,1
+810,67,DCM extract of Parinari curatellifolia,Klebsiella planticola,False,True,unseen_drug,0
+1706,57,Yarrow oil,Flavobacterium psychrophilum,False,False,both_unseen,0
+732,136,Culture supernatant of Actinomycetes 86,Vibrio harveyi,False,True,unseen_drug,1
+771,34,Culture supernatant of Streptomyces turgidiscabies HBUM174876,Candida glabrata,False,True,unseen_drug,0
+1105,119,Laccase,Streptococcus gordonii,False,True,unseen_drug,0
+699,65,Coral bacterial extract of Halomonas salaria,Halomonas pacifica,False,True,unseen_drug,0
+709,93,Crataeva nurvala silver nanoparticles,Pseudomonas aeruginosa,False,True,unseen_drug,1
+829,32,Dhvar 5-PDMS,Candida albicans,False,True,unseen_drug,1
+1431,36,Phytochemical of Largerstroemia indica,Candida krusei,False,True,unseen_drug,0
+141,67,1-{2-[(E)-2-(4-methoxyphenyl)ethenyl]-4-phenylquinolin-3-yl}ethan-1-one,Klebsiella planticola,True,True,seen_seen,1
+1107,39,Lactoferrin,Candida tropicalis,False,True,unseen_drug,0
+750,98,Culture supernatant of Bacillus licheniformis sp. SP8,Pseudomonas putida,False,True,unseen_drug,0
+825,48,Dextranase,Enterobacter aerogenes,False,True,unseen_drug,0
+1690,93,Whole Phytochemical of Peperomia vinasiana C. DC.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1040,31,Hyssop oil,Campylobacter jejuni,False,True,unseen_drug,0
+1221,137,Methanolic extract of Capparis spinosa fruit,Vibrio parahaemolyticus,False,True,unseen_drug,0
+1463,70,PON1,Kocuria rhizophila,False,True,unseen_drug,0
+1117,93,Leaf extract of Cedrela odorata L.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1464,93,Porcine kidney acylase,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1477,121,Protin,Streptococcus mutans,False,True,unseen_drug,1
+1144,117,Leaf extract of Swietenia mahogani (L.) Jacq.,Stenotrophomonas maltophilia,False,True,unseen_drug,0
+893,15,Ethanol extracts of Thymus vulgaris,Bacillus cereus,False,True,unseen_drug,1
+1189,98,Marjoram,Pseudomonas putida,False,True,unseen_drug,1
+1132,93,Leaf extract of Miconia longifolia (Aubl.) DC.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1122,93,Leaf extract of Conostegia rhodopetala Donn. Sm.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+771,3,Culture supernatant of Streptomyces turgidiscabies HBUM174876,Acinetobacter guillouiae,False,False,both_unseen,0
+1210,92,Methanol extract of Parinari curatellifolia,Pseudoalteromonas sp.,False,True,unseen_drug,0
+1198,56,MBP-QQ protein (QQ-9),Escherichia coli,False,True,unseen_drug,1
+1219,128,Methanol extracts Thymus vulgaris,Streptococcus sanguis,False,True,unseen_drug,0
+486,128,Bacillus sp. QSI-1,Streptococcus sanguis,False,True,unseen_drug,0
+1233,44,Methanolic extract of Trigonella foenum- graecum,Cronobacter sakazakii,False,True,unseen_drug,1
+709,62,Crataeva nurvala silver nanoparticles,Haemophilus influenzae,False,True,unseen_drug,0
+1127,90,Leaf extract of Guarea guidonia (L.) Sleumer,Proteus vulgaris,False,True,unseen_drug,0
+496,111,Bark extract of Carapa guianensis Aubl.,Staphylococcus cohnii,False,True,unseen_drug,0
+1657,56,Tunicase,Escherichia coli,False,True,unseen_drug,1
+569,121,C12:1G,Streptococcus mutans,False,True,unseen_drug,1
+489,129,Bacteriocin,Streptococcus sobrinus,False,True,unseen_drug,0
+744,98,Culture supernatant of Bacillus licheniformis sp. SP2,Pseudomonas putida,False,True,unseen_drug,0
+1587,56,Sponge extract of Sarcotragus sp,Escherichia coli,False,True,unseen_drug,1
+1709,93,Yunnan Baiyao,Pseudomonas aeruginosa,False,True,unseen_drug,1
+503,93,Bark extract of Dalbergia trichocarpa,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1130,93,Leaf extract of Leandra melanodesma (Naudin) Cogn.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+892,59,Ethanol extract of whole plant,Fusarium solani,False,True,unseen_drug,0
+760,93,Culture supernatant of Staphylococcus pasteuri SS-08,Pseudomonas aeruginosa,False,True,unseen_drug,1
+500,63,Bark extract of Cedrela tonduzii C. DC.,Hafnia alvei,False,True,unseen_drug,0
+625,84,Cell extract of Bifidobacterium bifidum ATCC 35914,Pantoea agglomerans,False,True,unseen_drug,0
+490,68,Bacteriophage,Klebsiella pneumoniae,False,True,unseen_drug,1
+633,93,Cell-free lysate of endophytic bacteria Bacillus firmus PT18,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1116,81,Leaf extract of Cedrela fissilis Vell.,Mycobacterium avium,False,True,unseen_drug,0
+1248,2,MomL,Acinetobacter baumannii,False,True,unseen_drug,1
+1131,8,Leaf extract of Mangifera indica,Aeromonas hydrophila,False,True,unseen_drug,1
+442,93,AHL lactonase,Pseudomonas aeruginosa,False,True,unseen_drug,1
+717,47,Culture extract of Micrococcus luteus,Eikenella corrodens,False,True,unseen_drug,0
+755,63,Culture supernatant of Halobacillus trueperi S6-09,Hafnia alvei,False,True,unseen_drug,0
+627,133,Cell extract of Bifidobacterium catenulatum ATCC 27539,Vibrio anguillarum,False,True,unseen_drug,0
+928,112,Flavonoids (F-AF),Staphylococcus epidermidis,False,True,unseen_drug,0
+775,87,Curcumin-Silver nanoparticles,Prevotella melaninogenica,False,False,both_unseen,0
+712,86,Crude extract of Equisetum hyemale,Porphyromonas gingivalis,False,True,unseen_drug,0
+595,107,Cardamon oil,Staphylococcus aureus,False,True,unseen_drug,1
+1703,93,Wood extract of Trichilia septentrionalis C. DC.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+501,93,Bark extract of Chukrasia tabularis A.Juss.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+519,126,Benzalkonium chloride,Streptococcus salivarius,False,True,unseen_drug,0
+928,137,Flavonoids (F-AF),Vibrio parahaemolyticus,False,True,unseen_drug,0
+723,136,Culture extract of Streptomyces rochei,Vibrio harveyi,False,True,unseen_drug,0
+1344,107,N_Ethylmaleimide,Staphylococcus aureus,False,True,unseen_drug,1
+699,57,Coral bacterial extract of Halomonas salaria,Flavobacterium psychrophilum,False,False,both_unseen,0
+1194,107,MBP-QQ protein (QQ-5),Staphylococcus aureus,False,True,unseen_drug,1
+734,139,Culture supernatant of Actinomycetes A67,Yersinia enterocolitica,False,True,unseen_drug,0
+1228,7,Methanolic extract of Opuntia fucus-indica,Actinomyces oris,False,True,unseen_drug,0
+913,121,Extract of Pholiota nameko,Streptococcus mutans,False,True,unseen_drug,1
+1017,103,Hexane extract of Hyptis suaveolens,Serratia marcescens,False,True,unseen_drug,1
+601,107,Cascarilla bark oil,Staphylococcus aureus,False,True,unseen_drug,1
+1486,93,Pseudomonas putida Le4-5,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1344,13,N_Ethylmaleimide,Aspergillus fumigatus,False,True,unseen_drug,0
+508,8,Bark extract of Guarea pyriformis T. D. Penn.,Aeromonas hydrophila,False,True,unseen_drug,0
+928,93,Flavonoids (F-AF),Pseudomonas aeruginosa,False,True,unseen_drug,1
+1259,93,mycofabricated silver nanoparticles,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1630,84,Thyme red oil,Pantoea agglomerans,False,True,unseen_drug,0
+1704,98,Wood extract of Trichilia trifolia L.,Pseudomonas putida,False,True,unseen_drug,0
+493,77,Bark extract of Aphanamixis polystachya (Wall.) R. Parker,Micrococcus luteus,False,True,unseen_drug,0
+1143,39,Leaf extract of Swietenia macrophylla King,Candida tropicalis,False,True,unseen_drug,0
+1701,73,Wood extract of Trichilia glabra L.,Listeria monocytogenes,False,True,unseen_drug,0
+747,72,Culture supernatant of Bacillus licheniformis sp. SP5,Listeria ivanovii,False,True,unseen_drug,0
+1604,121,Sucrose caprate,Streptococcus mutans,False,True,unseen_drug,1
+1007,59,Helichrysum oil,Fusarium solani,False,True,unseen_drug,0
+887,38,Ethanol extract of Artemisia princeps,Candida spp.,False,True,unseen_drug,0
+1705,107,Wormwood oil,Staphylococcus aureus,False,True,unseen_drug,1
+496,80,Bark extract of Carapa guianensis Aubl.,Morganella morganii,False,True,unseen_drug,0
+909,19,Extract of Herba patriniae,Bacillus subtilis,False,True,unseen_drug,0
+728,11,Culture fluid of Pseudomonas aeruginosa delta pqsA::tet,Agrobacterium tumefaciens,False,False,both_unseen,1
+1141,99,Leaf extract of Simarouba amara Aubl.,Raoultella ornithinolytica,False,True,unseen_drug,0
+1554,88,Seg5D,Propionibacterium acnes,False,True,unseen_drug,0
+1233,73,Methanolic extract of Trigonella foenum- graecum,Listeria monocytogenes,False,True,unseen_drug,0
+910,19,Extract of Hypsizygus marmoreus,Bacillus subtilis,False,True,unseen_drug,0
+1369,27,Oxytetracycline,Burkholderia pseudomallei,True,True,seen_seen,0
+1212,113,Methanol extract of actinomycetes strain NIO 10068,Staphylococcus epidermis,False,True,unseen_drug,0
+1191,44,MBP-QQ protein (QQ-2),Cronobacter sakazakii,False,True,unseen_drug,0
+475,130,Aqueous extract of Syringa oblata Lindl.,Streptococcus suis,False,False,both_unseen,1
+581,107,C8:HLB16,Staphylococcus aureus,False,True,unseen_drug,1
+1218,56,Methanol extracts of burdock roots,Escherichia coli,False,True,unseen_drug,1
+698,125,Coral bacterial extract of Bacillus subtilis,Streptococcus pyogenes,False,True,unseen_drug,1
+1583,19,Sponge extract of Amphimedon chloros,Bacillus subtilis,False,True,unseen_drug,1
+912,62,Extract of Oldenlandia diffusa,Haemophilus influenzae,False,True,unseen_drug,1
+988,41,Global iron-responsive regulatory gene missense mutant furC6Tc,Citrobacter freundii,False,True,unseen_drug,0
+1523,5,Rosewood oil,Acinetobacter oleiovorans,False,True,unseen_drug,0
+896,32,Ethnanol extract of Propolis,Candida albicans,False,True,unseen_drug,1
+991,134,Glycerine laurate,Vibrio campbellii,False,True,unseen_drug,0
+745,56,Culture supernatant of Bacillus licheniformis sp. SP3,Escherichia coli,False,True,unseen_drug,1
+1226,56,Methanolic extract of Gutierrezia microcephala,Escherichia coli,False,True,unseen_drug,1
+1386,134,Patchouli oil,Vibrio campbellii,False,True,unseen_drug,0
+678,119,Clover Honey,Streptococcus gordonii,False,True,unseen_drug,0
+1525,94,rPON2,Pseudomonas chlororaphis,False,True,unseen_drug,0
+573,93,C14:HLB16,Pseudomonas aeruginosa,False,True,unseen_drug,1
+711,5,Crude culture filtrate of Staphylococcus epidermidis,Acinetobacter oleiovorans,False,True,unseen_drug,0
+1193,19,MBP-QQ protein (QQ-4),Bacillus subtilis,False,True,unseen_drug,1
+742,112,Culture supernatant of Bacillus licheniformis sp. SP1,Staphylococcus epidermidis,False,True,unseen_drug,1
+1325,135,Neroli oil,Vibrio cholerae,False,True,unseen_drug,0
+1248,33,MomL,Candida dubliniensis,False,True,unseen_drug,0
+442,24,AHL lactonase,Burkholderia cepacia,False,True,unseen_drug,1
+701,125,Coral bacterial extract of Vibrio parahaemolyticus,Streptococcus pyogenes,False,True,unseen_drug,1
+996,43,Grapefruit essential oils,Corynebacterium ammoniagenes,False,True,unseen_drug,0
+1553,73,sdLi crude extract,Listeria monocytogenes,False,True,unseen_drug,0
+1442,136,Pimento berry oil,Vibrio harveyi,False,True,unseen_drug,0
+572,134,C14:10G,Vibrio campbellii,False,True,unseen_drug,0
+1219,93,Methanol extracts Thymus vulgaris,Pseudomonas aeruginosa,False,True,unseen_drug,1
+623,107,Celery seed oil,Staphylococcus aureus,False,True,unseen_drug,1
+419,15,7P-AC,Bacillus cereus,True,True,seen_seen,0
+516,93,Bark extract of Trichilia quadrijuga Kunth.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+472,106,Aqueous acetone-soluble fracton of NDM,Shigella sonneii,False,False,both_unseen,0
+1452,32,Poly-D-lysine PDMS,Candida albicans,False,True,unseen_drug,1
+1232,44,Methanolic extract of Syzygium aromaticum,Cronobacter sakazakii,False,True,unseen_drug,1
+1424,93,Phytochemical of Carex humilis,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1553,27,sdLi crude extract,Burkholderia pseudomallei,False,True,unseen_drug,0
+734,40,Culture supernatant of Actinomycetes A67,Chromobacterium violaceum,False,True,unseen_drug,0
+718,81,Culture extract of Paenibacillus strain 139SI,Mycobacterium avium,False,True,unseen_drug,0
+1221,89,Methanolic extract of Capparis spinosa fruit,Proteus mirabilis,False,True,unseen_drug,1
+1452,92,Poly-D-lysine PDMS,Pseudoalteromonas sp.,False,True,unseen_drug,0
+462,64,Amomum tsaoko,Hafnia paralvei,False,True,unseen_drug,0
+624,137,Cell extract of Bifidobacterium adolescentis ATCC 15706,Vibrio parahaemolyticus,False,True,unseen_drug,0
+1690,99,Whole Phytochemical of Peperomia vinasiana C. DC.,Raoultella ornithinolytica,False,True,unseen_drug,0
+747,102,Culture supernatant of Bacillus licheniformis sp. SP5,Serratia liquefaciens,False,True,unseen_drug,0
+1194,56,MBP-QQ protein (QQ-5),Escherichia coli,False,True,unseen_drug,1
+1455,20,Poly-L-histidine PDMS,Brevundimonas vesicularis,False,False,both_unseen,0
+1438,56,Phytochemical of Rhus succedanea,Escherichia coli,False,True,unseen_drug,1
+1583,93,Sponge extract of Amphimedon chloros,Pseudomonas aeruginosa,False,True,unseen_drug,1
+729,100,Culture fluid of Pseudomonas aeruginosa delta rhlI,Salmonella enterica,False,True,unseen_drug,0
+981,121,Gentamycin Sulphate,Streptococcus mutans,False,True,unseen_drug,1
+1587,93,Sponge extract of Sarcotragus sp,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1329,114,Niosomal bismuth ethanedithiol,Staphylococcus equorum,False,True,unseen_drug,0
+1195,56,MBP-QQ protein (QQ-6),Escherichia coli,False,True,unseen_drug,1
+1114,39,Leaf extract of Blakea gracilis Hemsl.,Candida tropicalis,False,True,unseen_drug,0
+553,10,BpiB09,Aggregatibacter actinomycetemcomitans,False,True,unseen_drug,0
+1418,96,Phytochemical of Acer ukurunduense,Pseudomonas japonica,False,True,unseen_drug,0
+626,115,Cell extract of Bifidobacterium breve ATCC 15700,Staphylococcus haemolyticus,False,True,unseen_drug,0
+1145,93,Leaf extract of Trichilia martiana C. DC.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+489,32,Bacteriocin,Candida albicans,False,True,unseen_drug,1
+753,74,Culture supernatant of Bacillus pumilus S6-15,Marinobacter hydrocarbonoclasticus,False,True,unseen_drug,0
+433,93,Aerial part extract of Clidemia dentata D. Don,Pseudomonas aeruginosa,False,True,unseen_drug,1
+601,81,Cascarilla bark oil,Mycobacterium avium,False,True,unseen_drug,0
+504,93,Bark extract of Guarea glabra Vahl.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+558,107,Buchu oil,Staphylococcus aureus,False,True,unseen_drug,1
+1585,93,Sponge extract of Diacarnus erythraenus,Pseudomonas aeruginosa,False,True,unseen_drug,1
+768,95,Culture supernatant of Streptomyces sp. BFI 250,Pseudomonas fluorescens,False,True,unseen_drug,0
+913,129,Extract of Pholiota nameko,Streptococcus sobrinus,False,True,unseen_drug,1
+1136,103,Leaf extract of Piper reticulatum L.,Serratia marcescens,False,True,unseen_drug,0
+499,99,Bark extract of Cedrela salvadorensis Standl.,Raoultella ornithinolytica,False,True,unseen_drug,0
+250,137,220D-F2,Vibrio parahaemolyticus,False,True,unseen_drug,0
+967,100,GalAxPSG3,Salmonella enterica,False,True,unseen_drug,0
+822,121,Dental filling material (V47188-2),Streptococcus mutans,False,True,unseen_drug,1
+1422,36,Phytochemical of Carex boottiana,Candida krusei,False,True,unseen_drug,0
+1425,93,Phytochemical of Carex lanceolata,Pseudomonas aeruginosa,False,True,unseen_drug,1
+575,93,C16:HLB18,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1558,96,Selenium nanoparticles,Pseudomonas japonica,False,True,unseen_drug,0
+761,121,Culture supernatant of Streptococcus salivarius,Streptococcus mutans,False,True,unseen_drug,1
+910,129,Extract of Hypsizygus marmoreus,Streptococcus sobrinus,False,True,unseen_drug,1
+752,50,Culture supernatant of Bacillus niabensis SS-03,Enterobacter cancerogenus,False,True,unseen_drug,0
+1667,107,Valefian oil,Staphylococcus aureus,False,True,unseen_drug,1
+1555,93,Seg5L,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1448,115,Platinum(4+),Staphylococcus haemolyticus,False,True,unseen_drug,0
+1536,93,S-benzyl-L-cysteines sulfoxide,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1430,120,Phytochemical of Juglans mandshurica,Streptococcus mitis,False,True,unseen_drug,0
+564,46,Butanolic extract of Himatanthus drasticus,Edwardsiella tarda,False,True,unseen_drug,0
+894,98,Ethanolic extract of Burdock leaf,Pseudomonas putida,False,True,unseen_drug,1
+1434,11,Phytochemical of Morus bombycis,Agrobacterium tumefaciens,False,False,both_unseen,0
+742,73,Culture supernatant of Bacillus licheniformis sp. SP1,Listeria monocytogenes,False,True,unseen_drug,1
+1431,11,Phytochemical of Largerstroemia indica,Agrobacterium tumefaciens,False,False,both_unseen,0
+1511,93,Resveramax TM,Pseudomonas aeruginosa,False,True,unseen_drug,1
+861,24,Double antibiotic paste gels,Burkholderia cepacia,False,True,unseen_drug,0
+1007,30,Helichrysum oil,Burkholderia vietnamiensis,False,False,both_unseen,0
+1235,44,Methanolic extract of Zingiber officinale,Cronobacter sakazakii,False,True,unseen_drug,1
+490,103,Bacteriophage,Serratia marcescens,False,True,unseen_drug,1
+968,133,GalAxPSG4,Vibrio anguillarum,False,True,unseen_drug,0
+1592,3,Stem extract of Acacia arabica,Acinetobacter guillouiae,False,False,both_unseen,1
+1592,136,Stem extract of Acacia arabica,Vibrio harveyi,False,True,unseen_drug,0
+719,91,Culture extract of Propionibacterium sp,Providencia stuartii,False,True,unseen_drug,0
+962,93,GalAG1,Pseudomonas aeruginosa,False,True,unseen_drug,1
+917,63,F5,Hafnia alvei,False,True,unseen_drug,0
+971,113,GalBxG2,Staphylococcus epidermis,False,True,unseen_drug,0
+742,107,Culture supernatant of Bacillus licheniformis sp. SP1,Staphylococcus aureus,False,True,unseen_drug,1
+981,68,Gentamycin Sulphate,Klebsiella pneumoniae,False,True,unseen_drug,1
+631,126,Cell extract of Bifidobacterium longum DSM 20097,Streptococcus salivarius,False,True,unseen_drug,0
+500,94,Bark extract of Cedrela tonduzii C. DC.,Pseudomonas chlororaphis,False,True,unseen_drug,0
+709,80,Crataeva nurvala silver nanoparticles,Morganella morganii,False,True,unseen_drug,0
+734,138,Culture supernatant of Actinomycetes A67,Vibrio vulnificus,False,True,unseen_drug,1
+1045,114,IgY anti S. mutans ComD,Staphylococcus equorum,False,True,unseen_drug,0
+915,11,F-10,Agrobacterium tumefaciens,False,False,both_unseen,0
+781,138,Cypress oil,Vibrio vulnificus,False,True,unseen_drug,0
+722,93,Culture extract of Streptomyces akiyoshinensis,Pseudomonas aeruginosa,False,True,unseen_drug,0
+1683,92,Water extract of flower,Pseudoalteromonas sp.,False,True,unseen_drug,0
+442,26,AHL lactonase,Burkholderia multivorans,False,True,unseen_drug,1
+770,86,Culture supernatant of Streptomyces sp. HB096,Porphyromonas gingivalis,False,True,unseen_drug,0
+640,8,Chestnut honey,Aeromonas hydrophila,False,True,unseen_drug,1
+1214,103,Methanol extract of Aphrocallistes bocagei,Serratia marcescens,False,True,unseen_drug,1
+1550,133,Scandium(3+),Vibrio anguillarum,False,True,unseen_drug,0
+431,93,Aerial part extract of Aciotis rubricaulis (Mart. ex DC.) Triana,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1554,93,Seg5D,Pseudomonas aeruginosa,False,True,unseen_drug,1
+513,114,Bark extract of Tamarix aphylla L.,Staphylococcus equorum,False,True,unseen_drug,1
+1077,56,Kaempferol,Escherichia coli,False,True,unseen_drug,1
+1452,89,Poly-D-lysine PDMS,Proteus mirabilis,False,True,unseen_drug,0
+717,23,Culture extract of Micrococcus luteus,Burkholderia cenocepacia,False,True,unseen_drug,0
+1139,83,Leaf extract of Ruagea insignis (C. DC.) T. D. Penn.,Obesumbacterium proteus,False,True,unseen_drug,0
+1476,121,Protease,Streptococcus mutans,False,True,unseen_drug,1
+735,135,Culture supernatant of Actinomycetes A731,Vibrio cholerae,False,True,unseen_drug,1
+1584,93,Sponge extract of Crella cyathophora,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1448,93,Platinum(4+),Pseudomonas aeruginosa,False,True,unseen_drug,1
+1111,107,Lavender oil,Staphylococcus aureus,False,True,unseen_drug,1
+701,84,Coral bacterial extract of Vibrio parahaemolyticus,Pantoea agglomerans,False,True,unseen_drug,0
+1276,93,n- butanolic fraction of Equisetum hyemale,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1192,56,MBP-QQ protein (QQ-3),Escherichia coli,False,True,unseen_drug,1
+561,24,Burdock leaf (Arctium lappa ),Burkholderia cepacia,False,True,unseen_drug,0
+424,89,Acacia Honey,Proteus mirabilis,False,True,unseen_drug,0
+681,112,Coagulase-negative staphylococcus phage 456,Staphylococcus epidermidis,False,True,unseen_drug,1
+982,112,Geraniol,Staphylococcus epidermidis,False,True,unseen_drug,1
+502,61,Bark extract of Cupania glabra Sw.,Gardnerella vaginalis,False,True,unseen_drug,0
+1469,112,ProAnthocyanidin A2-phosphatidylCholine,Staphylococcus epidermidis,False,True,unseen_drug,1
+462,18,Amomum tsaoko,Bacillus spp.,False,False,both_unseen,0
+765,77,Culture supernatant of Streptomyces hebeiensis NBRC 101006,Micrococcus luteus,False,True,unseen_drug,0
+590,50,Capsular polysaccharide,Enterobacter cancerogenus,False,True,unseen_drug,0
+970,132,GalBG1,Trueperella pyogenes,False,True,unseen_drug,0
+696,33,Coral bacterial extract of Bacillus horikoshii,Candida dubliniensis,False,True,unseen_drug,0
+470,35,Anti-Recombinant sortase A,Candida guiliermondi,False,True,unseen_drug,0
+1120,70,Leaf extract of Conostegia monteleagreana Cogn. en A. DC.,Kocuria rhizophila,False,True,unseen_drug,0
+441,94,AHL,Pseudomonas chlororaphis,False,True,unseen_drug,1
+475,19,Aqueous extract of Syringa oblata Lindl.,Bacillus subtilis,False,True,unseen_drug,0
+719,125,Culture extract of Propionibacterium sp,Streptococcus pyogenes,False,True,unseen_drug,1
+932,102,Fluorofamide,Serratia liquefaciens,False,True,unseen_drug,0
+725,4,Culture fluid of Pseudomonas aeruginosa delta lasR delta rhlR,Acinetobacter nosocomialis,False,True,unseen_drug,0
+981,46,Gentamycin Sulphate,Edwardsiella tarda,False,True,unseen_drug,0
+153,75,12C6 Antibody,Microbacterium laevaniformans,False,False,both_unseen,0
+1447,86,Placebo gel,Porphyromonas gingivalis,False,True,unseen_drug,1
+1192,9,MBP-QQ protein (QQ-3),Aeromonas sobria,False,True,unseen_drug,0
+742,19,Culture supernatant of Bacillus licheniformis sp. SP1,Bacillus subtilis,False,True,unseen_drug,1
+1681,1,Water extract of Agaricus blazei,Achromobacter xylosoxidans,False,True,unseen_drug,0
+730,11,Culture media of Agrobacterium tumefaciens,Agrobacterium tumefaciens,False,False,both_unseen,1
+757,20,Culture supernatant of Kribbella hippodromi,Brevundimonas vesicularis,False,False,both_unseen,0
+513,17,Bark extract of Tamarix aphylla L.,Bacillus safensis,False,False,both_unseen,1
+561,44,Burdock leaf (Arctium lappa ),Cronobacter sakazakii,False,True,unseen_drug,0
+624,71,Cell extract of Bifidobacterium adolescentis ATCC 15706,Lactobacillus fermenti,False,True,unseen_drug,0
+920,132,Fermented cloudberry,Trueperella pyogenes,False,True,unseen_drug,0
+1704,9,Wood extract of Trichilia trifolia L.,Aeromonas sobria,False,True,unseen_drug,0
+1331,93,Niosomal tobramycin-bismuth-ethanedithiol,Pseudomonas aeruginosa,False,True,unseen_drug,1
+703,107,Cotton gauze,Staphylococcus aureus,False,True,unseen_drug,1
+676,131,Clove leaf oil,Streptomyces gordonii,False,True,unseen_drug,0
+750,56,Culture supernatant of Bacillus licheniformis sp. SP8,Escherichia coli,False,True,unseen_drug,1
+1195,107,MBP-QQ protein (QQ-6),Staphylococcus aureus,False,True,unseen_drug,1
+996,32,Grapefruit essential oils,Candida albicans,False,True,unseen_drug,1
+887,23,Ethanol extract of Artemisia princeps,Burkholderia cenocepacia,False,True,unseen_drug,0
+1325,107,Neroli oil,Staphylococcus aureus,False,True,unseen_drug,1
+1465,93,Porcine liver esterase,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1329,65,Niosomal bismuth ethanedithiol,Halomonas pacifica,False,True,unseen_drug,0
+1592,76,Stem extract of Acacia arabica,Microbacterium oxydans,False,False,both_unseen,1
+1213,93,Methanol extract of actinomycetes strain NIO 10090,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1008,107,Hemicellulase,Staphylococcus aureus,False,True,unseen_drug,1
+1211,24,Methanol extract of actinomycetes strain NIO 10058,Burkholderia cepacia,False,True,unseen_drug,0
+1553,125,sdLi crude extract,Streptococcus pyogenes,False,True,unseen_drug,0
+253,72,"3,3-dimethyl-13-{8-methyl-[1,2,3,4]tetrazolo[1,5-a]quinolin-4-yl}-1H,2H,3H,4H,6H,11H,13H-indazolo[1,2-b]phthalazine-1,6,11-trione",Listeria ivanovii,True,True,seen_seen,0
+1702,93,Wood extract of Trichilia pleeana (A. Juss.) C.DC.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1547,107,Sandalwood oil,Staphylococcus aureus,False,True,unseen_drug,1
+1191,66,MBP-QQ protein (QQ-2),Klebsiella oxytoca,False,False,both_unseen,1
+626,40,Cell extract of Bifidobacterium breve ATCC 15700,Chromobacterium violaceum,False,True,unseen_drug,0
+1458,19,Polyfloral Honey,Bacillus subtilis,False,True,unseen_drug,0
+570,107,C12:HLB16,Staphylococcus aureus,False,True,unseen_drug,1
+1550,11,Scandium(3+),Agrobacterium tumefaciens,False,False,both_unseen,0
+517,56,Bay oil,Escherichia coli,False,True,unseen_drug,1
+1329,72,Niosomal bismuth ethanedithiol,Listeria ivanovii,False,True,unseen_drug,0
+721,107,Culture extract of Streptomyces sp. SBT343,Staphylococcus aureus,False,True,unseen_drug,1
+733,138,Culture supernatant of Actinomycetes A66,Vibrio vulnificus,False,True,unseen_drug,1
+554,93,Brominated furanone,Pseudomonas aeruginosa,False,True,unseen_drug,1
+951,21,Furanone-5,Burkholderia ambifaria,True,False,unseen_microbe,0
+685,93,Colistin,Pseudomonas aeruginosa,True,True,seen_seen,1
+1040,107,Hyssop oil,Staphylococcus aureus,False,True,unseen_drug,1
+1017,90,Hexane extract of Hyptis suaveolens,Proteus vulgaris,False,True,unseen_drug,1
+1490,93,Pseudomonas sp. Le3-4,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1137,53,Leaf extract of Piper urostachyum Hemsley,Enterococcus faecium,False,True,unseen_drug,0
+386,135,5-butylthio- DADMe-ImmucillinAs,Vibrio cholerae,False,True,unseen_drug,1
+693,118,Coral associated bacteria 41,Streptococcus epidermidis,False,True,unseen_drug,0
+1033,112,Hydroactive colloid gel,Staphylococcus epidermidis,False,True,unseen_drug,0
+1181,107,Lysozyme associates liposomal gentamicin,Staphylococcus aureus,False,True,unseen_drug,1
+460,116,"Aminopropyl-functionalized silica gel [(5-oxo-2,5-dihydrofuran-3-yl)methyl acetate",Staphylococcus saprophyticus,False,True,unseen_drug,0
+892,101,Ethanol extract of whole plant,Salmonella Typhi,False,True,unseen_drug,0
+1213,113,Methanol extract of actinomycetes strain NIO 10090,Staphylococcus epidermis,False,True,unseen_drug,0
+1518,112,Rifampin,Staphylococcus epidermidis,False,True,unseen_drug,1
+1137,89,Leaf extract of Piper urostachyum Hemsley,Proteus mirabilis,False,True,unseen_drug,0
+1210,137,Methanol extract of Parinari curatellifolia,Vibrio parahaemolyticus,False,True,unseen_drug,0
+1234,131,Methanolic extract of Trigonella foenum-graceum (seed),Streptomyces gordonii,False,True,unseen_drug,0
+437,106,Aerial part extract of Ossaea brenesii Standl.,Shigella sonneii,False,False,both_unseen,0
+599,64,Carrot seed oil,Hafnia paralvei,False,True,unseen_drug,0
+1037,125,Hyicin 4244,Streptococcus pyogenes,False,True,unseen_drug,0
+923,93,Ferula oil,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1199,107,Medical grade honey,Staphylococcus aureus,False,True,unseen_drug,1
+1033,107,Hydroactive colloid gel,Staphylococcus aureus,False,True,unseen_drug,1
+910,65,Extract of Hypsizygus marmoreus,Halomonas pacifica,False,True,unseen_drug,0
+529,107,Bergamot oil,Staphylococcus aureus,False,True,unseen_drug,1
+1597,93,Stem extract of Piper urostachyum Hemsley,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1045,102,IgY anti S. mutans ComD,Serratia liquefaciens,False,True,unseen_drug,0
+511,99,Bark extract of Swietenia macrophylla King,Raoultella ornithinolytica,False,True,unseen_drug,0
+1027,121,Hst 5-PDMS,Streptococcus mutans,False,True,unseen_drug,0
+1335,107,Nondialyzable material,Staphylococcus aureus,False,True,unseen_drug,1
+1136,14,Leaf extract of Piper reticulatum L.,Bacillus amyloliquefaciens,False,True,unseen_drug,0
+1222,139,Methanolic extract of chestnut honey,Yersinia enterocolitica,False,True,unseen_drug,1
+1197,93,MBP-QQ protein (QQ-8),Pseudomonas aeruginosa,False,True,unseen_drug,1
+625,117,Cell extract of Bifidobacterium bifidum ATCC 35914,Stenotrophomonas maltophilia,False,True,unseen_drug,0
+991,121,Glycerine laurate,Streptococcus mutans,False,True,unseen_drug,1
+1454,126,Poly-L-arginine PDMS,Streptococcus salivarius,False,True,unseen_drug,0
+900,127,Ethyl acetate fraction of Equisetum hyemale,Streptococcus sanguinis,False,True,unseen_drug,0
+1127,93,Leaf extract of Guarea guidonia (L.) Sleumer,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1655,127,"Trimethyl[2-({10,15,20,24,26,29,31,33,34-nonakis[3-(trimethylphosphaniumyl)propoxy]hexacyclo[21.2.2.2,.2,.2,.2]pentatriaconta-1(25),3(35),4,6(34),8,10,13,15,18,20,23,26,28,30,32-pentadecaen-4-yl}oxy)ethyl]phosphanium decabromide",Streptococcus sanguinis,True,True,seen_seen,0
+1435,77,Phytochemical of Oenothera laciniata,Micrococcus luteus,False,True,unseen_drug,0
+442,21,AHL lactonase,Burkholderia ambifaria,False,False,both_unseen,1
+497,73,Bark extract of Cedrela fissilis Vell.,Listeria monocytogenes,False,True,unseen_drug,0
+736,135,Culture supernatant of Actinomycetes A745,Vibrio cholerae,False,True,unseen_drug,1
+515,93,Bark extract of Trichilia pleeana (A. Juss.) C.DC.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1034,98,Hydroalcoholic extract of Himatanthus drasticus,Pseudomonas putida,False,True,unseen_drug,0
+1448,33,Platinum(4+),Candida dubliniensis,False,True,unseen_drug,0
+692,103,Coral associated bacteria 23,Serratia marcescens,False,True,unseen_drug,1
+581,121,C8:HLB16,Streptococcus mutans,False,True,unseen_drug,1
+1107,86,Lactoferrin,Porphyromonas gingivalis,False,True,unseen_drug,1
+742,14,Culture supernatant of Bacillus licheniformis sp. SP1,Bacillus amyloliquefaciens,False,True,unseen_drug,1
+1667,16,Valefian oil,Bacillus pumilus,False,False,both_unseen,0
+1029,5,Human paraoxonases (hPON1),Acinetobacter oleiovorans,False,True,unseen_drug,0
+502,93,Bark extract of Cupania glabra Sw.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+736,91,Culture supernatant of Actinomycetes A745,Providencia stuartii,False,True,unseen_drug,0
+573,124,C14:HLB16,Streptococcus pneumoniae,False,True,unseen_drug,0
+914,129,Extract of Pleurotus eryngii,Streptococcus sobrinus,False,True,unseen_drug,1
+742,41,Culture supernatant of Bacillus licheniformis sp. SP1,Citrobacter freundii,False,True,unseen_drug,0
+501,67,Bark extract of Chukrasia tabularis A.Juss.,Klebsiella planticola,False,True,unseen_drug,0
+797,111,D-methionine:D-phenylalanine:D-proline,Staphylococcus cohnii,False,True,unseen_drug,0
+582,102,Cade oil,Serratia liquefaciens,False,True,unseen_drug,0
+762,46,Culture supernatant of Streptomyces akiyoshiensis HBUM174525,Edwardsiella tarda,False,True,unseen_drug,0
+678,132,Clover Honey,Trueperella pyogenes,False,True,unseen_drug,0
+494,132,Bark extract of Azadirachta indica A.Juss.,Trueperella pyogenes,False,True,unseen_drug,0
+815,93,Delftia sp. Le1-2,Pseudomonas aeruginosa,False,True,unseen_drug,1
+629,56,Cell extract of Bifidobacterium infantis KCTC 3368,Escherichia coli,False,True,unseen_drug,1
+1424,82,Phytochemical of Carex humilis,Mycobacterium smegmatis,False,True,unseen_drug,0
+691,77,Coprisin,Micrococcus luteus,False,True,unseen_drug,0
+1704,47,Wood extract of Trichilia trifolia L.,Eikenella corrodens,False,True,unseen_drug,0
+981,122,Gentamycin Sulphate,Streptococcus oralis,False,True,unseen_drug,0
+731,11,Culture media of Pseudomonas aeruginosa,Agrobacterium tumefaciens,False,False,both_unseen,1
+1437,17,Phytochemical of Punica granatum,Bacillus safensis,False,False,both_unseen,0
+1435,31,Phytochemical of Oenothera laciniata,Campylobacter jejuni,False,True,unseen_drug,0
+920,123,Fermented cloudberry,Streptococcus parasanguinis,False,True,unseen_drug,0
+694,46,Coral associated bacteria extract,Edwardsiella tarda,False,True,unseen_drug,0
+1598,93,Stem extract of Trichilia pittieri C. DC.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+632,56,Cell extract of Bifidobacterium pseudolongum ATCC 25526,Escherichia coli,False,True,unseen_drug,1
+315,97,3A5 Antibody,Pseudomonas libaniensis,False,True,unseen_drug,0
+490,95,Bacteriophage,Pseudomonas fluorescens,False,True,unseen_drug,1
+927,34,Flavonoid leaf fraction of Psidium guajava,Candida glabrata,False,True,unseen_drug,0
+560,125,Bulb extract of Eleutherine americana Merr.,Streptococcus pyogenes,False,True,unseen_drug,1
+1218,89,Methanol extracts of burdock roots,Proteus mirabilis,False,True,unseen_drug,1
+1128,47,Leaf extract of Guarea pterorhachis Harms,Eikenella corrodens,False,True,unseen_drug,0
+1167,107,Litsea oil,Staphylococcus aureus,False,True,unseen_drug,1
+1035,7,Hydrocellular foam,Actinomyces oris,False,True,unseen_drug,0
+1027,32,Hst 5-PDMS,Candida albicans,False,True,unseen_drug,1
+1514,93,Rhipicephalus (Boophilus) microplus Egg-wax,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1504,70,Quinolinone alkaloids fraction of Euodia ruticarpa,Kocuria rhizophila,False,True,unseen_drug,0
+1439,34,Phytochemical of Zephyranthes candida,Candida glabrata,False,True,unseen_drug,0
+1234,99,Methanolic extract of Trigonella foenum-graceum (seed),Raoultella ornithinolytica,False,True,unseen_drug,0
+1135,93,Leaf extract of Piper pseudolindenii C. DC.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1488,93,Pseudomonas putida MP2-1,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1462,112,Pompia essential oils,Staphylococcus epidermidis,False,True,unseen_drug,0
+473,65,Aqueous extract of chestnut honey,Halomonas pacifica,False,True,unseen_drug,0
+915,107,F-10,Staphylococcus aureus,False,True,unseen_drug,1
+1418,56,Phytochemical of Acer ukurunduense,Escherichia coli,False,True,unseen_drug,1
+575,54,C16:HLB18,Enterococcus gallinarum,False,True,unseen_drug,0
+725,19,Culture fluid of Pseudomonas aeruginosa delta lasR delta rhlR,Bacillus subtilis,False,True,unseen_drug,0
+1700,93,Wood extract of Toona ciliata M. Roem.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+966,101,GalAxG4,Salmonella Typhi,False,True,unseen_drug,0
+1077,136,Kaempferol,Vibrio harveyi,False,True,unseen_drug,1
+515,53,Bark extract of Trichilia pleeana (A. Juss.) C.DC.,Enterococcus faecium,False,True,unseen_drug,0
+1483,67,Pseudomonas aeruginosa phage M4,Klebsiella planticola,False,True,unseen_drug,0
+754,58,Culture supernatant of Ferrimonas balearica S8-05,Francisella novicida,False,True,unseen_drug,0
+943,109,Fruit extract of Trichilia martiana C. DC.,Staphylococcus caprae,False,True,unseen_drug,0
+1234,93,Methanolic extract of Trigonella foenum-graceum (seed),Pseudomonas aeruginosa,False,True,unseen_drug,1
+517,107,Bay oil,Staphylococcus aureus,False,True,unseen_drug,1
+1607,136,T4 Bacteriophage,Vibrio harveyi,False,True,unseen_drug,0
+436,93,Aerial part extract of Monochaetum vulcanicum Cogn.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+424,56,Acacia Honey,Escherichia coli,False,True,unseen_drug,1
+797,23,D-methionine:D-phenylalanine:D-proline,Burkholderia cenocepacia,False,True,unseen_drug,0
+752,93,Culture supernatant of Bacillus niabensis SS-03,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1331,124,Niosomal tobramycin-bismuth-ethanedithiol,Streptococcus pneumoniae,False,True,unseen_drug,0
+466,107,Angelica root oil,Staphylococcus aureus,False,True,unseen_drug,1
+439,93,Aerial part extract of Topobea maurofernandeziana Cogn.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+507,6,Bark extract of Guarea pterorhachis Harms,Acinetobacter sp.,False,True,unseen_drug,0
+775,93,Curcumin-Silver nanoparticles,Pseudomonas aeruginosa,False,True,unseen_drug,1
+735,26,Culture supernatant of Actinomycetes A731,Burkholderia multivorans,False,True,unseen_drug,0
+1215,22,Methanol extract of Clathria atrasanguinea,Burkholderia anthina,False,False,both_unseen,0
+1604,137,Sucrose caprate,Vibrio parahaemolyticus,False,True,unseen_drug,0
+909,40,Extract of Herba patriniae,Chromobacterium violaceum,False,True,unseen_drug,0
+1121,43,Leaf extract of Conostegia pittieri Cogn. ex T.Durand,Corynebacterium ammoniagenes,False,True,unseen_drug,0
+1231,77,Methanolic extract of Salvadora persica,Micrococcus luteus,False,True,unseen_drug,0
+1200,107,Melissa oil,Staphylococcus aureus,False,True,unseen_drug,1
+317,0,3C1 Antibody,Achromobacter sp.,False,True,unseen_drug,0
+759,35,Culture supernatant of Marinobacter hydrocarbonoclasticus S6-02,Candida guiliermondi,False,True,unseen_drug,0
+1553,84,sdLi crude extract,Pantoea agglomerans,False,True,unseen_drug,0
+433,71,Aerial part extract of Clidemia dentata D. Don,Lactobacillus fermenti,False,True,unseen_drug,0
+942,117,Fruit extract of Terminalia chebula Retz,Stenotrophomonas maltophilia,False,True,unseen_drug,0
+717,68,Culture extract of Micrococcus luteus,Klebsiella pneumoniae,False,True,unseen_drug,0
+1695,93,Wood extract of Chukrasia tabularis A.Juss.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1690,8,Whole Phytochemical of Peperomia vinasiana C. DC.,Aeromonas hydrophila,False,True,unseen_drug,0
+1116,93,Leaf extract of Cedrela fissilis Vell.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+932,81,Fluorofamide,Mycobacterium avium,False,True,unseen_drug,0
+528,93,Benzyl dodecyl beta-maltoside,Pseudomonas aeruginosa,False,True,unseen_drug,1
+725,11,Culture fluid of Pseudomonas aeruginosa delta lasR delta rhlR,Agrobacterium tumefaciens,False,False,both_unseen,1
+1488,104,Pseudomonas putida MP2-1,Serratia plymuthica,False,False,both_unseen,0
+1325,109,Neroli oil,Staphylococcus caprae,False,True,unseen_drug,0
+749,31,Culture supernatant of Bacillus licheniformis sp. SP7,Campylobacter jejuni,False,True,unseen_drug,0
+738,93,Culture supernatant of Bacillus aquimaris S6-14,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1199,46,Medical grade honey,Edwardsiella tarda,False,True,unseen_drug,0
+1458,56,Polyfloral Honey,Escherichia coli,False,True,unseen_drug,1
+965,45,GalAxG3,Cryptococcus neoformans,False,True,unseen_drug,0
+711,32,Crude culture filtrate of Staphylococcus epidermidis,Candida albicans,False,True,unseen_drug,1
+1482,93,Pseudoalteromonas paragorgicola Th27,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1477,42,Protin,Coagulase- negative staphylococci,False,True,unseen_drug,0
+737,72,Culture supernatant of Actinomycetes B15,Listeria ivanovii,False,True,unseen_drug,0
+589,31,Cananga oil,Campylobacter jejuni,False,True,unseen_drug,0
+840,93,Dichloromethane fraction of Equisetum hyemale,Pseudomonas aeruginosa,False,True,unseen_drug,1
+833,11,Dialysis membrane cassettes (2000 Da),Agrobacterium tumefaciens,False,False,both_unseen,1
+1193,93,MBP-QQ protein (QQ-4),Pseudomonas aeruginosa,False,True,unseen_drug,1
+832,107,Dialkyl carbamoyl chloride,Staphylococcus aureus,False,True,unseen_drug,1
+823,7,Dental filling material (V47188-3),Actinomyces oris,False,True,unseen_drug,0
+1132,69,Leaf extract of Miconia longifolia (Aubl.) DC.,Klebsiella variicola,False,True,unseen_drug,0
+472,107,Aqueous acetone-soluble fracton of NDM,Staphylococcus aureus,False,True,unseen_drug,1
+1189,15,Marjoram,Bacillus cereus,False,True,unseen_drug,1
+1657,117,Tunicase,Stenotrophomonas maltophilia,False,True,unseen_drug,0
+1657,93,Tunicase,Pseudomonas aeruginosa,False,True,unseen_drug,0
+1483,115,Pseudomonas aeruginosa phage M4,Staphylococcus haemolyticus,False,True,unseen_drug,0
+1059,11,Iron responsive ECF _-factor mutant delta pvdS,Agrobacterium tumefaciens,False,False,both_unseen,1
+742,52,Culture supernatant of Bacillus licheniformis sp. SP1,Enterococcus faecalis,False,True,unseen_drug,0
+1330,93,Niosomal tobramycin,Pseudomonas aeruginosa,False,True,unseen_drug,1
+991,107,Glycerine laurate,Staphylococcus aureus,False,True,unseen_drug,1
+1112,98,Leaf extract of Aphanamixis polystachya (Wall.) R. Parker,Pseudomonas putida,False,True,unseen_drug,0
+589,74,Cananga oil,Marinobacter hydrocarbonoclasticus,False,True,unseen_drug,0
+726,75,Culture fluid of Pseudomonas aeruginosa delta lasI delta rhlI,Microbacterium laevaniformans,False,False,both_unseen,0
+386,56,5-butylthio- DADMe-ImmucillinAs,Escherichia coli,False,True,unseen_drug,1
+1426,72,Phytochemical of Carex pumila,Listeria ivanovii,False,True,unseen_drug,0
+980,93,Gentamicin,Pseudomonas aeruginosa,True,True,seen_seen,1
+1146,93,Leaf extract of Trichilia pleeana (A. Juss.) C.DC.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+164,93,14-A5 cell-free culture supernatant extract,Pseudomonas aeruginosa,False,True,unseen_drug,1
+695,101,Coral bacterial extract of Bacillus firmus,Salmonella Typhi,False,True,unseen_drug,0
+1142,31,Leaf extract of Simarouba glauca DC.,Campylobacter jejuni,False,True,unseen_drug,0
+1177,65,Lovage root oil,Halomonas pacifica,False,True,unseen_drug,0
+223,106,2-amino-3-(propane-1-sulfinyl)propanoic acid,Shigella sonneii,True,False,unseen_microbe,0
+1434,90,Phytochemical of Morus bombycis,Proteus vulgaris,False,True,unseen_drug,0
+1120,93,Leaf extract of Conostegia monteleagreana Cogn. en A. DC.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+147,107,1018,Staphylococcus aureus,False,True,unseen_drug,1
+434,47,Aerial part extract of Miconia caudata (Bonpl.) DC.,Eikenella corrodens,False,True,unseen_drug,0
+734,136,Culture supernatant of Actinomycetes A67,Vibrio harveyi,False,True,unseen_drug,1
+969,4,Galbanum oil,Acinetobacter nosocomialis,False,True,unseen_drug,0
+893,101,Ethanol extracts of Thymus vulgaris,Salmonella Typhi,False,True,unseen_drug,0
+1017,89,Hexane extract of Hyptis suaveolens,Proteus mirabilis,False,True,unseen_drug,1
+691,51,Coprisin,Enterobacter ludwigi,False,True,unseen_drug,0
+1190,107,MBP-QQ protein (QQ-12),Staphylococcus aureus,False,True,unseen_drug,1
+1191,56,MBP-QQ protein (QQ-2),Escherichia coli,False,True,unseen_drug,1
+898,15,Ethyl acetate extract of Parinari curatellifolia,Bacillus cereus,False,True,unseen_drug,0
+1386,38,Patchouli oil,Candida spp.,False,True,unseen_drug,0
+626,56,Cell extract of Bifidobacterium breve ATCC 15700,Escherichia coli,False,True,unseen_drug,1
+1477,107,Protin,Staphylococcus aureus,False,True,unseen_drug,1
+1706,118,Yarrow oil,Streptococcus epidermidis,False,True,unseen_drug,0
+982,128,Geraniol,Streptococcus sanguis,False,True,unseen_drug,0
+936,4,Fraction (F1) of Glycyrrhiza glabra,Acinetobacter nosocomialis,False,True,unseen_drug,1
+899,103,Ethyl acetate extract of Piper betle,Serratia marcescens,False,True,unseen_drug,1
+437,13,Aerial part extract of Ossaea brenesii Standl.,Aspergillus fumigatus,False,True,unseen_drug,0
+711,53,Crude culture filtrate of Staphylococcus epidermidis,Enterococcus faecium,False,True,unseen_drug,0
+1126,93,Leaf extract of Guarea grandifolia DC.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1228,44,Methanolic extract of Opuntia fucus-indica,Cronobacter sakazakii,False,True,unseen_drug,0
+1593,63,Stem extract of Guarea bullata Radlk.,Hafnia alvei,False,True,unseen_drug,0
+920,83,Fermented cloudberry,Obesumbacterium proteus,False,True,unseen_drug,1
+746,63,Culture supernatant of Bacillus licheniformis sp. SP4,Hafnia alvei,False,True,unseen_drug,0
+640,55,Chestnut honey,Erwinia carotovora,False,False,both_unseen,1
+1210,128,Methanol extract of Parinari curatellifolia,Streptococcus sanguis,False,True,unseen_drug,0
+640,139,Chestnut honey,Yersinia enterocolitica,False,True,unseen_drug,1
+757,103,Culture supernatant of Kribbella hippodromi,Serratia marcescens,False,True,unseen_drug,0
+541,121,Biosurfactant S9BS,Streptococcus mutans,False,True,unseen_drug,1
+766,134,Culture supernatant of Streptomyces laceyi,Vibrio campbellii,False,True,unseen_drug,0
+1276,32,n- butanolic fraction of Equisetum hyemale,Candida albicans,False,True,unseen_drug,1
+834,26,Dialysis membrane cassettes (7000 Da),Burkholderia multivorans,False,True,unseen_drug,0
+493,93,Bark extract of Aphanamixis polystachya (Wall.) R. Parker,Pseudomonas aeruginosa,False,True,unseen_drug,1
+757,107,Culture supernatant of Kribbella hippodromi,Staphylococcus aureus,False,True,unseen_drug,1
+988,116,Global iron-responsive regulatory gene missense mutant furC6Tc,Staphylococcus saprophyticus,False,True,unseen_drug,0
+1116,135,Leaf extract of Cedrela fissilis Vell.,Vibrio cholerae,False,True,unseen_drug,0
+436,134,Aerial part extract of Monochaetum vulcanicum Cogn.,Vibrio campbellii,False,True,unseen_drug,0
+695,125,Coral bacterial extract of Bacillus firmus,Streptococcus pyogenes,False,True,unseen_drug,1
+911,121,Extract of Lentinula edodes,Streptococcus mutans,False,True,unseen_drug,1
+569,123,C12:1G,Streptococcus parasanguinis,False,True,unseen_drug,0
+1590,100,Star anise,Salmonella enterica,False,True,unseen_drug,1
+609,107,Cecropin B,Staphylococcus aureus,True,True,seen_seen,1
+1455,32,Poly-L-histidine PDMS,Candida albicans,False,True,unseen_drug,1
+473,8,Aqueous extract of chestnut honey,Aeromonas hydrophila,False,True,unseen_drug,1
+888,129,Ethanol extract of brown stem,Streptococcus sobrinus,False,True,unseen_drug,0
+1437,56,Phytochemical of Punica granatum,Escherichia coli,False,True,unseen_drug,1
+1181,69,Lysozyme associates liposomal gentamicin,Klebsiella variicola,False,True,unseen_drug,0
+797,63,D-methionine:D-phenylalanine:D-proline,Hafnia alvei,False,True,unseen_drug,0
+1248,73,MomL,Listeria monocytogenes,False,True,unseen_drug,0
+764,107,Culture supernatant of Streptomyces griseoruber,Staphylococcus aureus,False,True,unseen_drug,1
+901,118,Ethyl acetate fraction of Himatanthus drasticus,Streptococcus epidermidis,False,True,unseen_drug,0
+940,93,Fruit extract of Lagerstroemia speciosa,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1597,99,Stem extract of Piper urostachyum Hemsley,Raoultella ornithinolytica,False,True,unseen_drug,0
+898,96,Ethyl acetate extract of Parinari curatellifolia,Pseudomonas japonica,False,True,unseen_drug,0
+822,139,Dental filling material (V47188-2),Yersinia enterocolitica,False,True,unseen_drug,0
+981,89,Gentamycin Sulphate,Proteus mirabilis,False,True,unseen_drug,1
+1694,93,Wood extract of Cedrela tonduzii C. DC.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1218,103,Methanol extracts of burdock roots,Serratia marcescens,False,True,unseen_drug,1
+1491,93,Pseudomonas sp. Li4-2,Pseudomonas aeruginosa,False,True,unseen_drug,1
+781,10,Cypress oil,Aggregatibacter actinomycetemcomitans,False,True,unseen_drug,0
+432,93,Aerial part extract of Centradenia grandifolia (Schltdl.) Endl.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+939,31,Fruit ethanol solution extract of Euodia ruticarpa,Campylobacter jejuni,False,True,unseen_drug,1
+1112,99,Leaf extract of Aphanamixis polystachya (Wall.) R. Parker,Raoultella ornithinolytica,False,True,unseen_drug,0
+969,107,Galbanum oil,Staphylococcus aureus,False,True,unseen_drug,1
+1219,107,Methanol extracts Thymus vulgaris,Staphylococcus aureus,False,True,unseen_drug,1
+712,93,Crude extract of Equisetum hyemale,Pseudomonas aeruginosa,False,True,unseen_drug,1
+765,107,Culture supernatant of Streptomyces hebeiensis NBRC 101006,Staphylococcus aureus,False,True,unseen_drug,1
+1197,124,MBP-QQ protein (QQ-8),Streptococcus pneumoniae,False,True,unseen_drug,0
+684,56,Coli-proteus bacteriophage,Escherichia coli,False,True,unseen_drug,1
+1437,137,Phytochemical of Punica granatum,Vibrio parahaemolyticus,False,True,unseen_drug,0
+1221,56,Methanolic extract of Capparis spinosa fruit,Escherichia coli,False,True,unseen_drug,1
+1212,133,Methanol extract of actinomycetes strain NIO 10068,Vibrio anguillarum,False,True,unseen_drug,0
+1419,43,Phytochemical of Bletilla striata,Corynebacterium ammoniagenes,False,True,unseen_drug,0
+901,19,Ethyl acetate fraction of Himatanthus drasticus,Bacillus subtilis,False,True,unseen_drug,0
+572,121,C14:10G,Streptococcus mutans,False,True,unseen_drug,1
+1667,91,Valefian oil,Providencia stuartii,False,True,unseen_drug,0
+822,36,Dental filling material (V47188-2),Candida krusei,False,True,unseen_drug,0
+1595,61,Stem extract of Leandra melanodesma (Naudin) Cogn.,Gardnerella vaginalis,False,True,unseen_drug,0
+580,107,C8:1G,Staphylococcus aureus,False,True,unseen_drug,1
+1593,40,Stem extract of Guarea bullata Radlk.,Chromobacterium violaceum,False,True,unseen_drug,0
+1118,93,Leaf extract of Cedrela tonduzii C. DC.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+997,60,Green tea polyphenols,Fusobacterium nucleatum,False,False,both_unseen,1
+769,107,Culture supernatant of Streptomyces sp. DA10202,Staphylococcus aureus,False,True,unseen_drug,1
+1439,93,Phytochemical of Zephyranthes candida,Pseudomonas aeruginosa,False,True,unseen_drug,0
+569,107,C12:1G,Staphylococcus aureus,False,True,unseen_drug,1
+486,8,Bacillus sp. QSI-1,Aeromonas hydrophila,False,True,unseen_drug,1
+475,138,Aqueous extract of Syringa oblata Lindl.,Vibrio vulnificus,False,True,unseen_drug,0
+447,107,Alginate fibres,Staphylococcus aureus,False,True,unseen_drug,1
+1212,93,Methanol extract of actinomycetes strain NIO 10068,Pseudomonas aeruginosa,False,True,unseen_drug,1
+895,121,Ethanolic extract of Salvadora persica,Streptococcus mutans,False,True,unseen_drug,1
+1584,19,Sponge extract of Crella cyathophora,Bacillus subtilis,False,True,unseen_drug,1
+742,100,Culture supernatant of Bacillus licheniformis sp. SP1,Salmonella enterica,False,True,unseen_drug,1
+1105,132,Laccase,Trueperella pyogenes,False,True,unseen_drug,0
+1357,24,Oils saturated with ozone,Burkholderia cepacia,False,True,unseen_drug,0
+829,0,Dhvar 5-PDMS,Achromobacter sp.,False,True,unseen_drug,0
+1234,33,Methanolic extract of Trigonella foenum-graceum (seed),Candida dubliniensis,False,True,unseen_drug,0
+1229,71,Methanolic extract of Piper nigrum,Lactobacillus fermenti,False,True,unseen_drug,0
+494,93,Bark extract of Azadirachta indica A.Juss.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1257,114,Muricauda olearia Th120,Staphylococcus equorum,False,True,unseen_drug,0
+901,37,Ethyl acetate fraction of Himatanthus drasticus,Candida parapsilosis,False,True,unseen_drug,0
+1109,93,Lactonase SsoPox,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1139,93,Leaf extract of Ruagea insignis (C. DC.) T. D. Penn.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+893,56,Ethanol extracts of Thymus vulgaris,Escherichia coli,False,True,unseen_drug,1
+1126,29,Leaf extract of Guarea grandifolia DC.,Burkholderia thailandensis,False,True,unseen_drug,0
+984,93,Ginger extract,Pseudomonas aeruginosa,False,True,unseen_drug,1
+497,93,Bark extract of Cedrela fissilis Vell.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+939,42,Fruit ethanol solution extract of Euodia ruticarpa,Coagulase- negative staphylococci,False,True,unseen_drug,0
+1133,93,Leaf extract of Miconia pittieri Cogn.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1697,93,Wood extract of Ruptiliocarpon caracolito L.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1327,107,Niaouli oil,Staphylococcus aureus,False,True,unseen_drug,1
+1672,107,Vetiver Haiti oil,Staphylococcus aureus,False,True,unseen_drug,1
+1212,135,Methanol extract of actinomycetes strain NIO 10068,Vibrio cholerae,False,True,unseen_drug,0
+513,20,Bark extract of Tamarix aphylla L.,Brevundimonas vesicularis,False,False,both_unseen,1
+1558,93,Selenium nanoparticles,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1555,29,Seg5L,Burkholderia thailandensis,False,True,unseen_drug,0
+737,138,Culture supernatant of Actinomycetes B15,Vibrio vulnificus,False,True,unseen_drug,1
+966,91,GalAxG4,Providencia stuartii,False,True,unseen_drug,0
+982,40,Geraniol,Chromobacterium violaceum,False,True,unseen_drug,0
+1439,2,Phytochemical of Zephyranthes candida,Acinetobacter baumannii,False,True,unseen_drug,0
+1335,121,Nondialyzable material,Streptococcus mutans,False,True,unseen_drug,1
+427,84,Acetone extract of Salvadora persica,Pantoea agglomerans,False,True,unseen_drug,0
+1465,46,Porcine liver esterase,Edwardsiella tarda,False,True,unseen_drug,0
+1037,72,Hyicin 4244,Listeria ivanovii,False,True,unseen_drug,0
+529,4,Bergamot oil,Acinetobacter nosocomialis,False,True,unseen_drug,0
+1699,93,Wood extract of Swietenia mahogani (L.) Jacq.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1592,12,Stem extract of Acacia arabica,Alcaligenes faecalis,False,False,both_unseen,1
+1159,107,Lime dis 5-fold oil,Staphylococcus aureus,False,True,unseen_drug,1
+1686,112,Water extract of whole plant,Staphylococcus epidermidis,False,True,unseen_drug,1
+1141,21,Leaf extract of Simarouba amara Aubl.,Burkholderia ambifaria,False,False,both_unseen,0
+1235,81,Methanolic extract of Zingiber officinale,Mycobacterium avium,False,True,unseen_drug,0
+635,96,Cell-free supernatant of Pseudomonas fluorescens,Pseudomonas japonica,False,True,unseen_drug,0
+735,133,Culture supernatant of Actinomycetes A731,Vibrio anguillarum,False,True,unseen_drug,0
+1436,132,Phytochemical of Platycarya strobilacea,Trueperella pyogenes,False,True,unseen_drug,0
+1452,109,Poly-D-lysine PDMS,Staphylococcus caprae,False,True,unseen_drug,0
+509,80,Bark extract of Ruptiliocarpon caracolito L.,Morganella morganii,False,True,unseen_drug,0
+961,93,Galactocluster 2,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1421,92,Phytochemical of Carex arenicola,Pseudoalteromonas sp.,False,True,unseen_drug,0
+500,93,Bark extract of Cedrela tonduzii C. DC.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+472,121,Aqueous acetone-soluble fracton of NDM,Streptococcus mutans,False,True,unseen_drug,1
+1592,57,Stem extract of Acacia arabica,Flavobacterium psychrophilum,False,False,both_unseen,0
+1122,58,Leaf extract of Conostegia rhodopetala Donn. Sm.,Francisella novicida,False,True,unseen_drug,0
+741,42,Culture supernatant of Bacillus indicus S6-01,Coagulase- negative staphylococci,False,True,unseen_drug,0
+1077,26,Kaempferol,Burkholderia multivorans,False,True,unseen_drug,0
+1547,40,Sandalwood oil,Chromobacterium violaceum,False,True,unseen_drug,0
+991,56,Glycerine laurate,Escherichia coli,False,True,unseen_drug,1
+519,138,Benzalkonium chloride,Vibrio vulnificus,False,True,unseen_drug,0
+634,40,Cell-free lysate of endophytic bacteria Enterobacter asburiae PT39,Chromobacterium violaceum,False,True,unseen_drug,0
+1329,93,Niosomal bismuth ethanedithiol,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1376,107,Palmarosa oil,Staphylococcus aureus,False,True,unseen_drug,1
+1515,10,Rhizome extract of Boesenbergia pandurata (Roxb.) Schltr.,Aggregatibacter actinomycetemcomitans,False,True,unseen_drug,0
+913,107,Extract of Pholiota nameko,Staphylococcus aureus,False,True,unseen_drug,0
+655,107,Ch_AHA_Nt-Dhvar5,Staphylococcus aureus,False,True,unseen_drug,1
+747,77,Culture supernatant of Bacillus licheniformis sp. SP5,Micrococcus luteus,False,True,unseen_drug,0
+1231,121,Methanolic extract of Salvadora persica,Streptococcus mutans,False,True,unseen_drug,1
+1217,93,Methanol extract of Kalanchoe blossfeldiana leaves,Pseudomonas aeruginosa,False,True,unseen_drug,1
+549,10,bLF,Aggregatibacter actinomycetemcomitans,False,True,unseen_drug,0
+1430,56,Phytochemical of Juglans mandshurica,Escherichia coli,False,True,unseen_drug,1
+840,91,Dichloromethane fraction of Equisetum hyemale,Providencia stuartii,False,True,unseen_drug,0
+721,112,Culture extract of Streptomyces sp. SBT343,Staphylococcus epidermidis,False,True,unseen_drug,1
+250,107,220D-F2,Staphylococcus aureus,False,True,unseen_drug,1
+1683,112,Water extract of flower,Staphylococcus epidermidis,False,True,unseen_drug,1
+1682,94,Water extract of brown stem,Pseudomonas chlororaphis,False,True,unseen_drug,0
+1364,107,Origanum oil,Staphylococcus aureus,False,True,unseen_drug,1
+722,125,Culture extract of Streptomyces akiyoshinensis,Streptococcus pyogenes,False,True,unseen_drug,1
+1550,15,Scandium(3+),Bacillus cereus,False,True,unseen_drug,0
+698,89,Coral bacterial extract of Bacillus subtilis,Proteus mirabilis,False,True,unseen_drug,0
+1442,84,Pimento berry oil,Pantoea agglomerans,False,True,unseen_drug,0
+964,93,GalAxG2,Pseudomonas aeruginosa,False,True,unseen_drug,1
+927,93,Flavonoid leaf fraction of Psidium guajava,Pseudomonas aeruginosa,False,True,unseen_drug,1
+507,93,Bark extract of Guarea pterorhachis Harms,Pseudomonas aeruginosa,False,True,unseen_drug,1
+442,23,AHL lactonase,Burkholderia cenocepacia,False,True,unseen_drug,1
+721,54,Culture extract of Streptomyces sp. SBT343,Enterococcus gallinarum,False,True,unseen_drug,0
+528,53,Benzyl dodecyl beta-maltoside,Enterococcus faecium,False,True,unseen_drug,0
+966,8,GalAxG4,Aeromonas hydrophila,False,True,unseen_drug,0
+893,82,Ethanol extracts of Thymus vulgaris,Mycobacterium smegmatis,False,True,unseen_drug,0
+599,26,Carrot seed oil,Burkholderia multivorans,False,True,unseen_drug,0
+564,68,Butanolic extract of Himatanthus drasticus,Klebsiella pneumoniae,False,True,unseen_drug,1
+1421,88,Phytochemical of Carex arenicola,Propionibacterium acnes,False,True,unseen_drug,0
+630,33,Cell extract of Bifidobacterium longum ATCC 15707,Candida dubliniensis,False,True,unseen_drug,0
+667,107,Citronella oil java,Staphylococcus aureus,False,True,unseen_drug,1
+734,115,Culture supernatant of Actinomycetes A67,Staphylococcus haemolyticus,False,True,unseen_drug,0
+1404,67,Petitgrain oil,Klebsiella planticola,False,True,unseen_drug,0
+1078,41,kappa-casein macropeptide,Citrobacter freundii,False,True,unseen_drug,0
+864,34,Elemental silver,Candida glabrata,True,True,seen_seen,0
+1604,93,Sucrose caprate,Pseudomonas aeruginosa,False,True,unseen_drug,1
+575,73,C16:HLB18,Listeria monocytogenes,False,True,unseen_drug,1
+1523,83,Rosewood oil,Obesumbacterium proteus,False,True,unseen_drug,0
+490,3,Bacteriophage,Acinetobacter guillouiae,False,False,both_unseen,0
+1422,93,Phytochemical of Carex boottiana,Pseudomonas aeruginosa,False,True,unseen_drug,1
+888,112,Ethanol extract of brown stem,Staphylococcus epidermidis,False,True,unseen_drug,1
+446,99,Alginate and CMC fibres,Raoultella ornithinolytica,False,True,unseen_drug,0
+1227,107,Methanolic extract of Myristica fragrans,Staphylococcus aureus,False,True,unseen_drug,0
+1491,98,Pseudomonas sp. Li4-2,Pseudomonas putida,False,True,unseen_drug,0
+979,56,Genistein,Escherichia coli,True,True,seen_seen,1
+829,23,Dhvar 5-PDMS,Burkholderia cenocepacia,False,True,unseen_drug,0
+1027,45,Hst 5-PDMS,Cryptococcus neoformans,False,True,unseen_drug,0
+1198,101,MBP-QQ protein (QQ-9),Salmonella Typhi,False,True,unseen_drug,0
+1119,60,Leaf extract of Chukrasia tabularis A.Juss.,Fusobacterium nucleatum,False,False,both_unseen,0
+1016,82,Hexane extract of Parinari curatellifolia,Mycobacterium smegmatis,False,True,unseen_drug,1
+1132,61,Leaf extract of Miconia longifolia (Aubl.) DC.,Gardnerella vaginalis,False,True,unseen_drug,0
+809,126,Davana oil,Streptococcus salivarius,False,True,unseen_drug,0
+703,81,Cotton gauze,Mycobacterium avium,False,True,unseen_drug,0
+718,93,Culture extract of Paenibacillus strain 139SI,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1685,112,Water extract of leaves,Staphylococcus epidermidis,False,True,unseen_drug,1
+1128,93,Leaf extract of Guarea pterorhachis Harms,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1689,96,Whole Phytochemical of Peperomia hernandifolia (Vahl) A. Dietr.,Pseudomonas japonica,False,True,unseen_drug,0
+1077,107,Kaempferol,Staphylococcus aureus,False,True,unseen_drug,1
+984,137,Ginger extract,Vibrio parahaemolyticus,False,True,unseen_drug,0
+721,35,Culture extract of Streptomyces sp. SBT343,Candida guiliermondi,False,True,unseen_drug,0
+1433,56,Phytochemical of Mallotus japonica,Escherichia coli,False,True,unseen_drug,1
+1630,13,Thyme red oil,Aspergillus fumigatus,False,True,unseen_drug,0
+1480,107,Pseudoalteromonas marina T96,Staphylococcus aureus,False,True,unseen_drug,0
+691,121,Coprisin,Streptococcus mutans,False,True,unseen_drug,1
+910,138,Extract of Hypsizygus marmoreus,Vibrio vulnificus,False,True,unseen_drug,0
+1198,19,MBP-QQ protein (QQ-9),Bacillus subtilis,False,True,unseen_drug,1
+886,7,Ethanol etract of Sanguisorba officinalis L.,Actinomyces oris,False,True,unseen_drug,0
+702,107,Coriander herb oil,Staphylococcus aureus,False,True,unseen_drug,1
+195,4,2-(2-Thienylsulfonyl)ethanethioamide,Acinetobacter nosocomialis,True,True,seen_seen,0
+898,100,Ethyl acetate extract of Parinari curatellifolia,Salmonella enterica,False,True,unseen_drug,0
+495,73,Bark extract of Cabralea canjerana (Vell.) Mart.,Listeria monocytogenes,False,True,unseen_drug,0
+442,28,AHL lactonase,Burkholderia stabilis,False,False,both_unseen,1
+653,107,Ch_ABA_Nt-Dhvar5,Staphylococcus aureus,False,True,unseen_drug,1
+988,11,Global iron-responsive regulatory gene missense mutant furC6Tc,Agrobacterium tumefaciens,False,False,both_unseen,1
+511,116,Bark extract of Swietenia macrophylla King,Staphylococcus saprophyticus,False,True,unseen_drug,0
+498,93,Bark extract of Cedrela odorata L.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1404,45,Petitgrain oil,Cryptococcus neoformans,False,True,unseen_drug,0
+893,68,Ethanol extracts of Thymus vulgaris,Klebsiella pneumoniae,False,True,unseen_drug,1
+1439,56,Phytochemical of Zephyranthes candida,Escherichia coli,False,True,unseen_drug,1
+758,34,Culture supernatant of Kribbella sp. BFI 1562,Candida glabrata,False,True,unseen_drug,0
+758,107,Culture supernatant of Kribbella sp. BFI 1562,Staphylococcus aureus,False,True,unseen_drug,1
+898,82,Ethyl acetate extract of Parinari curatellifolia,Mycobacterium smegmatis,False,True,unseen_drug,1
+1692,93,Wood extract of Carapa guianensis Aubl.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1121,8,Leaf extract of Conostegia pittieri Cogn. ex T.Durand,Aeromonas hydrophila,False,True,unseen_drug,0
+1706,4,Yarrow oil,Acinetobacter nosocomialis,False,True,unseen_drug,0
+1234,44,Methanolic extract of Trigonella foenum-graceum (seed),Cronobacter sakazakii,False,True,unseen_drug,0
+1124,93,Leaf extract of Guarea bullata Radlk.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1476,11,Protease,Agrobacterium tumefaciens,False,False,both_unseen,0
+909,45,Extract of Herba patriniae,Cryptococcus neoformans,False,True,unseen_drug,0
+692,93,Coral associated bacteria 23,Pseudomonas aeruginosa,False,True,unseen_drug,0
+1143,93,Leaf extract of Swietenia macrophylla King,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1592,114,Stem extract of Acacia arabica,Staphylococcus equorum,False,True,unseen_drug,1
+1713,56,Zinc nanostructures,Escherichia coli,False,True,unseen_drug,1
+1586,56,Sponge extract of Pione vastifica,Escherichia coli,False,True,unseen_drug,1
+940,9,Fruit extract of Lagerstroemia speciosa,Aeromonas sobria,False,True,unseen_drug,0
+1331,47,Niosomal tobramycin-bismuth-ethanedithiol,Eikenella corrodens,False,True,unseen_drug,0
+462,107,Amomum tsaoko,Staphylococcus aureus,False,True,unseen_drug,1
+909,93,Extract of Herba patriniae,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1481,93,Pseudoalteromonas paragorgicola Th111,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1344,52,N_Ethylmaleimide,Enterococcus faecalis,False,True,unseen_drug,1
+960,93,Galactocluster 1,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1191,107,MBP-QQ protein (QQ-2),Staphylococcus aureus,False,True,unseen_drug,1
+1488,59,Pseudomonas putida MP2-1,Fusarium solani,False,True,unseen_drug,0
+1586,93,Sponge extract of Pione vastifica,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1114,93,Leaf extract of Blakea gracilis Hemsl.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1584,56,Sponge extract of Crella cyathophora,Escherichia coli,False,True,unseen_drug,1
+514,93,Bark extract of Trichilia martiana C. DC.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1597,126,Stem extract of Piper urostachyum Hemsley,Streptococcus salivarius,False,True,unseen_drug,0
+821,46,Dental filling material (V47188-1),Edwardsiella tarda,False,True,unseen_drug,0
+982,84,Geraniol,Pantoea agglomerans,False,True,unseen_drug,0
+1442,132,Pimento berry oil,Trueperella pyogenes,False,True,unseen_drug,0
+889,112,Ethanol extract of flower,Staphylococcus epidermidis,False,True,unseen_drug,1
+1417,48,Phytochemical,Enterobacter aerogenes,False,True,unseen_drug,0
+1487,93,Pseudomonas putida Li3-2,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1219,68,Methanol extracts Thymus vulgaris,Klebsiella pneumoniae,False,True,unseen_drug,1
+1229,44,Methanolic extract of Piper nigrum,Cronobacter sakazakii,False,True,unseen_drug,1
+1592,116,Stem extract of Acacia arabica,Staphylococcus saprophyticus,False,True,unseen_drug,1
+625,56,Cell extract of Bifidobacterium bifidum ATCC 35914,Escherichia coli,False,True,unseen_drug,1
+1216,103,Methanol extract of Haliclona megastoma,Serratia marcescens,False,True,unseen_drug,1
+575,107,C16:HLB18,Staphylococcus aureus,False,True,unseen_drug,1
+490,49,Bacteriophage,Enterobacter agglomerans,False,False,both_unseen,1
+962,96,GalAG1,Pseudomonas japonica,False,True,unseen_drug,0
+900,81,Ethyl acetate fraction of Equisetum hyemale,Mycobacterium avium,False,True,unseen_drug,0
+890,112,Ethanol extract of green stem,Staphylococcus epidermidis,False,True,unseen_drug,1
+752,58,Culture supernatant of Bacillus niabensis SS-03,Francisella novicida,False,True,unseen_drug,0
+720,117,Culture extract of Pseudomonas fluorescens FF48,Stenotrophomonas maltophilia,False,True,unseen_drug,0
+1147,19,Leaf extract of Trichilia septentrionalis C. DC.,Bacillus subtilis,False,True,unseen_drug,0
+1607,56,T4 Bacteriophage,Escherichia coli,False,True,unseen_drug,1
+893,93,Ethanol extracts of Thymus vulgaris,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1706,107,Yarrow oil,Staphylococcus aureus,False,True,unseen_drug,1
+1467,100,PqsD inhibitor 1,Salmonella enterica,False,True,unseen_drug,0
+1704,93,Wood extract of Trichilia trifolia L.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1590,107,Star anise,Staphylococcus aureus,False,True,unseen_drug,1
+961,58,Galactocluster 2,Francisella novicida,False,True,unseen_drug,0
+763,107,Culture supernatant of Streptomyces anulatus NRRL B-2000T,Staphylococcus aureus,False,True,unseen_drug,1
+1034,68,Hydroalcoholic extract of Himatanthus drasticus,Klebsiella pneumoniae,False,True,unseen_drug,1
+1476,119,Protease,Streptococcus gordonii,False,True,unseen_drug,0
+751,56,Culture supernatant of Bacillus licheniformis sp. SP9,Escherichia coli,False,True,unseen_drug,1
+768,107,Culture supernatant of Streptomyces sp. BFI 250,Staphylococcus aureus,False,True,unseen_drug,1
+1247,43,molecular imprinted polymer,Corynebacterium ammoniagenes,False,True,unseen_drug,0
+1191,68,MBP-QQ protein (QQ-2),Klebsiella pneumoniae,False,True,unseen_drug,1
+1482,8,Pseudoalteromonas paragorgicola Th27,Aeromonas hydrophila,False,True,unseen_drug,0
+498,62,Bark extract of Cedrela odorata L.,Haemophilus influenzae,False,True,unseen_drug,0
+1033,32,Hydroactive colloid gel,Candida albicans,False,True,unseen_drug,0
+749,56,Culture supernatant of Bacillus licheniformis sp. SP7,Escherichia coli,False,True,unseen_drug,1
+937,107,Frankincense oil,Staphylococcus aureus,False,True,unseen_drug,1
+570,73,C12:HLB16,Listeria monocytogenes,False,True,unseen_drug,1
+920,135,Fermented cloudberry,Vibrio cholerae,False,True,unseen_drug,0
+1592,20,Stem extract of Acacia arabica,Brevundimonas vesicularis,False,False,both_unseen,1
+1630,67,Thyme red oil,Klebsiella planticola,False,True,unseen_drug,0
+1078,117,kappa-casein macropeptide,Stenotrophomonas maltophilia,False,True,unseen_drug,0
+1420,131,Phytochemical of Caragana sinica,Streptomyces gordonii,False,True,unseen_drug,0
+570,93,C12:HLB16,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1476,7,Protease,Actinomyces oris,False,True,unseen_drug,0
+519,73,Benzalkonium chloride,Listeria monocytogenes,False,True,unseen_drug,1
+573,121,C14:HLB16,Streptococcus mutans,False,True,unseen_drug,1
+810,100,DCM extract of Parinari curatellifolia,Salmonella enterica,False,True,unseen_drug,0
+1222,55,Methanolic extract of chestnut honey,Erwinia carotovora,False,False,both_unseen,1
+506,93,Bark extract of Guarea guidonia (L.) Sleumer,Pseudomonas aeruginosa,False,True,unseen_drug,1
+489,34,Bacteriocin,Candida glabrata,False,True,unseen_drug,1
+516,128,Bark extract of Trichilia quadrijuga Kunth.,Streptococcus sanguis,False,True,unseen_drug,0
+610,107,Cedarwood oil,Staphylococcus aureus,False,True,unseen_drug,1
+462,53,Amomum tsaoko,Enterococcus faecium,False,True,unseen_drug,0
+62,116,"(2S,3R,4S,5S,6R)-6-(Acetoxymethyl)-3-(3-oxohexanamido)tetrahydro-2H-pyran-2,4,5-triyl triacetate",Staphylococcus saprophyticus,True,True,seen_seen,0
+573,107,C14:HLB16,Staphylococcus aureus,False,True,unseen_drug,1
+742,15,Culture supernatant of Bacillus licheniformis sp. SP1,Bacillus cereus,False,True,unseen_drug,1
+893,107,Ethanol extracts of Thymus vulgaris,Staphylococcus aureus,False,True,unseen_drug,1
+1142,93,Leaf extract of Simarouba glauca DC.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+753,93,Culture supernatant of Bacillus pumilus S6-15,Pseudomonas aeruginosa,False,True,unseen_drug,1
+514,81,Bark extract of Trichilia martiana C. DC.,Mycobacterium avium,False,True,unseen_drug,0
+418,4,7-nitroindole,Acinetobacter nosocomialis,True,True,seen_seen,0
+747,56,Culture supernatant of Bacillus licheniformis sp. SP5,Escherichia coli,False,True,unseen_drug,1
+697,125,Coral bacterial extract of Bacillus pumilus,Streptococcus pyogenes,False,True,unseen_drug,1
+1191,93,MBP-QQ protein (QQ-2),Pseudomonas aeruginosa,False,True,unseen_drug,1
+573,56,C14:HLB16,Escherichia coli,False,True,unseen_drug,1
+752,111,Culture supernatant of Bacillus niabensis SS-03,Staphylococcus cohnii,False,True,unseen_drug,0
+1212,50,Methanol extract of actinomycetes strain NIO 10068,Enterobacter cancerogenus,False,True,unseen_drug,0
+1483,38,Pseudomonas aeruginosa phage M4,Candida spp.,False,True,unseen_drug,0
+1107,99,Lactoferrin,Raoultella ornithinolytica,False,True,unseen_drug,0
+1123,93,Leaf extract of Cupania glabra Sw.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+675,93,Cloudberry KAS 444/3,Pseudomonas aeruginosa,False,True,unseen_drug,1
+908,123,Extracellular DNA,Streptococcus parasanguinis,False,True,unseen_drug,0
+1112,52,Leaf extract of Aphanamixis polystachya (Wall.) R. Parker,Enterococcus faecalis,False,True,unseen_drug,0
+1000,120,GW 5074,Streptococcus mitis,True,True,seen_seen,0
+1433,108,Phytochemical of Mallotus japonica,Staphylococcus capitis,False,True,unseen_drug,0
+1585,76,Sponge extract of Diacarnus erythraenus,Microbacterium oxydans,False,False,both_unseen,0
+1699,1,Wood extract of Swietenia mahogani (L.) Jacq.,Achromobacter xylosoxidans,False,True,unseen_drug,0
+1195,93,MBP-QQ protein (QQ-6),Pseudomonas aeruginosa,False,True,unseen_drug,1
+736,102,Culture supernatant of Actinomycetes A745,Serratia liquefaciens,False,True,unseen_drug,0
+548,107,Black pepper oil,Staphylococcus aureus,False,True,unseen_drug,1
+1059,39,Iron responsive ECF _-factor mutant delta pvdS,Candida tropicalis,False,True,unseen_drug,0
+733,136,Culture supernatant of Actinomycetes A66,Vibrio harveyi,False,True,unseen_drug,1
+722,135,Culture extract of Streptomyces akiyoshinensis,Vibrio cholerae,False,True,unseen_drug,0
+590,138,Capsular polysaccharide,Vibrio vulnificus,False,True,unseen_drug,1
+1029,93,Human paraoxonases (hPON1),Pseudomonas aeruginosa,False,True,unseen_drug,1
+1598,126,Stem extract of Trichilia pittieri C. DC.,Streptococcus salivarius,False,True,unseen_drug,0
+965,93,GalAxG3,Pseudomonas aeruginosa,False,True,unseen_drug,1
+489,67,Bacteriocin,Klebsiella planticola,False,True,unseen_drug,0
+1030,93,Human paraoxonases (hPON2),Pseudomonas aeruginosa,False,True,unseen_drug,1
+1609,107,Tagette oil,Staphylococcus aureus,False,True,unseen_drug,1
+1220,44,Methanolic extract of Allium sativum,Cronobacter sakazakii,False,True,unseen_drug,1
+1229,1,Methanolic extract of Piper nigrum,Achromobacter xylosoxidans,False,True,unseen_drug,0
+658,107,Cinnamaldehyde,Staphylococcus aureus,True,True,seen_seen,1
+1698,93,Wood extract of Swietenia macrophylla King,Pseudomonas aeruginosa,False,True,unseen_drug,1
+835,93,Diaphorobacter sp. Lw1-1,Pseudomonas aeruginosa,False,True,unseen_drug,1
+553,93,BpiB09,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1248,93,MomL,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1515,125,Rhizome extract of Boesenbergia pandurata (Roxb.) Schltr.,Streptococcus pyogenes,False,True,unseen_drug,1
+756,99,Culture supernatant of Halobacillus trueperi S6-16,Raoultella ornithinolytica,False,True,unseen_drug,0
+573,73,C14:HLB16,Listeria monocytogenes,False,True,unseen_drug,1
+990,107,Glucosidase/lactoperoxidase,Staphylococcus aureus,False,True,unseen_drug,1
+962,68,GalAG1,Klebsiella pneumoniae,False,True,unseen_drug,0
+1077,8,Kaempferol,Aeromonas hydrophila,False,True,unseen_drug,0
+697,48,Coral bacterial extract of Bacillus pumilus,Enterobacter aerogenes,False,True,unseen_drug,0
+1133,40,Leaf extract of Miconia pittieri Cogn.,Chromobacterium violaceum,False,True,unseen_drug,0
+1191,19,MBP-QQ protein (QQ-2),Bacillus subtilis,False,True,unseen_drug,1
+1017,121,Hexane extract of Hyptis suaveolens,Streptococcus mutans,False,True,unseen_drug,0
+1030,26,Human paraoxonases (hPON2),Burkholderia multivorans,False,True,unseen_drug,0
+744,56,Culture supernatant of Bacillus licheniformis sp. SP2,Escherichia coli,False,True,unseen_drug,1
+828,80,Dhvar 4-PDMS,Morganella morganii,False,True,unseen_drug,0
+996,116,Grapefruit essential oils,Staphylococcus saprophyticus,False,True,unseen_drug,0
+1481,8,Pseudoalteromonas paragorgicola Th111,Aeromonas hydrophila,False,True,unseen_drug,0
+315,112,3A5 Antibody,Staphylococcus epidermidis,False,True,unseen_drug,1
+861,134,Double antibiotic paste gels,Vibrio campbellii,False,True,unseen_drug,0
+723,20,Culture extract of Streptomyces rochei,Brevundimonas vesicularis,False,False,both_unseen,0
+1246,52,Modified triple antibiotic paste gels,Enterococcus faecalis,False,True,unseen_drug,1
+1476,56,Protease,Escherichia coli,False,True,unseen_drug,1
+1701,124,Wood extract of Trichilia glabra L.,Streptococcus pneumoniae,False,True,unseen_drug,0
+1550,93,Scandium(3+),Pseudomonas aeruginosa,False,True,unseen_drug,1
+496,93,Bark extract of Carapa guianensis Aubl.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+675,83,Cloudberry KAS 444/3,Obesumbacterium proteus,False,True,unseen_drug,1
+1422,50,Phytochemical of Carex boottiana,Enterobacter cancerogenus,False,True,unseen_drug,0
+475,43,Aqueous extract of Syringa oblata Lindl.,Corynebacterium ammoniagenes,False,True,unseen_drug,0
+601,32,Cascarilla bark oil,Candida albicans,False,True,unseen_drug,1
+153,51,12C6 Antibody,Enterobacter ludwigi,False,True,unseen_drug,0
+963,93,GalAPSG2,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1699,120,Wood extract of Swietenia mahogani (L.) Jacq.,Streptococcus mitis,False,True,unseen_drug,0
+1434,56,Phytochemical of Morus bombycis,Escherichia coli,False,True,unseen_drug,1
+829,27,Dhvar 5-PDMS,Burkholderia pseudomallei,False,True,unseen_drug,0
+1588,93,SsoPox-I,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1142,129,Leaf extract of Simarouba glauca DC.,Streptococcus sobrinus,False,True,unseen_drug,0
+1693,93,Wood extract of Cedrela odorata L.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1147,93,Leaf extract of Trichilia septentrionalis C. DC.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1550,137,Scandium(3+),Vibrio parahaemolyticus,False,True,unseen_drug,0
+1487,134,Pseudomonas putida Li3-2,Vibrio campbellii,False,True,unseen_drug,0
+719,43,Culture extract of Propionibacterium sp,Corynebacterium ammoniagenes,False,True,unseen_drug,0
+1234,8,Methanolic extract of Trigonella foenum-graceum (seed),Aeromonas hydrophila,False,True,unseen_drug,1
+1140,51,Leaf extract of Ruptiliocarpon caracolito L.,Enterobacter ludwigi,False,True,unseen_drug,0
+1630,107,Thyme red oil,Staphylococcus aureus,False,True,unseen_drug,1
+446,107,Alginate and CMC fibres,Staphylococcus aureus,False,True,unseen_drug,1
+1592,75,Stem extract of Acacia arabica,Microbacterium laevaniformans,False,False,both_unseen,1
+887,107,Ethanol extract of Artemisia princeps,Staphylococcus aureus,False,True,unseen_drug,1
+437,93,Aerial part extract of Ossaea brenesii Standl.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+724,32,Culture filtrate of Lactobacillus acidophilus ATCC 4356,Candida albicans,False,True,unseen_drug,1
+438,93,Aerial part extract of Piper bisasperatum Trel.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1590,93,Star anise,Pseudomonas aeruginosa,False,True,unseen_drug,1
+589,107,Cananga oil,Staphylococcus aureus,False,True,unseen_drug,1
+1592,17,Stem extract of Acacia arabica,Bacillus safensis,False,False,both_unseen,1
+1234,84,Methanolic extract of Trigonella foenum-graceum (seed),Pantoea agglomerans,False,True,unseen_drug,0
+1593,139,Stem extract of Guarea bullata Radlk.,Yersinia enterocolitica,False,True,unseen_drug,0
+1494,120,Putisolvin I,Streptococcus mitis,False,True,unseen_drug,0
+1428,56,Phytochemical of Carex siderosticta,Escherichia coli,False,True,unseen_drug,1
+1447,52,Placebo gel,Enterococcus faecalis,False,True,unseen_drug,1
+1583,56,Sponge extract of Amphimedon chloros,Escherichia coli,False,True,unseen_drug,1
+5,107,"(1R,2S,7R,3E,11E)-2,18-diacetoxycembra-3,8(19),11,15(17)-tetraen-7-ol",Staphylococcus aureus,True,True,seen_seen,1
+693,103,Coral associated bacteria 41,Serratia marcescens,False,True,unseen_drug,1
+561,98,Burdock leaf (Arctium lappa ),Pseudomonas putida,False,True,unseen_drug,1
+511,93,Bark extract of Swietenia macrophylla King,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1215,131,Methanol extract of Clathria atrasanguinea,Streptomyces gordonii,False,True,unseen_drug,0
+1222,8,Methanolic extract of chestnut honey,Aeromonas hydrophila,False,True,unseen_drug,1
+1434,83,Phytochemical of Morus bombycis,Obesumbacterium proteus,False,True,unseen_drug,0
+519,43,Benzalkonium chloride,Corynebacterium ammoniagenes,False,True,unseen_drug,0
+1144,93,Leaf extract of Swietenia mahogani (L.) Jacq.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+821,118,Dental filling material (V47188-1),Streptococcus epidermidis,False,True,unseen_drug,0
+623,122,Celery seed oil,Streptococcus oralis,False,True,unseen_drug,0
+972,93,GalBxG3,Pseudomonas aeruginosa,False,True,unseen_drug,1
+678,56,Clover Honey,Escherichia coli,False,True,unseen_drug,1
+1447,136,Placebo gel,Vibrio harveyi,False,True,unseen_drug,0
+1685,139,Water extract of leaves,Yersinia enterocolitica,False,True,unseen_drug,0
+900,32,Ethyl acetate fraction of Equisetum hyemale,Candida albicans,False,True,unseen_drug,1
+730,129,Culture media of Agrobacterium tumefaciens,Streptococcus sobrinus,False,True,unseen_drug,0
+1479,93,Pseudoalteromonas marina T53,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1138,125,Leaf extract of Rhodomyrtus tomentosa,Streptococcus pyogenes,False,True,unseen_drug,1
+742,56,Culture supernatant of Bacillus licheniformis sp. SP1,Escherichia coli,False,True,unseen_drug,1
+756,93,Culture supernatant of Halobacillus trueperi S6-16,Pseudomonas aeruginosa,False,True,unseen_drug,1
+513,76,Bark extract of Tamarix aphylla L.,Microbacterium oxydans,False,False,both_unseen,1
+1523,107,Rosewood oil,Staphylococcus aureus,False,True,unseen_drug,1
+489,37,Bacteriocin,Candida parapsilosis,False,True,unseen_drug,1
+825,121,Dextranase,Streptococcus mutans,False,True,unseen_drug,1
+1442,69,Pimento berry oil,Klebsiella variicola,False,True,unseen_drug,0
+1073,85,Juniper,Pichia anomala,False,True,unseen_drug,1
+434,93,Aerial part extract of Miconia caudata (Bonpl.) DC.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1604,1,Sucrose caprate,Achromobacter xylosoxidans,False,True,unseen_drug,0
+727,115,Culture fluid of Pseudomonas aeruginosa delta lasI,Staphylococcus haemolyticus,False,True,unseen_drug,0
+1587,40,Sponge extract of Sarcotragus sp,Chromobacterium violaceum,False,True,unseen_drug,0
+1223,118,Methanolic extract of Cinnamomum verum,Streptococcus epidermidis,False,True,unseen_drug,0
+691,56,Coprisin,Escherichia coli,False,True,unseen_drug,1
+1105,107,Laccase,Staphylococcus aureus,False,True,unseen_drug,1
+1190,93,MBP-QQ protein (QQ-12),Pseudomonas aeruginosa,False,True,unseen_drug,1
+1247,120,molecular imprinted polymer,Streptococcus mitis,False,True,unseen_drug,0
+1257,93,Muricauda olearia Th120,Pseudomonas aeruginosa,False,True,unseen_drug,1
+823,121,Dental filling material (V47188-3),Streptococcus mutans,False,True,unseen_drug,1
+920,108,Fermented cloudberry,Staphylococcus capitis,False,True,unseen_drug,0
+1585,56,Sponge extract of Diacarnus erythraenus,Escherichia coli,False,True,unseen_drug,1
+1356,8,Oil of Syzygium aromaticum,Aeromonas hydrophila,False,True,unseen_drug,1
+726,83,Culture fluid of Pseudomonas aeruginosa delta lasI delta rhlI,Obesumbacterium proteus,False,True,unseen_drug,0
+727,11,Culture fluid of Pseudomonas aeruginosa delta lasI,Agrobacterium tumefaciens,False,False,both_unseen,1
+859,93,Dorema oil,Pseudomonas aeruginosa,False,True,unseen_drug,1
+444,93,Alcaligenes sp. MP2-6,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1558,125,Selenium nanoparticles,Streptococcus pyogenes,False,True,unseen_drug,0
+1428,93,Phytochemical of Carex siderosticta,Pseudomonas aeruginosa,False,True,unseen_drug,1
+295,64,3-hexyl-4-bromo-5-methylene-2(5H)-furanone,Hafnia paralvei,True,True,seen_seen,0
+675,6,Cloudberry KAS 444/3,Acinetobacter sp.,False,True,unseen_drug,1
+736,70,Culture supernatant of Actinomycetes A745,Kocuria rhizophila,False,True,unseen_drug,0
+429,93,Acylase,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1604,27,Sucrose caprate,Burkholderia pseudomallei,False,True,unseen_drug,0
+888,80,Ethanol extract of brown stem,Morganella morganii,False,True,unseen_drug,0
+561,93,Burdock leaf (Arctium lappa ),Pseudomonas aeruginosa,False,True,unseen_drug,1
+712,32,Crude extract of Equisetum hyemale,Candida albicans,False,True,unseen_drug,1
+1549,107,Savory oil,Staphylococcus aureus,False,True,unseen_drug,1
+1137,93,Leaf extract of Piper urostachyum Hemsley,Pseudomonas aeruginosa,False,True,unseen_drug,1
+581,56,C8:HLB16,Escherichia coli,False,True,unseen_drug,1
+861,52,Double antibiotic paste gels,Enterococcus faecalis,False,True,unseen_drug,1
+442,47,AHL lactonase,Eikenella corrodens,False,True,unseen_drug,0
+739,93,Culture supernatant of Bacillus arsenicus S8-06,Pseudomonas aeruginosa,False,True,unseen_drug,1
+722,138,Culture extract of Streptomyces akiyoshinensis,Vibrio vulnificus,False,True,unseen_drug,0
+942,93,Fruit extract of Terminalia chebula Retz,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1121,93,Leaf extract of Conostegia pittieri Cogn. ex T.Durand,Pseudomonas aeruginosa,False,True,unseen_drug,1
+927,127,Flavonoid leaf fraction of Psidium guajava,Streptococcus sanguinis,False,True,unseen_drug,0
+1426,93,Phytochemical of Carex pumila,Pseudomonas aeruginosa,False,True,unseen_drug,1
+859,58,Dorema oil,Francisella novicida,False,True,unseen_drug,0
+1385,96,Parsley seed oil,Pseudomonas japonica,False,True,unseen_drug,0
+1440,8,pIA25-co-pMMA75,Aeromonas hydrophila,False,True,unseen_drug,1
+743,55,Culture supernatant of Bacillus licheniformis sp. SP10,Erwinia carotovora,False,False,both_unseen,0
+942,63,Fruit extract of Terminalia chebula Retz,Hafnia alvei,False,True,unseen_drug,0
+1131,121,Leaf extract of Mangifera indica,Streptococcus mutans,False,True,unseen_drug,0
+570,56,C12:HLB16,Escherichia coli,False,True,unseen_drug,1
+1127,104,Leaf extract of Guarea guidonia (L.) Sleumer,Serratia plymuthica,False,False,both_unseen,0
+1222,136,Methanolic extract of chestnut honey,Vibrio harveyi,False,True,unseen_drug,0
+1535,56,S-adenosylhomocysteine nucleosidase,Escherichia coli,False,True,unseen_drug,1
+761,41,Culture supernatant of Streptococcus salivarius,Citrobacter freundii,False,True,unseen_drug,0
+1691,101,Wood extract of Azadirachta indica A.Juss.,Salmonella Typhi,False,True,unseen_drug,0
+726,11,Culture fluid of Pseudomonas aeruginosa delta lasI delta rhlI,Agrobacterium tumefaciens,False,False,both_unseen,1
+1181,93,Lysozyme associates liposomal gentamicin,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1113,93,Leaf extract of Azadirachta indica A.Juss.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+317,112,3C1 Antibody,Staphylococcus epidermidis,False,True,unseen_drug,1
+572,35,C14:10G,Candida guiliermondi,False,True,unseen_drug,0
+1189,85,Marjoram,Pichia anomala,False,True,unseen_drug,1
+628,56,Cell extract of Bifidobacterium infantis ATCC 15697,Escherichia coli,False,True,unseen_drug,1
+718,66,Culture extract of Paenibacillus strain 139SI,Klebsiella oxytoca,False,False,both_unseen,0
+1189,56,Marjoram,Escherichia coli,False,True,unseen_drug,1
+1217,109,Methanol extract of Kalanchoe blossfeldiana leaves,Staphylococcus caprae,False,True,unseen_drug,0
+1658,79,Tyrosol,Mixed Culture of bacteria and fungus,True,False,unseen_microbe,1
+1189,4,Marjoram,Acinetobacter nosocomialis,False,True,unseen_drug,0
+1177,107,Lovage root oil,Staphylococcus aureus,False,True,unseen_drug,1
+1688,93,Whole Phytochemical of Peperomia angularis C. DC,Pseudomonas aeruginosa,False,True,unseen_drug,1
+900,51,Ethyl acetate fraction of Equisetum hyemale,Enterobacter ludwigi,False,True,unseen_drug,0
+1007,32,Helichrysum oil,Candida albicans,False,True,unseen_drug,1
+589,137,Cananga oil,Vibrio parahaemolyticus,False,True,unseen_drug,0
+559,32,BuhytrinA,Candida albicans,False,True,unseen_drug,1
+1419,56,Phytochemical of Bletilla striata,Escherichia coli,False,True,unseen_drug,1
+1231,63,Methanolic extract of Salvadora persica,Hafnia alvei,False,True,unseen_drug,0
+630,56,Cell extract of Bifidobacterium longum ATCC 15707,Escherichia coli,False,True,unseen_drug,1
+1442,56,Pimento berry oil,Escherichia coli,False,True,unseen_drug,1
+1518,107,Rifampin,Staphylococcus aureus,False,True,unseen_drug,1
+728,46,Culture fluid of Pseudomonas aeruginosa delta pqsA::tet,Edwardsiella tarda,False,True,unseen_drug,0
+1504,31,Quinolinone alkaloids fraction of Euodia ruticarpa,Campylobacter jejuni,False,True,unseen_drug,1
+1129,93,Leaf extract of Guarea pyriformis T. D. Penn.,Pseudomonas aeruginosa,False,True,unseen_drug,1
+1713,73,Zinc nanostructures,Listeria monocytogenes,False,True,unseen_drug,1
+1197,107,MBP-QQ protein (QQ-8),Staphylococcus aureus,False,True,unseen_drug,1
+435,93,Aerial part extract of Monochaetum floribundum Naudin,Pseudomonas aeruginosa,False,True,unseen_drug,1
+434,27,Aerial part extract of Miconia caudata (Bonpl.) DC.,Burkholderia pseudomallei,False,True,unseen_drug,0
+1331,50,Niosomal tobramycin-bismuth-ethanedithiol,Enterobacter cancerogenus,False,True,unseen_drug,0
+1587,44,Sponge extract of Sarcotragus sp,Cronobacter sakazakii,False,True,unseen_drug,0
+1230,56,Methanolic extract of Prosopis laevigata,Escherichia coli,False,True,unseen_drug,1
+1476,107,Protease,Staphylococcus aureus,False,True,unseen_drug,1
+737,133,Culture supernatant of Actinomycetes B15,Vibrio anguillarum,False,True,unseen_drug,1
+1221,93,Methanolic extract of Capparis spinosa fruit,Pseudomonas aeruginosa,False,True,unseen_drug,1
+7,107,"(1R,2S,7R,8R)-2,18-diacetoxyasperdiol",Staphylococcus aureus,True,True,seen_seen,1
+1029,89,Human paraoxonases (hPON1),Proteus mirabilis,False,True,unseen_drug,0
+1134,61,Leaf extract of Piper decurrens C. DC.,Gardnerella vaginalis,False,True,unseen_drug,0
+691,53,Coprisin,Enterococcus faecium,False,True,unseen_drug,1
+675,64,Cloudberry KAS 444/3,Hafnia paralvei,False,True,unseen_drug,1
+462,100,Amomum tsaoko,Salmonella enterica,False,True,unseen_drug,1
+914,121,Extract of Pleurotus eryngii,Streptococcus mutans,False,True,unseen_drug,1
+1340,78,Norspermidine,Mixed Culture of bacteria,True,False,unseen_microbe,1
+634,136,Cell-free lysate of endophytic bacteria Enterobacter asburiae PT39,Vibrio harveyi,False,True,unseen_drug,0
+766,107,Culture supernatant of Streptomyces laceyi,Staphylococcus aureus,False,True,unseen_drug,1
+1525,93,rPON2,Pseudomonas aeruginosa,False,True,unseen_drug,1

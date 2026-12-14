@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+title: "MESP-DMA: Multi-Encoder Semantic Representations with Self-Paced Unlabeled-Pair Sampling for Drug–Microbe Association Prediction"
+message: "Please cite the accompanying manuscript when using this software."
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Yumeng
+  - family-names: Gao
+    given-names: Pengfei
+  - family-names: Tang
+    given-names: Xianfang
+  - family-names: Yao
+    given-names: Yuhua
+version: 1.0.0
+license: MIT

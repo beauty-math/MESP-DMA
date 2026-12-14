@@ -1,0 +1,8 @@
+{
+  "dataset": "IMDAD",
+  "n_drugs": 1209,
+  "n_microbes": 172,
+  "n_positive_associations": 2268,
+  "density": 0.010906572797045416,
+  "id_convention": "zero-based indices in canonical CSV; one-based IDs retained for traceability"
+}

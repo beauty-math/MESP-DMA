@@ -1,0 +1,45 @@
+{
+  "dataset": "aBiofilm",
+  "n_drugs": 1720,
+  "n_microbes": 140,
+  "drug_names": "processed/drug_names.txt",
+  "microbe_names": "processed/microbe_names.txt",
+  "positive_associations": "processed/positive_associations.csv",
+  "drug_static_similarities": [
+    "static/drug_0.npz"
+  ],
+  "microbe_static_similarities": [
+    "static/microbe_0.npz"
+  ],
+  "embedding_dir": "embeddings",
+  "text_keys": [
+    "pubmedbert",
+    "biobert",
+    "biolinkbert",
+    "biomedlm"
+  ],
+  "folds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "seed": 20260707,
+  "top_k": 20,
+  "snf_steps": 8,
+  "hidden": 320,
+  "dropout": 0.3,
+  "learning_rate": 5e-05,
+  "weight_decay": 5e-05,
+  "epochs": 400,
+  "patience": 100,
+  "eval_every": 10,
+  "threshold": 0.5,
+  "offset": 10000000,
+  "folder": "aBiofilm",
+  "variant": "MESP-DMA",
+  "bins": 10,
+  "clip_norm": 5.0,
+  "chunk_size": 65536
+}

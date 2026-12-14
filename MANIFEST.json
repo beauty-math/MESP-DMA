@@ -1,0 +1,860 @@
+{
+  "project": "MESP-DMA",
+  "distribution": "lightweight",
+  "version": "1.0.0",
+  "layout_reference": "https://github.com/beauty-math/MUSE-DMA/tree/870d4bc26076df2288013187578e193354d046e8",
+  "datasets": [
+    "IMDAD",
+    "aBiofilm",
+    "MDAD-2470"
+  ],
+  "folds": 5,
+  "configurations": 8,
+  "entry_point": "main.py",
+  "files": [
+    {
+      "file": ".gitattributes",
+      "bytes": 46
+    },
+    {
+      "file": ".gitignore",
+      "bytes": 233
+    },
+    {
+      "file": "CITATION.cff",
+      "bytes": 477
+    },
+    {
+      "file": "configs/abiofilm.json",
+      "bytes": 873
+    },
+    {
+      "file": "configs/imdad.json",
+      "bytes": 913
+    },
+    {
+      "file": "configs/mdad2470.json",
+      "bytes": 874
+    },
+    {
+      "file": "data/aBiofilm/dataset_manifest.json",
+      "bytes": 244
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_1/test.csv",
+      "bytes": 11161
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_1/test_neg.csv",
+      "bytes": 5553
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_1/test_pos.csv",
+      "bytes": 5637
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_1/train.csv",
+      "bytes": 40062
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_1/train_neg.csv",
+      "bytes": 19914
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_1/train_pos.csv",
+      "bytes": 20177
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_1/val.csv",
+      "bytes": 4511
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_1/val_neg.csv",
+      "bytes": 2242
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_1/val_pos.csv",
+      "bytes": 2298
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_2/test.csv",
+      "bytes": 11147
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_2/test_neg.csv",
+      "bytes": 5547
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_2/test_pos.csv",
+      "bytes": 5629
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_2/train.csv",
+      "bytes": 40113
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_2/train_neg.csv",
+      "bytes": 19932
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_2/train_pos.csv",
+      "bytes": 20210
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_2/val.csv",
+      "bytes": 4474
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_2/val_neg.csv",
+      "bytes": 2230
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_2/val_pos.csv",
+      "bytes": 2273
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_3/test.csv",
+      "bytes": 11134
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_3/test_neg.csv",
+      "bytes": 5551
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_3/test_pos.csv",
+      "bytes": 5612
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_3/train.csv",
+      "bytes": 40138
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_3/train_neg.csv",
+      "bytes": 19928
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_3/train_pos.csv",
+      "bytes": 20239
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_3/val.csv",
+      "bytes": 4462
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_3/val_neg.csv",
+      "bytes": 2230
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_3/val_pos.csv",
+      "bytes": 2261
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_4/test.csv",
+      "bytes": 11204
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_4/test_neg.csv",
+      "bytes": 5580
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_4/test_pos.csv",
+      "bytes": 5653
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_4/train.csv",
+      "bytes": 40037
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_4/train_neg.csv",
+      "bytes": 19882
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_4/train_pos.csv",
+      "bytes": 20184
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_4/val.csv",
+      "bytes": 4493
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_4/val_neg.csv",
+      "bytes": 2247
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_4/val_pos.csv",
+      "bytes": 2275
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_5/test.csv",
+      "bytes": 11146
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_5/test_neg.csv",
+      "bytes": 5536
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_5/test_pos.csv",
+      "bytes": 5639
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_5/train.csv",
+      "bytes": 40090
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_5/train_neg.csv",
+      "bytes": 19919
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_5/train_pos.csv",
+      "bytes": 20200
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_5/val.csv",
+      "bytes": 4498
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_5/val_neg.csv",
+      "bytes": 2254
+    },
+    {
+      "file": "data/aBiofilm/folds/fold_5/val_pos.csv",
+      "bytes": 2273
+    },
+    {
+      "file": "data/aBiofilm/processed/drug_names.txt",
+      "bytes": 52742
+    },
+    {
+      "file": "data/aBiofilm/processed/microbe_names.txt",
+      "bytes": 3246
+    },
+    {
+      "file": "data/aBiofilm/processed/positive_associations.csv",
+      "bytes": 202624
+    },
+    {
+      "file": "data/aBiofilm/raw/adj.txt",
+      "bytes": 30918
+    },
+    {
+      "file": "data/aBiofilm/raw/drugs.txt",
+      "bytes": 52740
+    },
+    {
+      "file": "data/aBiofilm/raw/microbes.txt",
+      "bytes": 3244
+    },
+    {
+      "file": "data/aBiofilm/static/drug_0.npz",
+      "bytes": 736001
+    },
+    {
+      "file": "data/aBiofilm/static/microbe_0.npz",
+      "bytes": 11265
+    },
+    {
+      "file": "data/IMDAD/dataset_manifest.json",
+      "bytes": 242
+    },
+    {
+      "file": "data/IMDAD/folds/fold_1/test.csv",
+      "bytes": 15702
+    },
+    {
+      "file": "data/IMDAD/folds/fold_1/test_neg.csv",
+      "bytes": 7704
+    },
+    {
+      "file": "data/IMDAD/folds/fold_1/test_pos.csv",
+      "bytes": 8048
+    },
+    {
+      "file": "data/IMDAD/folds/fold_1/train.csv",
+      "bytes": 56442
+    },
+    {
+      "file": "data/IMDAD/folds/fold_1/train_neg.csv",
+      "bytes": 27762
+    },
+    {
+      "file": "data/IMDAD/folds/fold_1/train_pos.csv",
+      "bytes": 28730
+    },
+    {
+      "file": "data/IMDAD/folds/fold_1/val.csv",
+      "bytes": 6314
+    },
+    {
+      "file": "data/IMDAD/folds/fold_1/val_neg.csv",
+      "bytes": 3105
+    },
+    {
+      "file": "data/IMDAD/folds/fold_1/val_pos.csv",
+      "bytes": 3259
+    },
+    {
+      "file": "data/IMDAD/folds/fold_2/test.csv",
+      "bytes": 15735
+    },
+    {
+      "file": "data/IMDAD/folds/fold_2/test_neg.csv",
+      "bytes": 7730
+    },
+    {
+      "file": "data/IMDAD/folds/fold_2/test_pos.csv",
+      "bytes": 8055
+    },
+    {
+      "file": "data/IMDAD/folds/fold_2/train.csv",
+      "bytes": 56436
+    },
+    {
+      "file": "data/IMDAD/folds/fold_2/train_neg.csv",
+      "bytes": 27736
+    },
+    {
+      "file": "data/IMDAD/folds/fold_2/train_pos.csv",
+      "bytes": 28750
+    },
+    {
+      "file": "data/IMDAD/folds/fold_2/val.csv",
+      "bytes": 6287
+    },
+    {
+      "file": "data/IMDAD/folds/fold_2/val_neg.csv",
+      "bytes": 3105
+    },
+    {
+      "file": "data/IMDAD/folds/fold_2/val_pos.csv",
+      "bytes": 3232
+    },
+    {
+      "file": "data/IMDAD/folds/fold_3/test.csv",
+      "bytes": 15664
+    },
+    {
+      "file": "data/IMDAD/folds/fold_3/test_neg.csv",
+      "bytes": 7678
+    },
+    {
+      "file": "data/IMDAD/folds/fold_3/test_pos.csv",
+      "bytes": 8036
+    },
+    {
+      "file": "data/IMDAD/folds/fold_3/train.csv",
+      "bytes": 56455
+    },
+    {
+      "file": "data/IMDAD/folds/fold_3/train_neg.csv",
+      "bytes": 27744
+    },
+    {
+      "file": "data/IMDAD/folds/fold_3/train_pos.csv",
+      "bytes": 28761
+    },
+    {
+      "file": "data/IMDAD/folds/fold_3/val.csv",
+      "bytes": 6339
+    },
+    {
+      "file": "data/IMDAD/folds/fold_3/val_neg.csv",
+      "bytes": 3149
+    },
+    {
+      "file": "data/IMDAD/folds/fold_3/val_pos.csv",
+      "bytes": 3240
+    },
+    {
+      "file": "data/IMDAD/folds/fold_4/test.csv",
+      "bytes": 15679
+    },
+    {
+      "file": "data/IMDAD/folds/fold_4/test_neg.csv",
+      "bytes": 7745
+    },
+    {
+      "file": "data/IMDAD/folds/fold_4/test_pos.csv",
+      "bytes": 7984
+    },
+    {
+      "file": "data/IMDAD/folds/fold_4/train.csv",
+      "bytes": 56433
+    },
+    {
+      "file": "data/IMDAD/folds/fold_4/train_neg.csv",
+      "bytes": 27701
+    },
+    {
+      "file": "data/IMDAD/folds/fold_4/train_pos.csv",
+      "bytes": 28782
+    },
+    {
+      "file": "data/IMDAD/folds/fold_4/val.csv",
+      "bytes": 6346
+    },
+    {
+      "file": "data/IMDAD/folds/fold_4/val_neg.csv",
+      "bytes": 3125
+    },
+    {
+      "file": "data/IMDAD/folds/fold_4/val_pos.csv",
+      "bytes": 3271
+    },
+    {
+      "file": "data/IMDAD/folds/fold_5/test.csv",
+      "bytes": 15778
+    },
+    {
+      "file": "data/IMDAD/folds/fold_5/test_neg.csv",
+      "bytes": 7814
+    },
+    {
+      "file": "data/IMDAD/folds/fold_5/test_pos.csv",
+      "bytes": 8014
+    },
+    {
+      "file": "data/IMDAD/folds/fold_5/train.csv",
+      "bytes": 56323
+    },
+    {
+      "file": "data/IMDAD/folds/fold_5/train_neg.csv",
+      "bytes": 27600
+    },
+    {
+      "file": "data/IMDAD/folds/fold_5/train_pos.csv",
+      "bytes": 28773
+    },
+    {
+      "file": "data/IMDAD/folds/fold_5/val.csv",
+      "bytes": 6357
+    },
+    {
+      "file": "data/IMDAD/folds/fold_5/val_neg.csv",
+      "bytes": 3157
+    },
+    {
+      "file": "data/IMDAD/folds/fold_5/val_pos.csv",
+      "bytes": 3250
+    },
+    {
+      "file": "data/IMDAD/processed/drug_names.txt",
+      "bytes": 35241
+    },
+    {
+      "file": "data/IMDAD/processed/microbe_names.txt",
+      "bytes": 4041
+    },
+    {
+      "file": "data/IMDAD/processed/positive_associations.csv",
+      "bytes": 152941
+    },
+    {
+      "file": "data/IMDAD/raw/mdd/adj/microbe_drug_adj.txt",
+      "bytes": 19949
+    },
+    {
+      "file": "data/IMDAD/raw/mdd/drug/drug_name.txt",
+      "bytes": 35241
+    },
+    {
+      "file": "data/IMDAD/raw/mdd/microbe/microbe_name.txt",
+      "bytes": 4041
+    },
+    {
+      "file": "data/IMDAD/static/drug_0.npz",
+      "bytes": 20505
+    },
+    {
+      "file": "data/IMDAD/static/drug_1.npz",
+      "bytes": 4608313
+    },
+    {
+      "file": "data/IMDAD/static/microbe_0.npz",
+      "bytes": 4500
+    },
+    {
+      "file": "data/IMDAD/static/microbe_1.npz",
+      "bytes": 94474
+    },
+    {
+      "file": "data/MDAD2470/dataset_manifest.json",
+      "bytes": 246
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_1/test.csv",
+      "bytes": 9547
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_1/test_neg.csv",
+      "bytes": 4712
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_1/test_pos.csv",
+      "bytes": 4864
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_1/train.csv",
+      "bytes": 34397
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_1/train_neg.csv",
+      "bytes": 17015
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_1/train_pos.csv",
+      "bytes": 17411
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_1/val.csv",
+      "bytes": 3844
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_1/val_neg.csv",
+      "bytes": 1911
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_1/val_pos.csv",
+      "bytes": 1962
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_2/test.csv",
+      "bytes": 9580
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_2/test_neg.csv",
+      "bytes": 4774
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_2/test_pos.csv",
+      "bytes": 4835
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_2/train.csv",
+      "bytes": 34353
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_2/train_neg.csv",
+      "bytes": 16940
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_2/train_pos.csv",
+      "bytes": 17442
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_2/val.csv",
+      "bytes": 3855
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_2/val_neg.csv",
+      "bytes": 1924
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_2/val_pos.csv",
+      "bytes": 1960
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_3/test.csv",
+      "bytes": 9573
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_3/test_neg.csv",
+      "bytes": 4740
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_3/test_pos.csv",
+      "bytes": 4862
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_3/train.csv",
+      "bytes": 34332
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_3/train_neg.csv",
+      "bytes": 16969
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_3/train_pos.csv",
+      "bytes": 17392
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_3/val.csv",
+      "bytes": 3883
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_3/val_neg.csv",
+      "bytes": 1929
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_3/val_pos.csv",
+      "bytes": 1983
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_4/test.csv",
+      "bytes": 9567
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_4/test_neg.csv",
+      "bytes": 4738
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_4/test_pos.csv",
+      "bytes": 4858
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_4/train.csv",
+      "bytes": 34372
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_4/train_neg.csv",
+      "bytes": 16983
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_4/train_pos.csv",
+      "bytes": 17418
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_4/val.csv",
+      "bytes": 3849
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_4/val_neg.csv",
+      "bytes": 1917
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_4/val_pos.csv",
+      "bytes": 1961
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_5/test.csv",
+      "bytes": 9579
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_5/test_neg.csv",
+      "bytes": 4732
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_5/test_pos.csv",
+      "bytes": 4876
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_5/train.csv",
+      "bytes": 34369
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_5/train_neg.csv",
+      "bytes": 16980
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_5/train_pos.csv",
+      "bytes": 17418
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_5/val.csv",
+      "bytes": 3840
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_5/val_neg.csv",
+      "bytes": 1926
+    },
+    {
+      "file": "data/MDAD2470/folds/fold_5/val_pos.csv",
+      "bytes": 1943
+    },
+    {
+      "file": "data/MDAD2470/processed/drug_names.txt",
+      "bytes": 37839
+    },
+    {
+      "file": "data/MDAD2470/processed/microbe_names.txt",
+      "bytes": 4065
+    },
+    {
+      "file": "data/MDAD2470/processed/positive_associations.csv",
+      "bytes": 169170
+    },
+    {
+      "file": "data/MDAD2470/raw/adj.txt",
+      "bytes": 26652
+    },
+    {
+      "file": "data/MDAD2470/raw/drugs.txt",
+      "bytes": 37837
+    },
+    {
+      "file": "data/MDAD2470/raw/microbes.txt",
+      "bytes": 4065
+    },
+    {
+      "file": "data/MDAD2470/static/drug_0.npz",
+      "bytes": 539965
+    },
+    {
+      "file": "data/MDAD2470/static/microbe_0.npz",
+      "bytes": 13323
+    },
+    {
+      "file": "data/origin/native_degree_matched_abiofilm_pairs.csv",
+      "bytes": 168954
+    },
+    {
+      "file": "data/origin/native_degree_matched_mdad_pairs.csv",
+      "bytes": 141924
+    },
+    {
+      "file": "data/origin/native_uniform_abiofilm_pairs.csv",
+      "bytes": 170721
+    },
+    {
+      "file": "data/origin/native_uniform_mdad_pairs.csv",
+      "bytes": 139574
+    },
+    {
+      "file": "data/origin/shared_identical_abiofilm_pairs.csv",
+      "bytes": 144380
+    },
+    {
+      "file": "data/origin/shared_identical_mdad_pairs.csv",
+      "bytes": 144508
+    },
+    {
+      "file": "data/origin/shared_independent_abiofilm_pairs.csv",
+      "bytes": 141727
+    },
+    {
+      "file": "data/origin/shared_independent_mdad_pairs.csv",
+      "bytes": 142102
+    },
+    {
+      "file": "data/split_checksums.csv",
+      "bytes": 5220
+    },
+    {
+      "file": "data/transfer.csv",
+      "bytes": 128458
+    },
+    {
+      "file": "docs/baseline_provenance.csv",
+      "bytes": 2014
+    },
+    {
+      "file": "docs/DATA_PROVENANCE.md",
+      "bytes": 2616
+    },
+    {
+      "file": "docs/MODEL_SPECIFICATION.md",
+      "bytes": 3324
+    },
+    {
+      "file": "docs/REPRODUCIBILITY.md",
+      "bytes": 2834
+    },
+    {
+      "file": "LICENSE",
+      "bytes": 1229
+    },
+    {
+      "file": "main.py",
+      "bytes": 2304
+    },
+    {
+      "file": "mesp_dma/__init__.py",
+      "bytes": 47
+    },
+    {
+      "file": "mesp_dma/data.py",
+      "bytes": 822
+    },
+    {
+      "file": "mesp_dma/features.py",
+      "bytes": 2126
+    },
+    {
+      "file": "mesp_dma/metrics.py",
+      "bytes": 1337
+    },
+    {
+      "file": "mesp_dma/model.py",
+      "bytes": 4049
+    },
+    {
+      "file": "mesp_dma/sampling.py",
+      "bytes": 10910
+    },
+    {
+      "file": "mesp_dma/similarity.py",
+      "bytes": 1752
+    },
+    {
+      "file": "mesp_dma/training.py",
+      "bytes": 17515
+    },
+    {
+      "file": "mesp_dma/transfer.py",
+      "bytes": 2216
+    },
+    {
+      "file": "pyproject.toml",
+      "bytes": 677
+    },
+    {
+      "file": "README.md",
+      "bytes": 2939
+    },
+    {
+      "file": "requirements.txt",
+      "bytes": 110
+    },
+    {
+      "file": "scripts/__init__.py",
+      "bytes": 57
+    },
+    {
+      "file": "scripts/audit_data.py",
+      "bytes": 2424
+    },
+    {
+      "file": "scripts/audit_splits.py",
+      "bytes": 4030
+    },
+    {
+      "file": "scripts/external.py",
+      "bytes": 5324
+    },
+    {
+      "file": "scripts/extract_embeddings.py",
+      "bytes": 5239
+    },
+    {
+      "file": "scripts/origin.py",
+      "bytes": 5393
+    },
+    {
+      "file": "scripts/prepare_data.py",
+      "bytes": 3947
+    },
+    {
+      "file": "scripts/rebuild_abiofilm_mdad_splits.py",
+      "bytes": 8071
+    },
+    {
+      "file": "scripts/rebuild_candidate_spaces.py",
+      "bytes": 6792
+    },
+    {
+      "file": "scripts/rebuild_imdad_splits.py",
+      "bytes": 5165
+    },
+    {
+      "file": "scripts/statistics_paper.py",
+      "bytes": 5580
+    },
+    {
+      "file": "scripts/verify_checksums.py",
+      "bytes": 1147
+    },
+    {
+      "file": "tests/test_release.py",
+      "bytes": 5278
+    }
+  ]
+}

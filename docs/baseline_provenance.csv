@@ -1,0 +1,25 @@
+dataset,method,implementation_provenance
+IMDAD,PCMDA,Paper-guided unified reimplementation; model definition retained
+IMDAD,HGBHAN,Paper-guided unified reimplementation; model definition retained
+IMDAD,SMMDA,Paper-guided unified reimplementation; model definition retained
+IMDAD,VAE-GANMDA,Official-code-guided unified adaptation; train-only latent features
+IMDAD,DHCLHAM,Paper-guided strict reimplementation; model definition retained
+IMDAD,KAMDA,Paper-guided reconstruction; published anonymous code URL unavailable at audit time
+IMDAD,KNDM,Official-code-adapted; hard-coded dimensions/folds repaired
+IMDAD,MFLP,Paper-guided reconstruction; no public executable source verified
+aBiofilm,PCMDA,Paper-guided unified reimplementation; model definition retained
+aBiofilm,HGBHAN,Paper-guided unified reimplementation; model definition retained
+aBiofilm,SMMDA,Paper-guided unified reimplementation; model definition retained
+aBiofilm,VAE-GANMDA,Official-code-guided unified adaptation; train-only latent features
+aBiofilm,DHCLHAM,Paper-guided strict reimplementation; model definition retained
+aBiofilm,KAMDA,Paper-guided reconstruction; published anonymous code URL unavailable at audit time
+aBiofilm,KNDM,Official-code-adapted; hard-coded dimensions/folds repaired
+aBiofilm,MFLP,Paper-guided reconstruction; no public executable source verified
+MDAD-2470,PCMDA,Paper-guided unified reimplementation; model definition retained
+MDAD-2470,HGBHAN,Paper-guided unified reimplementation; model definition retained
+MDAD-2470,SMMDA,Paper-guided unified reimplementation; model definition retained
+MDAD-2470,VAE-GANMDA,Official-code-guided unified adaptation; train-only latent features
+MDAD-2470,DHCLHAM,Paper-guided strict reimplementation; model definition retained
+MDAD-2470,KAMDA,Paper-guided reconstruction; published anonymous code URL unavailable at audit time
+MDAD-2470,KNDM,Official-code-adapted; hard-coded dimensions/folds repaired
+MDAD-2470,MFLP,Paper-guided reconstruction; no public executable source verified
