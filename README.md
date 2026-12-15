@@ -4,6 +4,12 @@
 
 MESP-DMA learns associations from drug and microbe names. Four frozen language models supply the semantic features. The predictor uses its current scores to update the set of unlabeled training pairs after each eligible epoch.
 
+<p align="center">
+  <img src="Figure1.png" width="95%" alt="Overview of MESP-DMA">
+</p>
+
+The original vector workflow figure is also provided as [Figure1.pdf](Figure1.pdf).
+
 ## Algorithm
 
 | Step | Implementation | Function |
